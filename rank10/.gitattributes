@@ -1,0 +1,4 @@
+*.py text eol=lf
+*.npz -text
+reference/*.csv -text
+*.md text eol=lf

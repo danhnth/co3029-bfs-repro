@@ -1,6 +1,6 @@
 """Universal cross-platform reproduction script (Windows & macOS).
 
-Runs Exp 136 and Exp 146 build scripts using cached model outputs and verifies
+Runs Exp 136 and Exp 146, then builds Exp138 SPECTER2 rank10 and verifies
 submission schema and SHA-256 hashes against the values reported in the report.
 """
 from __future__ import annotations
@@ -51,76 +51,54 @@ def verify_csv_schema(path: Path) -> tuple[int, int, int]:
     return len(df), n_pos, n_zero
 
 
+def verify_generated(path: Path, expected_sha: str, stage: Path) -> None:
+    rows, positive, zero = verify_csv_schema(path)
+    raw = path.read_bytes()
+    # The archived submissions are CRLF. Only normalize line breaks, never the numbers.
+    canonical = raw.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+    if hashlib.sha256(canonical).hexdigest() != expected_sha:
+        raise ValueError(f"Not an EOL-only difference: {path.name}; raw={sha256_file(path)}")
+    (stage / path.name).write_bytes(canonical)
+    print(f"[OK] {path.name} {rows} rows, {positive} positive, {zero} zero; "
+          f"line_endings_adjusted={raw != canonical}; sha256={expected_sha}")
+
+
 def main() -> int:
     print(f"Python: {sys.version.split()[0]} ({sys.platform})")
     print(f"Repo root: {ROOT}\n")
+    # Each output must be newly generated in this run. Stale files cannot pass.
+    with tempfile.TemporaryDirectory(prefix="repro-") as work:
+        stage = Path(work)
+        for target in TARGETS:
+            print(f"=== {target['name']} ===", flush=True)
+            path = target["output"]
+            with tempfile.TemporaryDirectory(dir=path.parent) as tmp:
+                backup = Path(tmp) / path.name
+                if path.exists():
+                    path.replace(backup)
+                try:
+                    subprocess.run([sys.executable, "-B", str(target["script"])],
+                                   cwd=ROOT, check=True)
+                    if not path.is_file():
+                        raise FileNotFoundError(f"No fresh output: {path}")
+                    verify_generated(path, target["sha256"], stage)
+                finally:
+                    if backup.exists():
+                        backup.replace(path)
+                    elif path.is_file():
+                        path.unlink()
+        finish(stage, ROOT / "output")
+    return 0
 
-    all_ok = True
-    out_dir = ROOT / "output"
+
+def finish(stage: Path, out_dir: Path) -> None:
+    from rank10.reproduce_rank10 import generate
+    third = generate(stage, verify_three=True)
+    verify_csv_schema(third)
     out_dir.mkdir(exist_ok=True)
-
-    for target in TARGETS:
-        print(f"=== {target['name']} ===")
-        script: Path = target["script"]
-        out_path: Path = target["output"]
-        expected_sha: str = target["sha256"]
-
-        # Preserve original reference CSV in temp dir to avoid mutating tracked files
-        with tempfile.NamedTemporaryFile(delete=False) as tmp:
-            backup = Path(tmp.name)
-        had_orig = out_path.exists()
-        if had_orig:
-            shutil.copy2(out_path, backup)
-
-        try:
-            proc = subprocess.run(
-                [sys.executable, "-B", str(script)],
-                cwd=str(ROOT),
-                check=False,
-            )
-            if proc.returncode != 0:
-                print(f"[FAIL] Script exited with code {proc.returncode}")
-                all_ok = False
-                continue
-
-            if not out_path.exists():
-                print(f"[FAIL] Expected output missing: {out_path}")
-                all_ok = False
-                continue
-
-            n_rows, n_pos, n_zero = verify_csv_schema(out_path)
-            actual_sha = sha256_file(out_path)
-            copied_out = out_dir / out_path.name
-            shutil.copy2(out_path, copied_out)
-
-            # Compare SHA-256 directly; also check LF-normalized SHA-256 for Windows safety
-            raw_bytes = out_path.read_bytes()
-            lf_sha = hashlib.sha256(raw_bytes.replace(b"\r\n", b"\n")).hexdigest()
-            exact_match = actual_sha == expected_sha
-            lf_match = lf_sha == expected_sha
-
-            print(f"Schema: {n_rows} rows ({n_pos} positive, {n_zero} zero)")
-            print(f"Expected SHA-256: {expected_sha}")
-            print(f"Actual   SHA-256: {actual_sha}")
-            if exact_match:
-                print("[OK] Exact byte-for-byte SHA-256 match!")
-            elif lf_match:
-                print("[OK] LF-normalized SHA-256 match (CRLF detected on write).")
-            else:
-                print("[WARN] SHA-256 differs (often due to minor BLAS/floating-point differences across OS/CPU).")
-                all_ok = False
-            print(f"Copied output to: {copied_out}\n")
-        finally:
-            if had_orig:
-                shutil.move(str(backup), str(out_path))
-            elif backup.exists():
-                backup.unlink()
-
-    if all_ok:
-        print("SUCCESS: All targets reproduced and verified.")
-        return 0
-    print("DONE with warnings/errors. Check messages above.")
-    return 1
+    for file in stage.glob("*.csv"):
+        shutil.copyfile(file, out_dir / file.name)
+    print(f"SUCCESS: All three exact files verified and copied to {out_dir}")
 
 
 if __name__ == "__main__":

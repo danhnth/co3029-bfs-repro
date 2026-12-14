@@ -7,7 +7,7 @@ Kho lưu trữ riêng tư này chứa:
 ## 1. Cấu trúc thư mục
 
 - `docs/bao-cao/` — Báo cáo LaTeX (`main.tex`, `thong-tin.tex`, các chương `.tex`, `hinh/`).
-- `reproduce.py` — Script Python đa nền tảng (`pathlib`, không phụ thuộc OS) chạy lại **Exp 136** và **Exp 146**, kiểm tra schema và đối chiếu SHA-256.
+- `reproduce.py` — Script Python đa nền tảng (`pathlib`, không phụ thuộc OS) chạy lại **Exp 136**, **Exp 146** và [**Exp 138 SPECTER2 rank10**](rank10/README.md), kiểm tra schema và đối chiếu SHA-256.
 - `run_repro.ps1` / `run_repro.sh` — Script tự tạo `.venv`, cài thư viện và chạy `reproduce.py` trên Windows / macOS.
 - `requirements.txt` — Các thư viện Python thuần đa nền tảng (đã bỏ hậu tố `+cpu` chỉ chạy trên Windows/Linux).
 - `requirements-figures.txt` — Thư viện tùy chọn (`matplotlib`) nếu muốn vẽ lại biểu đồ báo cáo.
@@ -55,9 +55,11 @@ Kết quả sẽ được ghi ra thư mục `output/` (giữ nguyên các tệp 
 |---|---|---|---|
 | 1. Bản chính (`#59081361`) | `exp136_22swap_unpinned_tail_octa_n8yn_k375.csv` | `28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7` | Đầy đủ mã nguồn, artifact và CSV |
 | 2. BGE frozen selector (`#59281099`) | `exp146_v3_bge_frozen_selector_k375.csv` | `116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f` | Đầy đủ mã nguồn, artifact và CSV |
-| 3. Xếp lại với SPECTER2 | `exp138_specter2_retrieve_rank10.csv` | `fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7` | Không có trên máy này (chỉ có bản `exp138_clean_bm3_kw_cit_22swap_k375.csv`) |
+| 3. Xếp lại với SPECTER2 | `exp138_specter2_retrieve_rank10.csv` | `fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7` | [Tín hiệu đóng băng, mã và CSV tham chiếu](rank10/README.md) |
 
-> **Lưu ý về LF / CRLF:** Tệp `.gitattributes` đã ép kiểu xuống dòng `LF` cho mã nguồn, LaTeX và CSV để đồng nhất giữa Windows và macOS. Nếu gặp sai khác nhỏ về chữ số thập phân cuối giữa Intel/Apple Silicon/Windows, nguyên nhân thường là sai lệch số thực giữa các thư viện BLAS/OpenBLAS/Accelerate.
+**Kết quả:** mỗi tệp có 596 ID, 375 bài được chọn. Cả ba tệp phải khớp SHA-256 mới được chuyển ra `output/`. Trình chạy không lấy tệp tham chiếu thay cho đầu ra còn thiếu. Mã nguồn và CSV trong Git dùng LF; lần nộp dùng CRLF. Chỉ chuẩn hóa dấu xuống dòng trên đầu ra rồi kiểm tra đúng SHA-256, không thay giá trị số.
+
+Bước thứ ba giữ danh sách và 35 vị trí đầu của Exp 136 để dựng lại điểm nền Exp 138, sau đó xếp lại toàn bộ 375 bài bằng 90% hạng nền và 10% hạng từ SPECTER2. Đây là tái lập từ tín hiệu của nhóm, không phải huấn luyện lại encoder. Xem [cách tạo tín hiệu, seed, giới hạn và kiểm thử](rank10/README.md). Kiểm tra độc lập sau khi chạy: `python -B rank10/tests.py`.
 
 ## 4. Biên dịch báo cáo LaTeX
 
