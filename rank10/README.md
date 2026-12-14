@@ -12,13 +12,13 @@ Sau khi chạy lệnh chính, dùng `python -B rank10/tests.py`. Có thể kiể
 | bge_frozen_selector_k375.csv | Chỉ đối chiếu khi bật `--verify-three` | `116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f` |
 | specter2_retrieve_rank10.csv | Tệp được sinh thêm | `fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7` |
 
-Tệp đối chiếu ở [reference/](reference/) được kiểm tra sau khi xuất. Kiểm thử độc lập tạo một thư mục tạm **không có tệp đối chiếu**, sinh lại tệp thứ ba từ đầu, kiểm tra cả ba mã băm rồi thử làm hỏng riêng bản tạm của Exp136 để xác nhận mã sẽ từ chối. Không lưu lại CSV bằng phần mềm bảng tính vì chuẩn xuống dòng hoặc số chữ số có thể thay đổi.
+Tệp đối chiếu ở [reference/](reference/) được kiểm tra sau khi xuất. Kiểm thử độc lập tạo một thư mục tạm **không có tệp đối chiếu**, sinh lại tệp thứ ba từ đầu, kiểm tra cả ba mã băm rồi thử làm hỏng riêng bản tạm của bản chính để xác nhận mã sẽ từ chối. Không lưu lại CSV bằng phần mềm bảng tính vì chuẩn xuống dòng hoặc số chữ số có thể thay đổi.
 
 ## Cách sinh và kiểm chứng
 
-1. Dùng kết quả Exp136 đã tái lập: giữ đúng 375 ID được chọn trên 596 dòng và điểm của 35 vị trí đầu. **Không** áp dụng trực tiếp tỷ lệ 90/10 lên thứ tự Exp136.
-2. Khôi phục 340 điểm đuôi của Exp138 từ năm cột điểm đã lưu, chuẩn hóa z riêng trong 340 bài. Điểm thô bằng `0.62 Octa + 0.12 BGE-M3 + 0.16 N8 + 0.05 từ khóa + 0.05 trích dẫn`. Co giãn tuyến tính từ 0,01 đến dưới điểm thứ 35. Kiểm thử đối chiếu đúng SHA-256 của Exp138 gốc (`c54a9823931ec02e82a81ba2bdddb22af077265847c1480cd8ebe0862c78c311`).
-3. Lấy trung bình bốn xác suất tích lũy của SPECTER2 cho từng bài. Tính `0.9 × hạng Exp138 + 0.1 × hạng SPECTER2` trên **toàn bộ 375 bài**, sắp tăng dần, khi hòa dùng ID dạng chuỗi tăng dần. Gán lại đúng dãy ưu tiên đã có. 325 vị trí thay đổi so với Exp138, không có bài vào hoặc ra. Xuất `id,priority` với 17 chữ số có nghĩa, UTF-8, CRLF.
+1. Dùng kết quả Bản chính (`main_22swap_octa_n8yn_k375.csv`) đã tái lập: giữ đúng 375 ID được chọn trên 596 dòng và điểm của 35 vị trí đầu. **Không** áp dụng trực tiếp tỷ lệ 90/10 lên thứ tự bản chính.
+2. Khôi phục 340 điểm đuôi của bản nền rank10 từ năm cột điểm đã lưu, chuẩn hóa z riêng trong 340 bài. Điểm thô bằng `0.62 Octa + 0.12 BGE-M3 + 0.16 N8 + 0.05 từ khóa + 0.05 trích dẫn`. Co giãn tuyến tính từ 0,01 đến dưới điểm thứ 35. Kiểm thử đối chiếu đúng SHA-256 của tệp nền gốc (`c54a9823931ec02e82a81ba2bdddb22af077265847c1480cd8ebe0862c78c311`).
+3. Lấy trung bình bốn xác suất tích lũy của SPECTER2 cho từng bài. Tính `0.9 × hạng nền + 0.1 × hạng SPECTER2` trên **toàn bộ 375 bài**, sắp tăng dần, khi hòa dùng ID dạng chuỗi tăng dần. Gán lại đúng dãy ưu tiên đã có. 325 vị trí thay đổi so với bản nền, không có bài vào hoặc ra. Xuất `id,priority` với 17 chữ số có nghĩa, UTF-8, CRLF.
 
 ## Nguồn dữ liệu trung gian và giới hạn
 

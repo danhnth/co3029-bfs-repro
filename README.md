@@ -5,7 +5,7 @@ Repo này chứa báo cáo LaTeX (`docs/bao-cao/`), dữ liệu, đầu ra mô h
 ## Thư mục chính
 
 - `docs/bao-cao/`: mã nguồn LaTeX và hình của báo cáo.
-- `reproduce.py`: chạy lại Exp 136, Exp 146 và [Exp 138 SPECTER2 rank10](rank10/README.md), kiểm tra schema và SHA-256.
+- `reproduce.py`: chạy lại Bản chính (`#59081361`), BGE frozen selector (`#59281099`) và [SPECTER2 rank10](rank10/README.md), kiểm tra schema và SHA-256.
 - `validate.py`: dựng lại bảng OOF 6 dòng trong báo cáo (`tab:ket-qua-oof`) trực tiếp từ dữ liệu và tín hiệu đã lưu trong repo, không cần chạy lại encoder.
 - `run_repro.ps1`, `run_repro.sh`: tạo `.venv`, cài thư viện rồi chạy `reproduce.py`.
 - `requirements.txt`: thư viện Python cần để chạy (dùng chung cho Windows và macOS).
@@ -71,7 +71,7 @@ python -B rank10/tests.py
 - Mỗi tệp gồm 596 ID, 375 bài được chọn.
 - `reproduce.py` sinh mới cả 3 tệp rồi đối chiếu SHA-256 xong mới chép vào `output/`.
 - Git lưu mã nguồn và CSV theo LF, còn tệp nộp gốc dùng CRLF. Script chỉ chuẩn hóa xuống dòng khi băm, không sửa số.
-- Bản 3 lấy danh sách và 35 vị trí đầu của Exp 136 để dựng điểm nền Exp 138, rồi xếp lại 375 bài (90% hạng nền + 10% hạng SPECTER2). Bước này dùng tín hiệu lưu sẵn, không train lại encoder (xem chi tiết ở [rank10/README.md](rank10/README.md)).
+- Bản 3 lấy danh sách và 35 vị trí đầu của Bản chính (`#59081361`) để dựng điểm nền cho nhánh rank10, rồi xếp lại 375 bài (90% hạng nền + 10% hạng SPECTER2). Bước này dùng tín hiệu lưu sẵn, không train lại encoder (xem chi tiết ở [rank10/README.md](rank10/README.md)).
 
 ## Biên dịch báo cáo
 
