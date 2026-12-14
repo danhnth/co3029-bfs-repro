@@ -6,6 +6,7 @@ Repo này chứa báo cáo LaTeX (`docs/bao-cao/`), dữ liệu, đầu ra mô h
 
 - `docs/bao-cao/`: mã nguồn LaTeX và hình của báo cáo.
 - `reproduce.py`: chạy lại Exp 136, Exp 146 và [Exp 138 SPECTER2 rank10](rank10/README.md), kiểm tra schema và SHA-256.
+- `validate.py`: dựng lại bảng OOF 6 dòng trong báo cáo (`tab:ket-qua-oof`) trực tiếp từ dữ liệu và tín hiệu đã lưu trong repo, không cần chạy lại encoder.
 - `run_repro.ps1`, `run_repro.sh`: tạo `.venv`, cài thư viện rồi chạy `reproduce.py`.
 - `requirements.txt`: thư viện Python cần để chạy (dùng chung cho Windows và macOS).
 - `requirements-figures.txt`: `matplotlib`, chỉ cần khi vẽ lại hình trong báo cáo.
@@ -46,6 +47,12 @@ python -B reproduce.py
 ```
 
 Tệp tạo ra nằm ở `output/`. Các tệp gốc trong `submissions/` không bị ghi đè.
+
+Dựng lại và kiểm tra bảng OOF 6 dòng (`tab:ket-qua-oof`) trong báo cáo:
+
+```bash
+python -B validate.py
+```
 
 Kiểm tra riêng nhánh rank10:
 

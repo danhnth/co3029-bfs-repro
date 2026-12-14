@@ -137,8 +137,15 @@ là cùng công trình.
 \subsection{Nhận diện thể loại khi đưa bài mới vào danh sách}
 \label{sec:the-loai}
 
-Cả 63 tiêu đề Train khớp các cụm chỉ kỷ yếu, lời mở đầu, mục lục hoặc trang
-đầu đều mang nhãn 1. Quan sát này không bảo đảm mọi tuyển tập đều không
-đáng đọc. Khi đổi bài, bộ lọc hiện có chỉ chặn ứng viên mới theo các mẫu
-tiêu đề định trước, chẳng hạn bài giới thiệu, cuộc thi và bài mời tại CAV.
-Không dùng trạng thái khuyết tác giả làm điều kiện loại.
+Khi phân tích dữ liệu, nhóm kiểm tra quy tắc dò tiêu đề \texttt{NONPAPER}
+chứa các cụm kỷ yếu, lời mở đầu, trang đầu hoặc mục lục; cả 63 tiêu đề
+Train khớp quy tắc này đều mang nhãn 1. Tuy nhiên, bộ lọc dùng trong bước
+đổi bài của mã nguồn là hàm \texttt{compute\_genre\_veto\_mask}
+(\texttt{c77\_veto.py}), chỉ chặn ứng viên mới theo các mẫu định trước như
+cuộc thi, bài mời tại CAV, lời giới thiệu, bài ngắn tại CAV/LPNMR, tóm tắt
+hội thảo KR và bài mật mã Krypto-Tag tại KR. Trên Train, bộ lọc này khớp
+19 bản ghi gồm 17 nhãn 1 và 2 nhãn 2 (mã 852 tại KR và 1869 tại CAV). Hai
+tập 63 và 19 hoàn toàn không giao nhau, nên kết quả 63/63 không chứng minh
+bộ lọc thật không lọc nhầm. Quan sát này cũng không bảo đảm mọi tuyển tập
+đều không đáng đọc. Hệ thống không dùng trạng thái khuyết tác giả làm điều
+kiện loại.
