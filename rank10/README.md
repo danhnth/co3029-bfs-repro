@@ -8,9 +8,9 @@ Sau khi chạy lệnh chính, dùng `python -B rank10/tests.py`. Có thể kiể
 
 | Tệp trong output/ | Vai trò | SHA-256 |
 |---|---|---|
-| exp136_22swap_unpinned_tail_octa_n8yn_k375.csv | Đầu vào: danh sách và 35 vị trí đầu | `28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7` |
-| exp146_v3_bge_frozen_selector_k375.csv | Chỉ đối chiếu khi bật `--verify-three` | `116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f` |
-| exp138_specter2_retrieve_rank10.csv | Tệp được sinh thêm | `fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7` |
+| main_22swap_octa_n8yn_k375.csv | Đầu vào: danh sách và 35 vị trí đầu | `28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7` |
+| bge_frozen_selector_k375.csv | Chỉ đối chiếu khi bật `--verify-three` | `116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f` |
+| specter2_retrieve_rank10.csv | Tệp được sinh thêm | `fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7` |
 
 Tệp đối chiếu ở [reference/](reference/) được kiểm tra sau khi xuất. Kiểm thử độc lập tạo một thư mục tạm **không có tệp đối chiếu**, sinh lại tệp thứ ba từ đầu, kiểm tra cả ba mã băm rồi thử làm hỏng riêng bản tạm của Exp136 để xác nhận mã sẽ từ chối. Không lưu lại CSV bằng phần mềm bảng tính vì chuẩn xuống dòng hoặc số chữ số có thể thay đổi.
 

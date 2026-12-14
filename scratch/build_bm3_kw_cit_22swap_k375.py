@@ -168,8 +168,8 @@ for k, v in rep.items():
     if k not in ("G7_zero_evictions_98", "G8_tail6_preserved", "ALL_PASS"):
         assert v, f"Guard {k} failed!"
 
-p136_t = pd.read_csv(ROOT / "submissions/exp136_22swap_unpinned_tail_octa_n8yn_k375.csv").set_index("id").loc[W["test_ids"]]["priority"].values
+p136_t = pd.read_csv(ROOT / "submissions/main_22swap_octa_n8yn_k375.csv").set_index("id").loc[W["test_ids"]]["priority"].values
 print(f"Mask overlap with Exp 136: {np.sum((p136_t > 0) & (p_final > 0))} / 375")
-out_path = ROOT / "submissions/exp138_clean_bm3_kw_cit_22swap_k375.csv"
+out_path = ROOT / "submissions/bm3_kw_cit_22swap_k375.csv"
 sub_df.to_csv(out_path, index=False)
 print(f"Saved: {out_path}")

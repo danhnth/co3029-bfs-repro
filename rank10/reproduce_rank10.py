@@ -11,9 +11,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 NAMES = {
-    "136": "exp136_22swap_unpinned_tail_octa_n8yn_k375.csv",
-    "146": "exp146_v3_bge_frozen_selector_k375.csv",
-    "rank10": "exp138_specter2_retrieve_rank10.csv",
+    "136": "main_22swap_octa_n8yn_k375.csv",
+    "146": "bge_frozen_selector_k375.csv",
+    "rank10": "specter2_retrieve_rank10.csv",
 }
 DIGEST = {
     "136": "28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7",

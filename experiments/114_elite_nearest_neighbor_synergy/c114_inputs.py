@@ -187,8 +187,8 @@ def load_inputs() -> Inputs:
     base_path = ROOT / "experiments/80_tensor_product_kernel/oof_predictions.npz"
     ref_path = ROOT / "experiments/98_tensor_neural_synergy_ranker/oof_predictions.npz"
     pred112_path = ROOT / "experiments/112_direct_metric_synergy/training_run/predictions.npz"
-    csv80_path = ROOT / "submissions/exp80_tensor_product_kernel_ranker.csv"
-    csv98_path = ROOT / "submissions/exp98_tensor_neural_synergy_ranker.csv"
+    csv80_path = ROOT / "submissions/tensor_product_kernel_ranker.csv"
+    csv98_path = ROOT / "submissions/tensor_neural_synergy_ranker.csv"
     paths.extend((base_path, ref_path, pred112_path, csv80_path, csv98_path))
 
     references: dict[str, Array] = {}

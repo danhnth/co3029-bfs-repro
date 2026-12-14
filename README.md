@@ -9,7 +9,7 @@ Repo này chứa báo cáo LaTeX (`docs/bao-cao/`), dữ liệu, đầu ra mô h
 - `run_repro.ps1`, `run_repro.sh`: tạo `.venv`, cài thư viện rồi chạy `reproduce.py`.
 - `requirements.txt`: thư viện Python cần để chạy (dùng chung cho Windows và macOS).
 - `requirements-figures.txt`: `matplotlib`, chỉ cần khi vẽ lại hình trong báo cáo.
-- `scratch/`: script dựng submission (`build_exp136...`, `build_exp146...`, `build_exp138...`, `common_data.py`, `verify_10_guards.py`).
+- `scratch/`: script dựng submission (`build_main...`, `build_bge...`, `build_bm3...`, `common_data.py`, `verify_10_guards.py`).
 - `downloads/assignment-data-mining-261/`, `cache_emb/`, `cache_metadata/`, `experiments/`, `kaggle/*/output/`, `submissions/`, `rank10/`: dữ liệu và artifact để chạy ngoại tuyến.
 
 ## Cách chạy
@@ -57,9 +57,9 @@ python -B rank10/tests.py
 
 | Bản | Tệp CSV | SHA-256 | Ghi chú |
 |---|---|---|---|
-| 1. Bản chính (`#59081361`) | `exp136_22swap_unpinned_tail_octa_n8yn_k375.csv` | `28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7` | Có đủ code, artifact và CSV |
-| 2. BGE frozen selector (`#59281099`) | `exp146_v3_bge_frozen_selector_k375.csv` | `116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f` | Có đủ code, artifact và CSV |
-| 3. Xếp lại với SPECTER2 | `exp138_specter2_retrieve_rank10.csv` | `fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7` | Xem [rank10/README.md](rank10/README.md) |
+| 1. Bản chính (`#59081361`) | `main_22swap_octa_n8yn_k375.csv` | `28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7` | Có đủ code, artifact và CSV |
+| 2. BGE frozen selector (`#59281099`) | `bge_frozen_selector_k375.csv` | `116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f` | Có đủ code, artifact và CSV |
+| 3. Xếp lại với SPECTER2 | `specter2_retrieve_rank10.csv` | `fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7` | Xem [rank10/README.md](rank10/README.md) |
 
 - Mỗi tệp gồm 596 ID, 375 bài được chọn.
 - `reproduce.py` sinh mới cả 3 tệp rồi đối chiếu SHA-256 xong mới chép vào `output/`.

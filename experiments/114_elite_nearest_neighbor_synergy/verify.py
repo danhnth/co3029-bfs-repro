@@ -93,7 +93,7 @@ def verify(directory: Path | None = None) -> bool:
     }
 
     # Check Top-35 Invariant vs Exp98
-    csv98_path = ROOT / "submissions/exp98_tensor_neural_synergy_ranker.csv"
+    csv98_path = ROOT / "submissions/tensor_neural_synergy_ranker.csv"
     with csv98_path.open(encoding="utf-8-sig", newline="") as stream:
         reader98 = csv.DictReader(stream)
         sorted98 = sorted(reader98, key=lambda r: float(r["priority"]), reverse=True)

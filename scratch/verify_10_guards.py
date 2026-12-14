@@ -19,8 +19,8 @@ def verify_submission_df(sub_df: pd.DataFrame, verbose: bool = True) -> dict:
     test_ids = clean_test["id"].values.astype(int)
     veto_mask = compute_genre_veto_mask(clean_test)
 
-    df98 = pd.read_csv(ROOT / "submissions/exp98_tensor_neural_synergy_ranker.csv").set_index("id")
-    df120 = pd.read_csv(ROOT / "submissions/exp120_quad_transformer_zero_eviction_k375.csv").set_index("id")
+    df98 = pd.read_csv(ROOT / "submissions/tensor_neural_synergy_ranker.csv").set_index("id")
+    df120 = pd.read_csv(ROOT / "submissions/quad_transformer_base_k375.csv").set_index("id")
 
     p_cand = sub_df.set_index("id").loc[test_ids]["priority"].values
     p_98 = df98.loc[test_ids]["priority"].values

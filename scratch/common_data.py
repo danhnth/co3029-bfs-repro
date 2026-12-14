@@ -45,8 +45,8 @@ def load_workspace():
 
     oof98 = np.load(ROOT / "experiments/98_tensor_neural_synergy_ranker/oof_predictions.npz")
     pri98_dev = oof98["priorities_98_dev"]; pri98_conf = oof98["priorities_98_conf"]
-    p_t_98 = pd.read_csv(ROOT / "submissions/exp98_tensor_neural_synergy_ranker.csv").set_index("id").loc[test_ids]["priority"].values
-    p_t_120 = pd.read_csv(ROOT / "submissions/exp120_quad_transformer_zero_eviction_k375.csv").set_index("id").loc[test_ids]["priority"].values
+    p_t_98 = pd.read_csv(ROOT / "submissions/tensor_neural_synergy_ranker.csv").set_index("id").loc[test_ids]["priority"].values
+    p_t_120 = pd.read_csv(ROOT / "submissions/quad_transformer_base_k375.csv").set_index("id").loc[test_ids]["priority"].values
 
     s2 = np.load(ROOT / "scratch/cache_v1/signals_v2.npz")
     r8 = np.load(ROOT / "scratch/cache_v1/rich8_preds.npz")

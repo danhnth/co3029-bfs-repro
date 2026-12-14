@@ -35,8 +35,8 @@ test_ids = clean_test["id"].values.astype(int)
 test_venues = clean_test["venue"].fillna("").str.lower().values
 veto_test = compute_genre_veto_mask(clean_test)
 
-p_t_98 = pd.read_csv(ROOT / "submissions/exp98_tensor_neural_synergy_ranker.csv").set_index("id").loc[test_ids]["priority"].values
-p_t_120 = pd.read_csv(ROOT / "submissions/exp120_quad_transformer_zero_eviction_k375.csv").set_index("id").loc[test_ids]["priority"].values
+p_t_98 = pd.read_csv(ROOT / "submissions/tensor_neural_synergy_ranker.csv").set_index("id").loc[test_ids]["priority"].values
+p_t_120 = pd.read_csv(ROOT / "submissions/quad_transformer_base_k375.csv").set_index("id").loc[test_ids]["priority"].values
 
 s2 = np.load(ROOT / "scratch/cache_v1/signals_v2.npz")
 r8 = np.load(ROOT / "scratch/cache_v1/rich8_preds.npz")
@@ -138,6 +138,6 @@ for k, v in rep.items():
     if k not in ("G7_zero_evictions_98", "G8_tail6_preserved", "ALL_PASS"):
         assert v, f"Guard {k} unexpectedly failed!"
 
-out_path = ROOT / "submissions/exp136_22swap_unpinned_tail_octa_n8yn_k375.csv"
+out_path = ROOT / "submissions/main_22swap_octa_n8yn_k375.csv"
 sub_df.to_csv(out_path, index=False)
 print(f"Saved: {out_path}")

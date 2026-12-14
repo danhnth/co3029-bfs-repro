@@ -115,11 +115,11 @@ for k, v in rep.items():
     if k not in ("G7_zero_evictions_98", "G8_tail6_preserved", "ALL_PASS"):
         assert v, f"Guard {k} failed!"
 
-p138_t = pd.read_csv(ROOT / "submissions/exp138_clean_bm3_kw_cit_22swap_k375.csv").set_index("id").loc[test_ids]["priority"].values
+p138_t = pd.read_csv(ROOT / "submissions/bm3_kw_cit_22swap_k375.csv").set_index("id").loc[test_ids]["priority"].values
 added = [int(test_ids[i]) for i in range(len(test_ids)) if p_final[i] > 0 and p138_t[i] == 0]
 removed = [int(test_ids[i]) for i in range(len(test_ids)) if p_final[i] == 0 and p138_t[i] > 0]
 print(f"Mask overlap Exp 146 vs Exp 138: {np.sum((p138_t > 0) & (p_final > 0))} / 375 (added={added}, removed={removed})")
 
-out_path = ROOT / "submissions/exp146_v3_bge_frozen_selector_k375.csv"
+out_path = ROOT / "submissions/bge_frozen_selector_k375.csv"
 sub_df.to_csv(out_path, index=False)
 print(f"Saved: {out_path}")

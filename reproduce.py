@@ -17,14 +17,14 @@ ROOT = Path(__file__).resolve().parent
 TARGETS = [
     {
         "name": "Exp 136 (Main submission #59081361)",
-        "script": ROOT / "scratch" / "build_exp136_22swap_unpinned_tail_n8yn_k375.py",
-        "output": ROOT / "submissions" / "exp136_22swap_unpinned_tail_octa_n8yn_k375.csv",
+        "script": ROOT / "scratch" / "build_main_22swap_octa_n8yn_k375.py",
+        "output": ROOT / "submissions" / "main_22swap_octa_n8yn_k375.csv",
         "sha256": "28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7",
     },
     {
         "name": "Exp 146 (BGE frozen selector #59281099)",
-        "script": ROOT / "scratch" / "build_exp146_v3_frozen_k375.py",
-        "output": ROOT / "submissions" / "exp146_v3_bge_frozen_selector_k375.csv",
+        "script": ROOT / "scratch" / "build_bge_frozen_selector_k375.py",
+        "output": ROOT / "submissions" / "bge_frozen_selector_k375.csv",
         "sha256": "116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f",
     },
 ]
