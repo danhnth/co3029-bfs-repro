@@ -1,0 +1,39 @@
+[{"stream_name":"stderr","time":6.708136846,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.70818667,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.708192083,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.708195186,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.278693963,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.278722729,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.278731832,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.2787642869999996,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":31.074071388,"data":"PyTorch: 2.11.0+cu130 | GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":31.336784019,"data":"Eval: 2038 Test: 596 Folds: 30\n"}
+,{"stream_name":"stderr","time":31.505367345,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":31.505402818,"data":"\n"}
+,{"stream_name":"stderr","time":31.50540647,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":31.533125562,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":31.533150123,"data":"TRAINING 30 FOLDS BGE_M3_FT_132 (BAAI/bge-m3) | 130 Recipe\n"}
+,{"stream_name":"stdout","time":31.533154849,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":181.77669012,"data":"  Fold 01/30: BestValCorr=0.6292 (146.7s)\n"}
+,{"stream_name":"stdout","time":662.124927626,"data":"  Fold 05/30: BestValCorr=0.6793 (120.3s)\n"}
+,{"stream_name":"stdout","time":1256.557078941,"data":"  Fold 10/30: BestValCorr=0.6396 (118.2s)\n"}
+,{"stream_name":"stdout","time":1857.193780663,"data":"  Fold 15/30: BestValCorr=0.6445 (118.3s)\n"}
+,{"stream_name":"stdout","time":2449.228441256,"data":"  Fold 20/30: BestValCorr=0.6571 (117.6s)\n"}
+,{"stream_name":"stdout","time":3049.666910456,"data":"  Fold 25/30: BestValCorr=0.6453 (121.3s)\n"}
+,{"stream_name":"stdout","time":3645.67982707,"data":"  Fold 30/30: BestValCorr=0.6534 (118.3s)\n"}
+,{"stream_name":"stdout","time":3646.140924963,"data":"DONE bge_m3_ft_132 in 3610.8s | Dev r=0.6608 | Conf r=0.6605\n"}
+,{"stream_name":"stdout","time":3646.299792902,"data":"-rw-r--r-- 1 root root  17K Nov 29 18:29 bge_m3_ft_132_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3646.299829243,"data":"-rw-r--r-- 1 root root  64K Nov 29 18:29 bge_m3_ft_132_conf_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3646.299833778,"data":"-rw-r--r-- 1 root root  17K Nov 29 18:29 bge_m3_ft_132_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3646.299837592,"data":"-rw-r--r-- 1 root root  64K Nov 29 18:29 bge_m3_ft_132_dev_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3646.299841214,"data":"-rw-r--r-- 1 root root 2.5K Nov 29 18:29 bge_m3_ft_132_test_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3646.299844738,"data":"-rw-r--r-- 1 root root 9.5K Nov 29 18:29 bge_m3_ft_132_test_probs.npy\r\n"}
+,{"stream_name":"stderr","time":3652.34125536,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3652.341300192,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3652.469670273,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3652.469695199,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3653.182204765,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3653.307570172,"data":"[NbConvertApp] Writing 495205 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3655.771512798,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3656.371719459,"data":"[NbConvertApp] Writing 728753 bytes to __results__.html\n"}
+]

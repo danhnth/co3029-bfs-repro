@@ -1,0 +1,12 @@
+{
+  "baseline_exp80_dev": 0.613735805682968,
+  "baseline_exp80_conf": 0.6154377712494353,
+  "standalone_dev": 0.6137256388768695,
+  "standalone_conf": 0.6143001126026371,
+  "best_w": 0.6,
+  "best_delta_dev": 0.0009424106812915278,
+  "best_delta_conf": 0.0005675558605058306,
+  "passed_gate": false,
+  "locks_passed": true,
+  "zero_ties": true
+}

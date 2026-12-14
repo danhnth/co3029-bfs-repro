@@ -1,0 +1,8 @@
+{
+  "modernbert_dev_auc": 0.7743071645164175,
+  "modernbert_dev_gain_corr": 0.5897798792350769,
+  "quad_dev_auc": 0.8223646237267191,
+  "quad_dev_gain_corr": 0.6761552590829614,
+  "quad_conf_auc": 0.8239600354445609,
+  "quad_conf_gain_corr": 0.6805206731865385
+}

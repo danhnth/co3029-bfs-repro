@@ -1,0 +1,94 @@
+[{"stream_name":"stderr","time":9.130018292,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.130058138,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.130075807,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.130079729,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.791851333,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.791880882,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.791895172,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.791899799,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":41.02168958,"data":"Python version: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":41.021736746,"data":"PyTorch version: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":41.021740152,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":41.021742521,"data":"GPU Device: Tesla T4\n"}
+,{"stream_name":"stdout","time":41.021744813,"data":"Initial VRAM allocated: 0.0 GB\n"}
+,{"stream_name":"stdout","time":41.121274134,"data":"Unpacking data payload...\n"}
+,{"stream_name":"stdout","time":41.121302334,"data":"Unpacked in 0.015s\n"}
+,{"stream_name":"stdout","time":41.121306988,"data":"Train papers: 2038, Test papers: 596, Total Folds: 30\n"}
+,{"stream_name":"stdout","time":41.149771478,"data":"Exp 80 Baseline Verified: Dev S=0.613736 (Q=0.495565, R=0.805911) | Conf S=0.615438 (Q=0.495977, R=0.810703)\n"}
+,{"stream_name":"stdout","time":41.178551743,"data":"Loading tokenizer: sentence-transformers/all-MiniLM-L6-v2...\n"}
+,{"stream_name":"stderr","time":41.388844146,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.388865132,"data":"\n"}
+,{"stream_name":"stderr","time":41.388868994,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":42.3699175,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":42.369950634,"data":"TRAINING 30 FOLDS ON TESLA T4 GPU\n"}
+,{"stream_name":"stdout","time":42.369956118,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":112.882263521,"data":"Fold  5/30 (Seed   42 Fold 4) done in 13.4s | Elapsed: 70.6s\n"}
+,{"stream_name":"stdout","time":184.212864028,"data":"Fold 10/30 (Seed  123 Fold 4) done in 14.8s | Elapsed: 141.9s\n"}
+,{"stream_name":"stdout","time":255.348240071,"data":"Fold 15/30 (Seed 2026 Fold 4) done in 14.4s | Elapsed: 213.0s\n"}
+,{"stream_name":"stdout","time":326.800144401,"data":"Fold 20/30 (Seed    7 Fold 4) done in 14.3s | Elapsed: 284.5s\n"}
+,{"stream_name":"stdout","time":398.324163048,"data":"Fold 25/30 (Seed   99 Fold 4) done in 14.2s | Elapsed: 356.0s\n"}
+,{"stream_name":"stdout","time":469.583385897,"data":"Fold 30/30 (Seed 2027 Fold 4) done in 14.3s | Elapsed: 427.4s\n"}
+,{"stream_name":"stdout","time":469.583609492,"data":"All 30 folds finished in 427.4s!\n"}
+,{"stream_name":"stdout","time":469.713392154,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":469.71342997,"data":"EVALUATION RESULTS\n"}
+,{"stream_name":"stdout","time":469.713437181,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":469.71344145,"data":"Baseline Exp 80:     Dev S=0.613736 | Conf S=0.615438\n"}
+,{"stream_name":"stdout","time":469.713445211,"data":"Standalone Ordinal:  Dev S=0.613726 (Delta -0.000010) | Conf S=0.614300 (Delta -0.001138)\n"}
+,{"stream_name":"stdout","time":469.713451228,"data":"\n"}
+,{"stream_name":"stdout","time":469.71346015,"data":"--- Testing Blends with Exp 80 Backbone ---\n"}
+,{"stream_name":"stdout","time":469.713464229,"data":"  w=0.9 Exp80 + 0.1 Trans: Dev S=0.614068 (+0.000333) | Conf S=0.615687 (+0.000250) | Q_dev=0.495999\n"}
+,{"stream_name":"stdout","time":469.713466987,"data":"  w=0.8 Exp80 + 0.2 Trans: Dev S=0.614327 (+0.000591) | Conf S=0.615894 (+0.000456) | Q_dev=0.496337\n"}
+,{"stream_name":"stdout","time":469.713469714,"data":"  w=0.7 Exp80 + 0.3 Trans: Dev S=0.614619 (+0.000883) | Conf S=0.616021 (+0.000583) | Q_dev=0.496718\n"}
+,{"stream_name":"stdout","time":469.71347243,"data":"  w=0.6 Exp80 + 0.4 Trans: Dev S=0.614678 (+0.000942) | Conf S=0.616005 (+0.000568) | Q_dev=0.496795\n"}
+,{"stream_name":"stdout","time":469.71347524,"data":"  w=0.5 Exp80 + 0.5 Trans: Dev S=0.614728 (+0.000992) | Conf S=0.614906 (-0.000532) | Q_dev=0.496860\n"}
+,{"stream_name":"stdout","time":469.713477962,"data":"  w=0.4 Exp80 + 0.6 Trans: Dev S=0.614776 (+0.001040) | Conf S=0.614918 (-0.000519) | Q_dev=0.496923\n"}
+,{"stream_name":"stdout","time":469.713480682,"data":"  w=0.3 Exp80 + 0.7 Trans: Dev S=0.614933 (+0.001197) | Conf S=0.614725 (-0.000712) | Q_dev=0.497128\n"}
+,{"stream_name":"stdout","time":469.71348341,"data":"  w=0.2 Exp80 + 0.8 Trans: Dev S=0.614831 (+0.001096) | Conf S=0.614347 (-0.001091) | Q_dev=0.496995\n"}
+,{"stream_name":"stdout","time":469.713486244,"data":"  w=0.1 Exp80 + 0.9 Trans: Dev S=0.614423 (+0.000687) | Conf S=0.614144 (-0.001294) | Q_dev=0.496462\n"}
+,{"stream_name":"stdout","time":469.713488985,"data":"\n"}
+,{"stream_name":"stdout","time":469.713491498,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":469.713494195,"data":"STRICT SUBMISSION GATE CHECK: Delta S \u003e= +0.0020 on BOTH Dev and Conf\n"}
+,{"stream_name":"stdout","time":469.71349721,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":469.713499937,"data":"Best Configuration: w=0.6 Exp80 + 0.4 Transformer\n"}
+,{"stream_name":"stdout","time":469.713502618,"data":"  Delta Dev:  +0.000942\n"}
+,{"stream_name":"stdout","time":469.713505228,"data":"  Delta Conf: +0.000568\n"}
+,{"stream_name":"stdout","time":469.713507855,"data":"  Gate Status: GATE NOT CLEARED\n"}
+,{"stream_name":"stdout","time":469.713510505,"data":"\n"}
+,{"stream_name":"stdout","time":469.713513005,"data":"Candidate Submission Checks:\n"}
+,{"stream_name":"stdout","time":469.713515596,"data":"  Positive priorities: 369 (Expected: 369)\n"}
+,{"stream_name":"stdout","time":469.713518248,"data":"  Zero priorities:     227 (Expected: 227)\n"}
+,{"stream_name":"stdout","time":469.713520837,"data":"  Unique positives:    369 (Ties: 0)\n"}
+,{"stream_name":"stdout","time":469.713523642,"data":"  All 8 Locks Positive: True -\u003e {1281: 0.4812390057549706, 1082: 0.7967749493890228, 1083: 0.8442300846553802, 1185: 0.8933573482285003, 1207: 0.8216422653143768, 1305: 0.8553487244840545, 1343: 0.8969039077989654, 1393: 0.8305035020397186}\n"}
+,{"stream_name":"stdout","time":469.713531916,"data":"\n"}
+,{"stream_name":"stdout","time":469.713535795,"data":"Verification Summary:\n"}
+,{"stream_name":"stdout","time":469.713538423,"data":"{\n"}
+,{"stream_name":"stdout","time":469.713540974,"data":"  \"baseline_exp80_dev\": 0.613735805682968,\n"}
+,{"stream_name":"stdout","time":469.713543674,"data":"  \"baseline_exp80_conf\": 0.6154377712494353,\n"}
+,{"stream_name":"stdout","time":469.713546311,"data":"  \"standalone_dev\": 0.6137256388768695,\n"}
+,{"stream_name":"stdout","time":469.713548942,"data":"  \"standalone_conf\": 0.6143001126026371,\n"}
+,{"stream_name":"stdout","time":469.71355158,"data":"  \"best_w\": 0.6,\n"}
+,{"stream_name":"stdout","time":469.713554177,"data":"  \"best_delta_dev\": 0.0009424106812915278,\n"}
+,{"stream_name":"stdout","time":469.713556811,"data":"  \"best_delta_conf\": 0.0005675558605058306,\n"}
+,{"stream_name":"stdout","time":469.713559449,"data":"  \"passed_gate\": false,\n"}
+,{"stream_name":"stdout","time":469.713562081,"data":"  \"locks_passed\": true,\n"}
+,{"stream_name":"stdout","time":469.713564726,"data":"  \"zero_ties\": true\n"}
+,{"stream_name":"stdout","time":469.713567331,"data":"}\n"}
+,{"stream_name":"stdout","time":469.807325993,"data":"total 348K\r\n"}
+,{"stream_name":"stdout","time":469.807355479,"data":"-rw-r--r-- 1 root root  11K Nov 20 09:16 candidate_submission.csv\r\n"}
+,{"stream_name":"stdout","time":469.807360125,"data":"-rw-r--r-- 1 root root 241K Nov 20 09:16 __notebook__.ipynb\r\n"}
+,{"stream_name":"stdout","time":469.807363736,"data":"-rw-r--r-- 1 root root  17K Nov 20 09:16 oof_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":469.807367152,"data":"-rw-r--r-- 1 root root  17K Nov 20 09:16 oof_conf_pos.npy\r\n"}
+,{"stream_name":"stdout","time":469.80737053,"data":"-rw-r--r-- 1 root root  17K Nov 20 09:16 oof_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":469.807373981,"data":"-rw-r--r-- 1 root root  17K Nov 20 09:16 oof_dev_pos.npy\r\n"}
+,{"stream_name":"stdout","time":469.807383517,"data":"-rw-r--r-- 1 root root 2.5K Nov 20 09:16 test_gain_mean.npy\r\n"}
+,{"stream_name":"stdout","time":469.80738608,"data":"-rw-r--r-- 1 root root 2.5K Nov 20 09:16 test_pos_mean.npy\r\n"}
+,{"stream_name":"stdout","time":469.807388398,"data":"-rw-r--r-- 1 root root  344 Nov 20 09:16 verification_summary.json\r\n"}
+,{"stream_name":"stderr","time":475.96070446,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":475.96075302,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":476.139124594,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":476.139149032,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":477.053838322,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":477.187752222,"data":"[NbConvertApp] Writing 664562 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":479.930806591,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":480.576847011,"data":"[NbConvertApp] Writing 904062 bytes to __results__.html\n"}
+]

@@ -1,0 +1,9 @@
+{
+  "model": "FacebookAI/roberta-base",
+  "dev_auc": 0.783393898007463,
+  "dev_gain_corr": 0.5855192403428017,
+  "conf_auc": 0.7897780853433489,
+  "conf_gain_corr": 0.5910741464265211,
+  "hepta_dev_gain_corr": 0.6723887569733913,
+  "hepta_conf_gain_corr": 0.6778340729830571
+}

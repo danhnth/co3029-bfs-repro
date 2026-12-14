@@ -1,0 +1,82 @@
+[{"stream_name":"stderr","time":9.2817742,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.281824697,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.28182886,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.281831398,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.909974994,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.910010349,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.910046689,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.910051697,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":41.817198805,"data":"Python version: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":41.817227691,"data":"PyTorch version: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":41.817234878,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":41.817242343,"data":"GPU Device: Tesla T4\n"}
+,{"stream_name":"stdout","time":41.817245358,"data":"Initial VRAM allocated: 0.0 GB\n"}
+,{"stream_name":"stdout","time":41.937094681,"data":"Unpacking data payload...\n"}
+,{"stream_name":"stdout","time":41.937123328,"data":"Unpacked in 0.016s\n"}
+,{"stream_name":"stdout","time":41.937128487,"data":"Train papers: 2038, Test papers: 596, Total Folds: 30\n"}
+,{"stream_name":"stdout","time":41.975276785,"data":"Exp 98 Baseline Verified: Dev S=0.615119 (Q=0.497371) | Conf S=0.616663 (Q=0.497571)\n"}
+,{"stream_name":"stdout","time":42.122730953,"data":"Loading tokenizer: allenai/specter2_base...\n"}
+,{"stream_name":"stderr","time":42.284158052,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.284179364,"data":"\n"}
+,{"stream_name":"stderr","time":42.284183069,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":43.417602447,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":43.417631249,"data":"TRAINING 30 FOLDS SPECTER2 ON TESLA T4 GPU\n"}
+,{"stream_name":"stdout","time":43.417635317,"data":"================================================================================\n"}
+,{"stream_name":"stderr","time":50.594363052,"data":"/tmp/ipykernel_22/856706688.py:51: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":50.594404839,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":50.594411584,"data":"/tmp/ipykernel_22/856706688.py:67: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":50.594417674,"data":"  with torch.cuda.amp.autocast():\n"}
+,{"stream_name":"stderr","time":50.59442268,"data":"\n"}
+,{"stream_name":"stderr","time":50.594427806,"data":"/tmp/ipykernel_22/856706688.py:51: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":50.594445183,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":50.594449675999996,"data":"/tmp/ipykernel_22/856706688.py:67: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":50.594454268,"data":"  with torch.cuda.amp.autocast():\n"}
+,{"stream_name":"stderr","time":62.510203225,"data":"/tmp/ipykernel_22/856706688.py:82: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":62.510244583,"data":"  with torch.cuda.amp.autocast():\n"}
+,{"stream_name":"stderr","time":62.510248051,"data":"\n"}
+,{"stream_name":"stderr","time":62.510250341,"data":"/tmp/ipykernel_22/856706688.py:82: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":62.510252977,"data":"  with torch.cuda.amp.autocast():\n"}
+,{"stream_name":"stderr","time":88.053981055,"data":"/tmp/ipykernel_22/856706688.py:106: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":88.054010145,"data":"  with torch.cuda.amp.autocast():\n"}
+,{"stream_name":"stderr","time":88.054027634,"data":"\n"}
+,{"stream_name":"stderr","time":88.054033267,"data":"/tmp/ipykernel_22/856706688.py:106: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":88.054038787,"data":"  with torch.cuda.amp.autocast():\n"}
+,{"stream_name":"stdout","time":228.663880143,"data":"Fold  5/30 (Seed   42 Fold 4) | Val Corr: 0.6539 | Done in 35.2s | Total: 185.2s\n"}
+,{"stream_name":"stdout","time":404.639176981,"data":"Fold 10/30 (Seed  123 Fold 4) | Val Corr: 0.6724 | Done in 35.2s | Total: 361.2s\n"}
+,{"stream_name":"stdout","time":580.748922474,"data":"Fold 15/30 (Seed 2026 Fold 4) | Val Corr: 0.6393 | Done in 35.2s | Total: 537.3s\n"}
+,{"stream_name":"stdout","time":757.014401566,"data":"Fold 20/30 (Seed    7 Fold 4) | Val Corr: 0.6313 | Done in 35.4s | Total: 713.6s\n"}
+,{"stream_name":"stdout","time":932.394609834,"data":"Fold 25/30 (Seed   99 Fold 4) | Val Corr: 0.6705 | Done in 35.2s | Total: 889.0s\n"}
+,{"stream_name":"stdout","time":1108.487436736,"data":"Fold 30/30 (Seed 2027 Fold 4) | Val Corr: 0.7073 | Done in 35.7s | Total: 1065.3s\n"}
+,{"stream_name":"stdout","time":1108.487483086,"data":"All 30 folds finished in 1065.3s!\n"}
+,{"stream_name":"stderr","time":1111.949489682,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1111.950055164,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1111.95007247,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":1111.95008623,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1111.95009264,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":1111.950098999,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":1111.950104336,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1111.950120428,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":1111.95012445,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":1111.950127911,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":1111.950131354,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":1111.950134905,"data":"Exception encountered at \"In [5]\":\n"}
+,{"stream_name":"stderr","time":1111.950139215,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":1111.950143226,"data":"NameError                                 Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":1111.950146924,"data":"/tmp/ipykernel_22/759285932.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":1111.950150948,"data":"     26 np.save(\"dual_test_gain.npy\", dual_test_gain)\n"}
+,{"stream_name":"stderr","time":1111.950154994,"data":"     27 \n"}
+,{"stream_name":"stderr","time":1111.950158459,"data":"---\u003e 28 print(f\"Dual-Transformer Dev AUC:   {roc_auc_score(labels \u003e= 2, dual_dev_gain):.4f} | Gain Corr: {np.corrcoef(dual_dev_gain, (labels-1)/4)[0,1]:.4f}\")\n"}
+,{"stream_name":"stderr","time":1111.950162548,"data":"     29 print(f\"Dual-Transformer Conf AUC:  {roc_auc_score(labels \u003e= 2, dual_conf_gain):.4f} | Gain Corr: {np.corrcoef(dual_conf_gain, (labels-1)/4)[0,1]:.4f}\")\n"}
+,{"stream_name":"stderr","time":1111.950166578,"data":"     30 \n"}
+,{"stream_name":"stderr","time":1111.950171066,"data":"\n"}
+,{"stream_name":"stderr","time":1111.950175206,"data":"NameError: name 'roc_auc_score' is not defined\n"}
+,{"stream_name":"stderr","time":1111.950179257,"data":"\n"}
+,{"stream_name":"stderr","time":1114.306555842,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1114.306594662,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1114.484240753,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1114.484268075,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1115.355218147,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1115.495251154,"data":"[NbConvertApp] Writing 747042 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1118.361675496,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1119.065561805,"data":"[NbConvertApp] Writing 1000426 bytes to __results__.html\n"}
+]

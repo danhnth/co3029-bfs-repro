@@ -1,0 +1,1106 @@
+[{"stream_name":"stderr","time":8.707028974,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.707062591,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.707066658,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.707069505,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.281508915,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.281541859,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.281545223,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.281547848,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":36.367575686,"data":"PyTorch: 2.11.0+cu130 | GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":36.636014854,"data":"Eval: 2038 Test: 596 Folds: 30\n"}
+,{"stream_name":"stdout","time":36.837680459,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":36.837708814,"data":"TRAINING 30 FOLDS SPECTER2_TA_131 (allenai/specter2_base) | ta=True, fp16=True, bs=32x1\n"}
+,{"stream_name":"stdout","time":36.837713666,"data":"================================================================================\n"}
+,{"stream_name":"stderr","time":36.934379636,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":36.934398901,"data":"\n"}
+,{"stream_name":"stderr","time":36.934403635,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":133.274731525,"data":"  Fold 01/30: BestValCorr=0.6276 (95.1s)\n"}
+,{"stream_name":"stdout","time":490.786188796,"data":"  Fold 05/30: BestValCorr=0.6377 (89.0s)\n"}
+,{"stream_name":"stdout","time":936.707312126,"data":"  Fold 10/30: BestValCorr=0.6308 (88.8s)\n"}
+,{"stream_name":"stdout","time":1382.832399589,"data":"  Fold 15/30: BestValCorr=0.5961 (89.1s)\n"}
+,{"stream_name":"stdout","time":1828.6943801,"data":"  Fold 20/30: BestValCorr=0.6135 (89.0s)\n"}
+,{"stream_name":"stdout","time":2273.671117009,"data":"  Fold 25/30: BestValCorr=0.6572 (89.3s)\n"}
+,{"stream_name":"stdout","time":2719.522611953,"data":"  Fold 30/30: BestValCorr=0.6854 (89.4s)\n"}
+,{"stream_name":"stdout","time":2719.697605827,"data":"DONE specter2_ta_131 in 2681.4s | Dev r=0.6424 | Conf r=0.6496\n"}
+,{"stream_name":"stdout","time":2719.718000204,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":2719.718045053,"data":"TRAINING 30 FOLDS DEBERTA_LARGE_131 (microsoft/deberta-v3-large) | ta=False, fp16=False, bs=16x2\n"}
+,{"stream_name":"stdout","time":2719.718050965,"data":"================================================================================\n"}
+,{"stream_name":"stderr","time":2728.253473755,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":2728.253512317,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":2728.253518295,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":2728.253540299,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.25355962,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.25356216,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253564426,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253566743,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253568983,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.25357141,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253573685,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.25357592,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253578534,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253580886,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253583157,"data":"\n"}
+,{"stream_name":"stderr","time":2728.253585333,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2728.253587668,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2728.253608577,"data":"\n"}
+,{"stream_name":"stderr","time":2728.253628909,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":2728.253633207,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":2728.253637432,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":2728.253641129,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253644772,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253660179,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253664103,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.25366807,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253671619,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253675165,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253678674,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253682181,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253685595,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253689086,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2728.253692497,"data":"\n"}
+,{"stream_name":"stderr","time":2728.253695756,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2728.253699128,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":3037.814969482,"data":"  Fold 01/30: BestValCorr=0.5455 (316.5s)\n"}
+,{"stream_name":"stderr","time":3038.906582487,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3038.906635366,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3038.906640176,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3038.90664362,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.90664687,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906650391,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906653728,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.90665879,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.90666565,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906667964,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906670282,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.90667252,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906674786,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906677123,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906679597,"data":"\n"}
+,{"stream_name":"stderr","time":3038.90668177,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3038.906684063,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3038.906686888,"data":"\n"}
+,{"stream_name":"stderr","time":3038.906689188,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3038.906691634,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3038.906693883,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3038.906696539,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906712185,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906716436,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906720694,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906724519,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.90672824,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906732134,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906735812,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906739317,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906742526,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906746062,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3038.906767376,"data":"\n"}
+,{"stream_name":"stderr","time":3038.906770837,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3038.906773969,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3343.109082981,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3343.109125456,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3343.109143504,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3343.109148836,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109153935,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109158855,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109163943,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109168193,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109172439,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109176643,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109180757,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109184842,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109188962,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109193016,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109197255,"data":"\n"}
+,{"stream_name":"stderr","time":3343.10920128,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3343.109205337,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3343.109215925,"data":"\n"}
+,{"stream_name":"stderr","time":3343.10921907,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3343.109222055,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3343.109224877,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3343.109228197,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109243783,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109248912,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109253669,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109258651,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109262948,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109267181,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109271215,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109275391,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.10929182,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109295242,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3343.109298577,"data":"\n"}
+,{"stream_name":"stderr","time":3343.109301639,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3343.109304796,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3647.370202104,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3647.370245287,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3647.370253464,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3647.370258742,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370262988,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370267493,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370271624,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370275762,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370279814,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370283871,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370288007,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370292014,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370296082,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.37030021,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.37030618,"data":"\n"}
+,{"stream_name":"stderr","time":3647.370313918,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3647.370316876,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3647.370319959,"data":"\n"}
+,{"stream_name":"stderr","time":3647.370323053,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3647.370341939,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3647.370347317,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3647.370351839,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370356783,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370361505,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370365666,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370369819,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370373964,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370389519,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370392965,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370396199,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370399599,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.370402804,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3647.37040604,"data":"\n"}
+,{"stream_name":"stderr","time":3647.370409122,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3647.3704124,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3947.932417601,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3947.932461103,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3947.932467185,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3947.932471931,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932476704,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932481264,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932485944,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932490633,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932495355,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932500108,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932504736,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932509329,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932514037,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932518677,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932523549,"data":"\n"}
+,{"stream_name":"stderr","time":3947.93252801,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3947.932532504,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3947.932537693,"data":"\n"}
+,{"stream_name":"stderr","time":3947.932542204,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":3947.932546973,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":3947.932551611,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3947.932556303,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932560847,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932565673,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932570443,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932588453,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932592394,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932596093,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932599723,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932603273,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932606933,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932610528,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3947.932622229,"data":"\n"}
+,{"stream_name":"stderr","time":3947.932625835,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3947.932629515,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":4246.897322083,"data":"  Fold 05/30: BestValCorr=0.5618 (299.6s)\n"}
+,{"stream_name":"stderr","time":4247.971864552,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":4247.9718992,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":4247.971904709,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4247.971909195,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971913409,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.97191746,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971921622,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971925782,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971930215,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971934284,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.97193846,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971958269,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971964167,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.97196851,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.971972772,"data":"\n"}
+,{"stream_name":"stderr","time":4247.97197703,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4247.971981236,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4247.971985898,"data":"\n"}
+,{"stream_name":"stderr","time":4247.971990266,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":4247.971994832,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":4247.971999139,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4247.972016072,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972019718,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972023164,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972026474,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972029786,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972033359,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972036828,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972040088,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972043685,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972047262,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972050614,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4247.972054002,"data":"\n"}
+,{"stream_name":"stderr","time":4247.972057278,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4247.972060778,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4555.0790029,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":4555.07906276,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":4555.079068789,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4555.079073193,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079077931,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079082264,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079086609,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079090879,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079095163,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079099415,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079104015,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.07910841,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079120518,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079125547,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079130138,"data":"\n"}
+,{"stream_name":"stderr","time":4555.079134206,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4555.079138606,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4555.07914374,"data":"\n"}
+,{"stream_name":"stderr","time":4555.079148135,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":4555.079164751,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":4555.079168442,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4555.079171808,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079175388,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079179046,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079182558,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.0791861,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079189457,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079192926,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079196672,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079200186,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079203628,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079207171,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4555.079210601,"data":"\n"}
+,{"stream_name":"stderr","time":4555.079213889,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4555.079217335,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4855.473784112,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":4855.473825554,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":4855.473831426,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4855.473835961,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473840446,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.47384474,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473849236,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473853526,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473857839,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473862174,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473866484,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.47387084,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473875212,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473879714,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473884171,"data":"\n"}
+,{"stream_name":"stderr","time":4855.473888329,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4855.473892631,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4855.473910112,"data":"\n"}
+,{"stream_name":"stderr","time":4855.473913727,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":4855.473917504,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":4855.473921082,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4855.473924459,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473927893,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473931273,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473934741,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473938501,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.47395613,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473960063,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473963446,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473967284,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473972804,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.4739768,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4855.473980703,"data":"\n"}
+,{"stream_name":"stderr","time":4855.473983829,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4855.473987064,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":5162.265023974,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":5162.265090972,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":5162.265098162,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5162.265110266,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265115111,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265119799,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265124517,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265128664,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265132744,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265136968,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265141504,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265145821,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265150166,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265170503,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265174929,"data":"\n"}
+,{"stream_name":"stderr","time":5162.265178519,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5162.265182369,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":5162.265186806,"data":"\n"}
+,{"stream_name":"stderr","time":5162.265190646,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":5162.265194854,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":5162.265198329,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5162.265201586,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265204932,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265208204,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265211584,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265214884,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265218164,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265221481,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265224781,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265228036,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265231362,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265234677,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5162.265238089,"data":"\n"}
+,{"stream_name":"stderr","time":5162.265241206,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5162.265246006,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":5462.147484917,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":5462.147550435,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":5462.147557854,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5462.147563021,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147568378,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147573397,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147578595,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147583511,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147588528,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147593315,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147598235,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147617009,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147621337,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147625274,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147629225,"data":"\n"}
+,{"stream_name":"stderr","time":5462.147633037,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5462.147637088,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":5462.147641794,"data":"\n"}
+,{"stream_name":"stderr","time":5462.147645818,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":5462.147650166,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":5462.147653963,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5462.147658116,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.1476623,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147665958,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147669903,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147673868,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147677754,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147681683,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147689609,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147693897,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147697914,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147701957,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5462.147705823,"data":"\n"}
+,{"stream_name":"stderr","time":5462.147709439,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5462.147713228,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":5763.026868194,"data":"  Fold 10/30: BestValCorr=0.5778 (301.5s)\n"}
+,{"stream_name":"stderr","time":5764.024847881,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":5764.0248848,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":5764.024890224,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5764.024894516,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024898725,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024902904,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024907022,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024931289,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024934206,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024950431,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024971741,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024976394,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024980222,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024984194,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.024987492,"data":"\n"}
+,{"stream_name":"stderr","time":5764.024990646,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5764.024993875,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":5764.024997547,"data":"\n"}
+,{"stream_name":"stderr","time":5764.025000695,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":5764.025004362,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":5764.025007542,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":5764.025010751,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025013956,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025017589,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025020898,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025024181,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025027372,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025030702,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025033845,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025037133,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025042236,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025045586,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":5764.025050486,"data":"\n"}
+,{"stream_name":"stderr","time":5764.02505352,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5764.025057111,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6062.94710135,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6062.947157304,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6062.947164536,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6062.947169712,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947174606,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947190857,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947194242,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947197715,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947207074,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947209497,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947211805,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947214012,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947216317,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947218592,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947220875,"data":"\n"}
+,{"stream_name":"stderr","time":6062.947223162,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6062.947225376,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6062.94722796,"data":"\n"}
+,{"stream_name":"stderr","time":6062.947230102,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6062.94723263,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6062.947234869,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6062.947237504,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947253454,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947257212,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947261145,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.94726471,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947268802,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.94727254,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947275898,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947279427,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947282975,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947286265,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6062.947289502,"data":"\n"}
+,{"stream_name":"stderr","time":6062.947292601,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6062.947295803,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6364.77288133,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6364.772936709,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6364.772978225,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6364.772984582,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.772988148,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.772991471,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.772994747,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.772998041,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773001358,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773008428,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.77301167,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773013889,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773016228,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773018459,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773020728,"data":"\n"}
+,{"stream_name":"stderr","time":6364.773022912,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6364.77302511,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6364.773027618,"data":"\n"}
+,{"stream_name":"stderr","time":6364.77302977,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6364.773032161,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6364.77303704,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6364.773039368,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773041655,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773044345,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773069113,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773073278,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773077425,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773080507,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773084125,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773087762,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773091879,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773095437,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6364.773098701,"data":"\n"}
+,{"stream_name":"stderr","time":6364.773101858,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6364.773105058,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6664.91878532,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6664.918825402,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6664.918831105,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6664.91883544,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918839704,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918843947,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918848175,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918856695,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918859711,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918862737,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918865644,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918868557,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918871465,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918874311,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918877378,"data":"\n"}
+,{"stream_name":"stderr","time":6664.918880194,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6664.918882996,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6664.918886083,"data":"\n"}
+,{"stream_name":"stderr","time":6664.918889392,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6664.918905404,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6664.918910468,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6664.918915304,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918920049,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918924304,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918928442,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918932811,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918936937,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.91894114,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.9189457,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.91896292,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918967485,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918971692,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6664.918987834,"data":"\n"}
+,{"stream_name":"stderr","time":6664.918991329,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6664.918994493,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6966.20890809,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6966.208966131,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6966.2089744,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6966.208979086,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.208983629,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.208987944,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.208992303,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.208996553,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209000913,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209013622,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209017969,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209022471,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209026901,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209031302,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209035831,"data":"\n"}
+,{"stream_name":"stderr","time":6966.209040005,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6966.209044225,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6966.209048819,"data":"\n"}
+,{"stream_name":"stderr","time":6966.209052934,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":6966.209057584,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":6966.209061809,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":6966.209066146,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209070489,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209074939,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209079521,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209084027,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209088414,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209092664,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209097101,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209101574,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209119947,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209123766,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":6966.209127689,"data":"\n"}
+,{"stream_name":"stderr","time":6966.209131241,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6966.209134403,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":7271.676136204,"data":"  Fold 15/30: BestValCorr=0.5219 (306.1s)\n"}
+,{"stream_name":"stderr","time":7272.661136026,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":7272.66116795,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":7272.66117336,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7272.661177886,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661182469,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661187119,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661191639,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.66119607,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661200577,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.66120563,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661210167,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661214729,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661219265,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661223817,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661228159,"data":"\n"}
+,{"stream_name":"stderr","time":7272.661232519,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7272.661236874,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7272.661241707,"data":"\n"}
+,{"stream_name":"stderr","time":7272.661245991,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":7272.661250763,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":7272.66125517,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7272.661259562,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661263955,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661268371,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661272925,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661277433,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661294689,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661298289,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661301854,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661305287,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.66130881,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.661312312,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7272.66131603,"data":"\n"}
+,{"stream_name":"stderr","time":7272.66131938,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7272.661322869,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7573.54876009,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":7573.548804507,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":7573.548811648,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7573.548817208,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548822288,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548826514,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548830751,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548834905,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548839062,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548843233,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548849041,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548856374,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548859208,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548862359,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548865323,"data":"\n"}
+,{"stream_name":"stderr","time":7573.548868051,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7573.548870934,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7573.548874148,"data":"\n"}
+,{"stream_name":"stderr","time":7573.548876982,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":7573.548880147,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":7573.548883495,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7573.548887032,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548903753,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.54890884,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548926997,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548930673,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548934008,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548937345,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548940666,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548943907,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548963228,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548967401,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7573.548972345,"data":"\n"}
+,{"stream_name":"stderr","time":7573.548975565,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7573.548978845,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7877.083121243,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":7877.083164383,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":7877.083168708,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7877.083171845,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083174851,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083200075,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083205911,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.08321059,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083215516,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083220339,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083224513,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083228763,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083233218,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083237339,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083241726,"data":"\n"}
+,{"stream_name":"stderr","time":7877.083251626,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7877.083254868,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7877.083258372,"data":"\n"}
+,{"stream_name":"stderr","time":7877.083261075,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":7877.083264028,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":7877.083266952,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":7877.083279935,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083283145,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.08329794,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083301928,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083305955,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083309711,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083313691,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083317561,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083320848,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083324163,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083327429,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":7877.083330753,"data":"\n"}
+,{"stream_name":"stderr","time":7877.083333848,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7877.083337062,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":8182.396618294,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":8182.396684428,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":8182.39669252,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8182.396698234,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396703727,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396708712,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396713454,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396718279,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396722935,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.39672967,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396738257,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396741634,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396745207,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396748435,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396751733,"data":"\n"}
+,{"stream_name":"stderr","time":8182.396769207,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8182.3967752,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":8182.396781153,"data":"\n"}
+,{"stream_name":"stderr","time":8182.396786567,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":8182.396805049,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":8182.39680904,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8182.396812779,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396816543,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396832263,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396837638,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396844692,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396847305,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396849689,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396852013,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396854847,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396870622,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396875023,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8182.396879024,"data":"\n"}
+,{"stream_name":"stderr","time":8182.396882662,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8182.39688652,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":8487.799234428,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":8487.799277741,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":8487.799284069,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8487.799288562,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799292897,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799297421,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799301769,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799306259,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799310557,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799314927,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799319101,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799323389,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799327796,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799332422,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799337032,"data":"\n"}
+,{"stream_name":"stderr","time":8487.799341161,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8487.799345476,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":8487.799362186,"data":"\n"}
+,{"stream_name":"stderr","time":8487.799365701,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":8487.799369647,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":8487.799373106,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8487.79937649,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799379854,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799383308,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799386827,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799390109,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799393674,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799396989,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799400605,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799404071,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799407592,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799411062,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8487.799414571,"data":"\n"}
+,{"stream_name":"stderr","time":8487.799417666,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8487.799421084,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":8789.722698927,"data":"  Fold 20/30: BestValCorr=0.5721 (302.8s)\n"}
+,{"stream_name":"stderr","time":8790.809321237,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":8790.809357874,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":8790.809364399,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8790.809369499,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809374291,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809379115,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809384027,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809388447,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809393278,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809398182,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809402773,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809407637,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809445653,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.80945005,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809454109,"data":"\n"}
+,{"stream_name":"stderr","time":8790.809457948,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8790.809462049,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":8790.809466688,"data":"\n"}
+,{"stream_name":"stderr","time":8790.809470506,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":8790.809475161,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":8790.809479268,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":8790.809483358,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809487503,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809491476,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809495574,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809499585,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809503678,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809507527,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809511568,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809515732,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809519805,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809524005,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":8790.809528456,"data":"\n"}
+,{"stream_name":"stderr","time":8790.809532324,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":8790.809536234,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":9092.804429127,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":9092.804475817,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":9092.804493089,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":9092.804498225,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804503197,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804508022,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804512845,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804517627,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804521782,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.80452589,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804547383,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804550418,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804552771,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804555077,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804557346,"data":"\n"}
+,{"stream_name":"stderr","time":9092.804559465,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":9092.804561677,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":9092.804564544,"data":"\n"}
+,{"stream_name":"stderr","time":9092.804566689,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":9092.804569094,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":9092.804571327,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":9092.80457361,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804575816,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804578039,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804581184,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804596075,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804599906,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804603679,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804607168,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804611154,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804614985,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.80463207,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9092.804635366,"data":"\n"}
+,{"stream_name":"stderr","time":9092.804638357,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":9092.804641482,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":9396.916672423,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":9396.916730813,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":9396.916737717,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":9396.916742429,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916746657,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916750812,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916754896,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916773017,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916776445,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916779729,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.91678315,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.91679019,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916792738,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916795,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.91679728,"data":"\n"}
+,{"stream_name":"stderr","time":9396.916799523,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":9396.916801729,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":9396.916813303,"data":"\n"}
+,{"stream_name":"stderr","time":9396.916817342,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":9396.916821544,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":9396.916825675,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":9396.916829671,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916833635,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916837153,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916840424,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916843585,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916846861,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916850421,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916853703,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.91685698,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916860259,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916863472,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9396.916866673,"data":"\n"}
+,{"stream_name":"stderr","time":9396.916869766,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":9396.916872888,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":9698.901839403,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":9698.901884915,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":9698.901890907,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":9698.901895568,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901900255,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901917828,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901921626,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901925168,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901928522,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901932069,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901935438,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901959416,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901967151,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901970589,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.901974094,"data":"\n"}
+,{"stream_name":"stderr","time":9698.901977405,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":9698.901980428,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":9698.901984346,"data":"\n"}
+,{"stream_name":"stderr","time":9698.901988104,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":9698.901991933,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":9698.901995348,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":9698.901998735,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902002153,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.9020054,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.9020087,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902012125,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902015566,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902018954,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902022333,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902025978,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.90202926,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902032668,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":9698.902036273,"data":"\n"}
+,{"stream_name":"stderr","time":9698.902039491,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":9698.902042891,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10001.015059949,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10001.015094287,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10001.015111748,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10001.015116255,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015120391,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015124525,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015128526,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015132744,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015136865,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015140924,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015144981,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015149019,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015153405,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015157479,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015161433,"data":"\n"}
+,{"stream_name":"stderr","time":10001.015165125,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10001.015169071,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10001.015173577,"data":"\n"}
+,{"stream_name":"stderr","time":10001.015177388,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10001.015181966,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10001.015185927,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10001.015190159,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015194011,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015197747,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015201759,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015205581,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015209498,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015213529,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015217642,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015222065,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015226031,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015230323,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10001.015234448,"data":"\n"}
+,{"stream_name":"stderr","time":10001.015238647,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10001.015242809,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":10306.021997945,"data":"  Fold 25/30: BestValCorr=0.5810 (305.8s)\n"}
+,{"stream_name":"stderr","time":10307.037327954,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10307.037365606,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10307.037371152,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10307.037376011,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037382752,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037391057,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037394334,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037397507,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037400612,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.03740371,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037406682,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037409699,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037412632,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037415617,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037419545,"data":"\n"}
+,{"stream_name":"stderr","time":10307.037438706,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10307.037444462,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10307.037450127,"data":"\n"}
+,{"stream_name":"stderr","time":10307.037455171,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10307.037460356,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10307.037464826,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10307.037469252,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037473796,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037478284,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037482854,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037487218,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037491704,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037496184,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037500626,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037510554,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037518478,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037556462,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10307.037561064,"data":"\n"}
+,{"stream_name":"stderr","time":10307.037564358,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10307.037567707,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10607.645096953,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10607.64514366,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10607.645150078,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10607.645155571,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645160745,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645165987,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645171496,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645176634,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645181786,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645187373,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645192495,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.64519758,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645202615,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.6452078,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645213062,"data":"\n"}
+,{"stream_name":"stderr","time":10607.645217987,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10607.645223145,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10607.645228892,"data":"\n"}
+,{"stream_name":"stderr","time":10607.645233801,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10607.645239357,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10607.645244519,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10607.645249752,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645254785,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645259898,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645264997,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645282419,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645287212,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645292036,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.64529695,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645314468,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645318416,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645322296,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10607.645326174,"data":"\n"}
+,{"stream_name":"stderr","time":10607.645329665,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10607.645333354,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10912.168805568,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10912.168857773,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10912.168862163,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10912.16886567,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168868767,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168871841,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168874763,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168877544,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168880392,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168883188,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168886015,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168888814,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.1688917,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168894498,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168897346,"data":"\n"}
+,{"stream_name":"stderr","time":10912.168900088,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10912.168903007,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":10912.168906107,"data":"\n"}
+,{"stream_name":"stderr","time":10912.168908787,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":10912.168911791,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":10912.168914568,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":10912.168917402,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168920187,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168922988,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168925818,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168928722,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.16897555,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168982497,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168985992,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168989347,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168992623,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168995948,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":10912.168999245,"data":"\n"}
+,{"stream_name":"stderr","time":10912.169002293,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":10912.1690055,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":11213.725570368,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":11213.725622943,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":11213.725629009,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":11213.725633328,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725637773,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725641978,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725648081,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725655218,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725658126,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725660944,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725663754,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725666563,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725669438,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725672231,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725675084,"data":"\n"}
+,{"stream_name":"stderr","time":11213.725677832,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":11213.72568061,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":11213.725683709,"data":"\n"}
+,{"stream_name":"stderr","time":11213.725687197,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":11213.725703213,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":11213.725708231,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":11213.725712591,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725717491,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.72572167,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725737866,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725741316,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725744605,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725747893,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.72575107,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725754326,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725757564,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725761062,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11213.725769844,"data":"\n"}
+,{"stream_name":"stderr","time":11213.725772514,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":11213.725774767,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":11515.275610354,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":11515.27565554,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":11515.275661859,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":11515.275666463,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275671191,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.27567563,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275679999,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275684587,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275688949,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275693203,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275697421,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275701627,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275705999,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275710172,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275714493,"data":"\n"}
+,{"stream_name":"stderr","time":11515.27571857,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":11515.275722992,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":11515.275727896,"data":"\n"}
+,{"stream_name":"stderr","time":11515.275732084,"data":"[transformers] \u001b[1mDebertaV2Model LOAD REPORT\u001b[0m from: microsoft/deberta-v3-large\n"}
+,{"stream_name":"stderr","time":11515.275736916,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":11515.275741036,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":11515.275758426,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275762084,"data":"mask_predictions.classifier.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275765649,"data":"mask_predictions.dense.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275769225,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275772762,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275776193,"data":"lm_predictions.lm_head.bias             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275779631,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275782835,"data":"mask_predictions.classifier.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275786276,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275789911,"data":"mask_predictions.dense.weight           | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275793396,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":11515.275796936,"data":"\n"}
+,{"stream_name":"stderr","time":11515.275800264,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":11515.275803587,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":11817.314397152,"data":"  Fold 30/30: BestValCorr=0.5738 (302.8s)\n"}
+,{"stream_name":"stdout","time":11817.755746707,"data":"DONE deberta_large_131 in 9096.4s | Dev r=0.5947 | Conf r=0.5940\n"}
+,{"stream_name":"stdout","time":11818.120819201,"data":"-rw-r--r-- 1 root root  17K Nov 29 23:12 deberta_large_131_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120850853,"data":"-rw-r--r-- 1 root root  64K Nov 29 23:12 deberta_large_131_conf_probs.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120856443,"data":"-rw-r--r-- 1 root root  17K Nov 29 23:12 deberta_large_131_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120860881,"data":"-rw-r--r-- 1 root root  64K Nov 29 23:12 deberta_large_131_dev_probs.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120865483,"data":"-rw-r--r-- 1 root root 2.5K Nov 29 23:12 deberta_large_131_test_gain.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120869708,"data":"-rw-r--r-- 1 root root 9.5K Nov 29 23:12 deberta_large_131_test_probs.npy\r\n"}
+,{"stream_name":"stdout","time":11818.12087578,"data":"-rw-r--r-- 1 root root  17K Nov 29 20:41 specter2_ta_131_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120883123,"data":"-rw-r--r-- 1 root root  64K Nov 29 20:41 specter2_ta_131_conf_probs.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120886058,"data":"-rw-r--r-- 1 root root  17K Nov 29 20:41 specter2_ta_131_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":11818.120888952,"data":"-rw-r--r-- 1 root root  64K Nov 29 20:41 specter2_ta_131_dev_probs.npy\r\n"}
+,{"stream_name":"stdout","time":11818.1208919,"data":"-rw-r--r-- 1 root root 2.5K Nov 29 20:41 specter2_ta_131_test_gain.npy\r\n"}
+,{"stream_name":"stdout","time":11818.12089496,"data":"-rw-r--r-- 1 root root 9.5K Nov 29 20:41 specter2_ta_131_test_probs.npy\r\n"}
+,{"stream_name":"stderr","time":11823.656666485,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11823.656706348,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11823.813530271,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11823.813569244,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11824.595913399,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":11824.786864847,"data":"[NbConvertApp] Writing 956083 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":11827.342117304,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":11828.031519216,"data":"[NbConvertApp] Writing 1112031 bytes to __results__.html\n"}
+]

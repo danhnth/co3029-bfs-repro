@@ -1,0 +1,49 @@
+[{"stream_name":"stderr","time":8.337764178,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.337816883,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.33782315,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.337827185,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.980846331,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.980879933,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.980885377,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.980889483,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":37.687244226,"data":"PyTorch: 2.11.0+cu130 | GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":38.45003726,"data":"Eval: 2038 Test: 596 Folds: 30\n"}
+,{"stream_name":"stdout","time":38.649823714,"data":"Extracting frozen bge_large_ta_144 (BAAI/bge-large-en-v1.5)...\n"}
+,{"stream_name":"stderr","time":38.959001573,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":38.959044056,"data":"\n"}
+,{"stream_name":"stderr","time":38.959049382,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":79.534591267,"data":"  Saved bge_large_ta_144_eval_emb.npy (2038, 1024)\n"}
+,{"stream_name":"stdout","time":86.95686045,"data":"  Saved bge_large_ta_144_test_emb.npy (596, 1024)\n"}
+,{"stream_name":"stdout","time":86.95689746,"data":"Extracting frozen specter2_ta_144 (allenai/specter2_base)...\n"}
+,{"stream_name":"stdout","time":101.265347597,"data":"  Saved specter2_ta_144_eval_emb.npy (2038, 768)\n"}
+,{"stream_name":"stdout","time":103.709153826,"data":"  Saved specter2_ta_144_test_emb.npy (596, 768)\n"}
+,{"stream_name":"stdout","time":103.709195944,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":103.709202142,"data":"TRAINING 30 FOLDS SPECTER2_TA_144 (allenai/specter2_base) | max_len=320\n"}
+,{"stream_name":"stdout","time":103.7092069,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":214.614025278,"data":"  Fold 01/30: BestValCorr=0.6291 (110.1s)\n"}
+,{"stream_name":"stdout","time":659.845729899,"data":"  Fold 05/30: BestValCorr=0.6418 (111.3s)\n"}
+,{"stream_name":"stdout","time":1216.419416211,"data":"  Fold 10/30: BestValCorr=0.6193 (111.2s)\n"}
+,{"stream_name":"stdout","time":1772.769414617,"data":"  Fold 15/30: BestValCorr=0.5881 (111.1s)\n"}
+,{"stream_name":"stdout","time":2328.099305024,"data":"  Fold 20/30: BestValCorr=0.6203 (111.1s)\n"}
+,{"stream_name":"stdout","time":2883.832426022,"data":"  Fold 25/30: BestValCorr=0.6520 (111.3s)\n"}
+,{"stream_name":"stdout","time":3440.41445298,"data":"  Fold 30/30: BestValCorr=0.6701 (111.0s)\n"}
+,{"stream_name":"stdout","time":3440.612085801,"data":"DONE specter2_ta_144 in 3336.0s | Dev r=0.6443 | Conf r=0.6474\n"}
+,{"stream_name":"stdout","time":3440.756500752,"data":"-rw-r--r-- 1 root root 8.0M Dec  2 20:06 bge_large_ta_144_eval_emb.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756539906,"data":"-rw-r--r-- 1 root root 2.4M Dec  2 20:06 bge_large_ta_144_test_emb.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756543481,"data":"-rw-r--r-- 1 root root  17K Dec  2 21:02 specter2_ta_144_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3440.75654592,"data":"-rw-r--r-- 1 root root  64K Dec  2 21:02 specter2_ta_144_conf_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756548235,"data":"-rw-r--r-- 1 root root  17K Dec  2 21:02 specter2_ta_144_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756550579,"data":"-rw-r--r-- 1 root root  64K Dec  2 21:02 specter2_ta_144_dev_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756552869,"data":"-rw-r--r-- 1 root root 6.0M Dec  2 20:06 specter2_ta_144_eval_emb.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756555637,"data":"-rw-r--r-- 1 root root 1.8M Dec  2 20:06 specter2_ta_144_test_emb.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756573342,"data":"-rw-r--r-- 1 root root 2.5K Dec  2 21:02 specter2_ta_144_test_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3440.756577446,"data":"-rw-r--r-- 1 root root 9.5K Dec  2 21:02 specter2_ta_144_test_probs.npy\r\n"}
+,{"stream_name":"stderr","time":3447.141223928,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3447.141255622,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3447.302386243,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3447.302413398,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3448.096431807,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3448.237717642,"data":"[NbConvertApp] Writing 582118 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3450.824138914,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3451.536612724,"data":"[NbConvertApp] Writing 816249 bytes to __results__.html\n"}
+]

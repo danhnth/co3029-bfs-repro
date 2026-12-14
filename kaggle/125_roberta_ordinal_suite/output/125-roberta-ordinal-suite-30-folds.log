@@ -1,0 +1,1063 @@
+[{"stream_name":"stderr","time":6.600897128,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.600954384,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.600959869,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.600963472,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.156190959,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.156231347,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.156237165,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.156241442,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":30.673121817,"data":"Python version: 3.13.16\n"}
+,{"stream_name":"stdout","time":30.673160498,"data":"PyTorch version: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":30.673167836,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":30.673191032,"data":"GPU Device: Tesla T4\n"}
+,{"stream_name":"stdout","time":30.857062173,"data":"Unpacking data payload...\n"}
+,{"stream_name":"stdout","time":30.85804734,"data":"Unpacked in 0.026s\n"}
+,{"stream_name":"stdout","time":30.858067418,"data":"Total train papers (with ICLP): 2494, Test papers: 596, Non-ICLP Eval: 2038\n"}
+,{"stream_name":"stdout","time":31.033237789,"data":"Loading tokenizer: FacebookAI/roberta-base...\n"}
+,{"stream_name":"stderr","time":31.101654538,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":31.101675872,"data":"\n"}
+,{"stream_name":"stderr","time":31.101679834,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":32.368097327,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":32.368125237,"data":"TRAINING 30 FOLDS ROBERTA-BASE (FP16 AUTOCAST) ON TESLA T4 GPU\n"}
+,{"stream_name":"stdout","time":32.368130891,"data":"================================================================================\n"}
+,{"stream_name":"stderr","time":37.986164024,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":37.986197756,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":37.986207824,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":37.986210901,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986213949,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986216953,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986219813,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.98622257,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.9862254,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.986228238,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.986240881,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.98624344,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.986245686,"data":"\n"}
+,{"stream_name":"stderr","time":37.986247992,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":37.986250196,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":37.986252751,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":37.986255216,"data":"\n"}
+,{"stream_name":"stderr","time":37.986257431,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":37.986259854,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":37.986262073,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":37.986264272,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986266542,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986268739,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986270941,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986273161,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":37.986275458,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.986277673000004,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.986279885,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.98628209,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":37.986284374,"data":"\n"}
+,{"stream_name":"stderr","time":37.986286509,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":37.986288706,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":37.986291112,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":66.829912604,"data":"Fold 01/30 [Seed   42, Fold 0]: Val AUC=0.7718, Gain Corr=0.5668 (34.5s)\n"}
+,{"stream_name":"stderr","time":66.910481703,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":66.910508724,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":66.910513507,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":66.910518285,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.91052264,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.91052663400001,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.91054812,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.910552771,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.91055708,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.910561391,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.91057743,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.910581864,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.910586489,"data":"\n"}
+,{"stream_name":"stderr","time":66.910590681,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":66.910599053,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":66.910603958,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":66.910608257,"data":"\n"}
+,{"stream_name":"stderr","time":66.910611705,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":66.910616365,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":66.910620117,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":66.910624525,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.910629099,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.910644312,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.910647796,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.910651713,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.910665007,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.910669013,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.910673112,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.910677061,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.910681105,"data":"\n"}
+,{"stream_name":"stderr","time":66.910685299,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":66.910689062,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":66.910693531,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":94.84164977,"data":"Fold 02/30 [Seed   42, Fold 1]: Val AUC=0.7755, Gain Corr=0.5454 (28.0s)\n"}
+,{"stream_name":"stderr","time":94.926744446,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":94.926779311,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":94.926785848,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":94.926792031,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926797128,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926802798,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926808992,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926814539,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926820218,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.926826292,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.926848204,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.926854144,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.92685908,"data":"\n"}
+,{"stream_name":"stderr","time":94.926862878,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":94.926866954,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":94.926871869,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":94.926876898,"data":"\n"}
+,{"stream_name":"stderr","time":94.926880924,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":94.92688512,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":94.926889386,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":94.92689424,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926897879,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926902324,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926906082,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926910574,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":94.926914375,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.926918272,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.926921994,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.926926173,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":94.926930229,"data":"\n"}
+,{"stream_name":"stderr","time":94.926933394,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":94.92693654199999,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":94.926940015,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":123.58552016,"data":"Fold 03/30 [Seed   42, Fold 2]: Val AUC=0.7985, Gain Corr=0.6049 (28.7s)\n"}
+,{"stream_name":"stderr","time":123.662734219,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":123.662756276,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":123.662761195,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":123.662764893,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.66276864,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.6627724,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.66277606,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.66277943,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.662782767,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662786165,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662806497,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662809313,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662811538,"data":"\n"}
+,{"stream_name":"stderr","time":123.66281407,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":123.66281638,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":123.66281909,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":123.662821574,"data":"\n"}
+,{"stream_name":"stderr","time":123.662823747,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":123.662826191,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":123.662828472,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":123.662830781,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.662833001,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.662835295,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.662838467,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.662858024,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":123.662861732,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662865468,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662869591,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662873487,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":123.662877383,"data":"\n"}
+,{"stream_name":"stderr","time":123.662880554,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":123.662884036,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":123.662887671,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":152.018325471,"data":"Fold 04/30 [Seed   42, Fold 3]: Val AUC=0.7649, Gain Corr=0.5405 (28.5s)\n"}
+,{"stream_name":"stderr","time":152.103925795,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":152.103958142,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":152.103965024,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":152.103970707,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.103975472,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.103981053,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.103986405,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.103991966,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.103997899,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.104018642,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.104038657,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.104044202,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.104048713,"data":"\n"}
+,{"stream_name":"stderr","time":152.104052392,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":152.104056009,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":152.104060187,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":152.104064003,"data":"\n"}
+,{"stream_name":"stderr","time":152.104066895,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":152.104070072,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":152.104073368,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":152.10407652,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.104079787,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.104083775,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.104087454,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.104091359,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":152.104094736,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.104098323,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.10410166,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.10410647,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":152.104110251,"data":"\n"}
+,{"stream_name":"stderr","time":152.104114822,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":152.104119104,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":152.104123719,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":180.304301078,"data":"Fold 05/30 [Seed   42, Fold 4]: Val AUC=0.7717, Gain Corr=0.5986 (28.3s)\n"}
+,{"stream_name":"stderr","time":180.384431748,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":180.384488166,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":180.384494402,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":180.384498471,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384502814,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384506851,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384512382,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.38451603,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384519685,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384543577,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384546653,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384549013,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384551471,"data":"\n"}
+,{"stream_name":"stderr","time":180.384553803,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":180.384556152,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":180.384558906,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":180.384561471,"data":"\n"}
+,{"stream_name":"stderr","time":180.384563744,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":180.38456629,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":180.384568711,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":180.384571874,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384588183,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384592403,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384596364,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.384600072,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":180.38460453,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384608044,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384611566,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384614942,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":180.384618372,"data":"\n"}
+,{"stream_name":"stderr","time":180.384621632,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":180.384624969,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":180.384628768,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":208.67635148,"data":"Fold 06/30 [Seed  123, Fold 0]: Val AUC=0.7704, Gain Corr=0.5134 (28.4s)\n"}
+,{"stream_name":"stderr","time":208.760423423,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":208.760451765,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":208.760457173,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":208.760463014,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760472611,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.76047579,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760478674,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760481489,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760484431,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.76049956,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.760502051,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.760504307,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.760506513,"data":"\n"}
+,{"stream_name":"stderr","time":208.760508875,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":208.760511085,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":208.760513503,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":208.760515903,"data":"\n"}
+,{"stream_name":"stderr","time":208.760518082,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":208.76052046,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":208.760522656,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":208.760524827,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760527078,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.76052925,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760531415,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760533577,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":208.760536068,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.760538653,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.760541074,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.760543261,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":208.760545588,"data":"\n"}
+,{"stream_name":"stderr","time":208.760547706,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":208.760549885,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":208.760552285,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":236.984368359,"data":"Fold 07/30 [Seed  123, Fold 1]: Val AUC=0.7626, Gain Corr=0.5637 (28.3s)\n"}
+,{"stream_name":"stderr","time":237.051926407,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":237.051955024,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":237.05196097,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":237.051965401,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.051970067,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.051974663,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.051979339,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.051983826,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.052000729,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052005427,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052010016,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052014853,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052047903,"data":"\n"}
+,{"stream_name":"stderr","time":237.052057242,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":237.052062218,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":237.052066625,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":237.052071231,"data":"\n"}
+,{"stream_name":"stderr","time":237.052075194,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":237.052079693,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":237.052083362,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":237.052087867,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.052092289,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.052096442,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.052100469,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.052104705,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":237.052109106,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052113087,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052117077,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052121368,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":237.052125722,"data":"\n"}
+,{"stream_name":"stderr","time":237.052129527,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":237.052134196,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":237.052138563,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":265.250495711,"data":"Fold 08/30 [Seed  123, Fold 2]: Val AUC=0.7663, Gain Corr=0.5706 (28.3s)\n"}
+,{"stream_name":"stderr","time":265.335497985,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":265.33553003,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":265.33553676,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":265.335542563,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335548133,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335553073,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335558128,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335563403,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335583395,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335586654,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335590354,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335599103,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335602858,"data":"\n"}
+,{"stream_name":"stderr","time":265.335607386,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":265.335611609,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":265.335616015,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":265.335619453,"data":"\n"}
+,{"stream_name":"stderr","time":265.335622595,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":265.33562609,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":265.335630414,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":265.335634381,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335639224,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335643196,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335647197,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.3356511,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":265.335654846,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335659381,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335663635,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335667934,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":265.335671569,"data":"\n"}
+,{"stream_name":"stderr","time":265.335675183,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":265.335679534,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":265.335683873,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":293.563856642,"data":"Fold 09/30 [Seed  123, Fold 3]: Val AUC=0.7698, Gain Corr=0.5872 (28.3s)\n"}
+,{"stream_name":"stderr","time":293.643470814,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":293.643496795,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":293.643528588,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":293.643533054,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643536889,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643541275,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643545774,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643549517,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643565805,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.643569768,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.643575519,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.643583034,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.643585719,"data":"\n"}
+,{"stream_name":"stderr","time":293.643588147,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":293.643590656,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":293.643593487,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":293.643596279,"data":"\n"}
+,{"stream_name":"stderr","time":293.643598664,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":293.643601395,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":293.643603872,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":293.643606419,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643609467,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643626674,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643631279,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643635581,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":293.643639627,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.643644033,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.64364811,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.643651817,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":293.643655485,"data":"\n"}
+,{"stream_name":"stderr","time":293.643658934,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":293.643662509,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":293.643666546,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":321.895856653,"data":"Fold 10/30 [Seed  123, Fold 4]: Val AUC=0.7852, Gain Corr=0.5627 (28.3s)\n"}
+,{"stream_name":"stderr","time":321.983736352,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":321.983768549,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":321.983790523,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":321.983796016,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983801169,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983806255,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983811343,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983816189,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983838339,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983841341,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983843801,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983846164,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983848577,"data":"\n"}
+,{"stream_name":"stderr","time":321.983850832,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":321.983853169,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":321.983855943,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":321.983858487,"data":"\n"}
+,{"stream_name":"stderr","time":321.98386072,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":321.983863351,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":321.983865677,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":321.983867973,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983870264,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983872565,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983874865,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983877159,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":321.983879451,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983881765,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983884439,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983886891,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":321.983889299,"data":"\n"}
+,{"stream_name":"stderr","time":321.983891537,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":321.983893898,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":321.983896419,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":350.214674582,"data":"Fold 11/30 [Seed 2026, Fold 0]: Val AUC=0.7986, Gain Corr=0.6108 (28.3s)\n"}
+,{"stream_name":"stderr","time":350.287778273,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":350.287800418,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":350.287804971,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":350.287808552,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287812512,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287821909,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287824441,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287849935,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.28785437,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287858073,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287862034,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287866059,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287869441,"data":"\n"}
+,{"stream_name":"stderr","time":350.287872541,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":350.287875794,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":350.287879381,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":350.287882959,"data":"\n"}
+,{"stream_name":"stderr","time":350.287886031,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":350.287890489,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":350.287899654,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":350.287902096,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287904265,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287906506,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287908655,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.287910819,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":350.28791298,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287915145,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287917294,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287919464,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":350.287921631,"data":"\n"}
+,{"stream_name":"stderr","time":350.287923716,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":350.287925849,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":350.287928286,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":378.612863011,"data":"Fold 12/30 [Seed 2026, Fold 1]: Val AUC=0.7624, Gain Corr=0.5781 (28.4s)\n"}
+,{"stream_name":"stderr","time":378.697341095,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":378.697372629,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":378.697378487,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":378.697384132,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697388849,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697393268,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697397727,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697415967,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697419396,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.697422731,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.697425985,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.697429151,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.69743389,"data":"\n"}
+,{"stream_name":"stderr","time":378.697437193,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":378.697441881,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":378.69744563,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":378.697449833,"data":"\n"}
+,{"stream_name":"stderr","time":378.697453412,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":378.697457798,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":378.697461556,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":378.697465451,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697469337,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.6974726,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697475866,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697479068,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":378.697482367,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.697485537,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.697488746,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.697491933,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":378.697495175,"data":"\n"}
+,{"stream_name":"stderr","time":378.697498215,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":378.697501478,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":378.697505047,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":406.938299392,"data":"Fold 13/30 [Seed 2026, Fold 2]: Val AUC=0.7933, Gain Corr=0.6003 (28.4s)\n"}
+,{"stream_name":"stderr","time":407.02199145,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":407.022017829,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":407.022045525,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":407.022050152,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022053627,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022056975,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022060887,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022080358,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022083095,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.022085316,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.022087521,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.022089767,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.02209206,"data":"\n"}
+,{"stream_name":"stderr","time":407.022094211,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":407.022096459,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":407.022099006,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":407.022101517,"data":"\n"}
+,{"stream_name":"stderr","time":407.022103623,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":407.022106058,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":407.022108257,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":407.022110514,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022112695,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022114885,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022118015,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022134752,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":407.022138504,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.022142247,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.022145509,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.022149398,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":407.022153137,"data":"\n"}
+,{"stream_name":"stderr","time":407.022156347,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":407.022159492,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":407.02216316,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":435.17145582,"data":"Fold 14/30 [Seed 2026, Fold 3]: Val AUC=0.7458, Gain Corr=0.5368 (28.2s)\n"}
+,{"stream_name":"stderr","time":435.254917708,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":435.254950724,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":435.254957889,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":435.254964279,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.254970412,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.254975969,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.254996505,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.255000887,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.25500444,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255008094,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255012179,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255016065,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255042292,"data":"\n"}
+,{"stream_name":"stderr","time":435.255048437,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":435.255052239,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":435.255057033,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":435.25506134,"data":"\n"}
+,{"stream_name":"stderr","time":435.255065154,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":435.255069297,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":435.255073102,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":435.255076952,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.255080466,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.255084258,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.255097164,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.255101151,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":435.255104807,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255109147,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255113003,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255116944,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":435.255120674,"data":"\n"}
+,{"stream_name":"stderr","time":435.255124352,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":435.255128073,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":435.255132086,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":463.538155454,"data":"Fold 15/30 [Seed 2026, Fold 4]: Val AUC=0.7410, Gain Corr=0.4852 (28.3s)\n"}
+,{"stream_name":"stderr","time":463.621633157,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":463.621663279,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":463.621668735,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":463.62167255,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.62167611899997,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621679574,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621701565,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621704487,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621726722,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621730843,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621734767,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621738586,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621742574,"data":"\n"}
+,{"stream_name":"stderr","time":463.621746316,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":463.621750249,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":463.621754843,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":463.621758825,"data":"\n"}
+,{"stream_name":"stderr","time":463.621762307,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":463.621766236,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":463.621770068,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":463.621773604,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621777466,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621781467,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621784958,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621788487,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":463.621792102,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621795541,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621799161,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621802626,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":463.621806192,"data":"\n"}
+,{"stream_name":"stderr","time":463.621811152,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":463.62181461,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":463.621820271,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":491.987894798,"data":"Fold 16/30 [Seed    7, Fold 0]: Val AUC=0.7615, Gain Corr=0.5927 (28.4s)\n"}
+,{"stream_name":"stderr","time":492.074125794,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":492.074153956,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":492.074159043,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":492.074163564,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074168022,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074172435,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074191618,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074195748,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074210669,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.074213916,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.07421708,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.0742206,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.07422382,"data":"\n"}
+,{"stream_name":"stderr","time":492.074226989,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":492.074230179,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":492.074233765,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":492.074239177,"data":"\n"}
+,{"stream_name":"stderr","time":492.074247264,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":492.074249969,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":492.074252237,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":492.074254416,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074257136,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074273574,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074277264,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074281055,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":492.074284735,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.074288617,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.074292221,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.074295597,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":492.074298918,"data":"\n"}
+,{"stream_name":"stderr","time":492.074301998,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":492.074305144,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":492.074308594,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":520.619917551,"data":"Fold 17/30 [Seed    7, Fold 1]: Val AUC=0.7956, Gain Corr=0.5963 (28.6s)\n"}
+,{"stream_name":"stderr","time":520.696082918,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":520.69610624,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":520.696109522,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":520.696112083,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696114398,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696137313,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.69615119,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696155462,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696158918,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696162188,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696165496,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696168864,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696172076,"data":"\n"}
+,{"stream_name":"stderr","time":520.696175343,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":520.696178664,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":520.696185637,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":520.696188594,"data":"\n"}
+,{"stream_name":"stderr","time":520.696190686,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":520.696193076,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":520.696195278,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":520.696197548,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696199824,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696202019,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696204544,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696206737,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":520.696209009,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696211205,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696213387,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696215583,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":520.696217815,"data":"\n"}
+,{"stream_name":"stderr","time":520.696219922,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":520.696222095,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":520.696224444,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":548.956921183,"data":"Fold 18/30 [Seed    7, Fold 2]: Val AUC=0.8144, Gain Corr=0.6326 (28.3s)\n"}
+,{"stream_name":"stderr","time":549.040191773,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":549.040220678,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":549.040226088,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":549.040230403,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040234665,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040272664,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.04027741,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040281253,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040284526,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.040287805,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.04029102,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.040294623,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.040297807,"data":"\n"}
+,{"stream_name":"stderr","time":549.040300992,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":549.0403044,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":549.04030811,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":549.040311682,"data":"\n"}
+,{"stream_name":"stderr","time":549.040314826,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":549.040318446,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":549.040321657,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":549.040324991,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040334293,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.04033671,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040339187,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040341408,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":549.040343579,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.040346506,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.040361687,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.040365623,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":549.040369522,"data":"\n"}
+,{"stream_name":"stderr","time":549.040373447,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":549.040377268,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":549.040381053,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":577.319525179,"data":"Fold 19/30 [Seed    7, Fold 3]: Val AUC=0.7891, Gain Corr=0.6003 (28.3s)\n"}
+,{"stream_name":"stderr","time":577.400653633,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":577.400679918,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":577.400683256,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":577.400685649,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400688016,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400700797,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400703279,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400706525,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400722479,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400726024,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400729842,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400736985,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400740887,"data":"\n"}
+,{"stream_name":"stderr","time":577.400744159,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":577.400747492,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":577.400751078,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":577.400754767,"data":"\n"}
+,{"stream_name":"stderr","time":577.400757894,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":577.400761546,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":577.40076492,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":577.400773601,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400776512,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400778897,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400781202,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.400783462,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":577.40078563,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400787855,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400790109,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400792427,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":577.400794742,"data":"\n"}
+,{"stream_name":"stderr","time":577.400796909,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":577.400799227,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":577.400801765,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":605.649560954,"data":"Fold 20/30 [Seed    7, Fold 4]: Val AUC=0.7817, Gain Corr=0.5775 (28.4s)\n"}
+,{"stream_name":"stderr","time":605.726769747,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":605.726799724,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":605.726805095,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":605.726809334,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726813825,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726832027,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726835493,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726838708,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.72684191,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726845204,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726848406,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726851652,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726859676,"data":"\n"}
+,{"stream_name":"stderr","time":605.726862122,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":605.726864432,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":605.726867255,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":605.726869699,"data":"\n"}
+,{"stream_name":"stderr","time":605.726871789,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":605.726874281,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":605.726876519,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":605.72687871,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726880881,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.72688316,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726885369,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726887552,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":605.726889732,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726891999,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726894177,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726896437,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":605.726898619,"data":"\n"}
+,{"stream_name":"stderr","time":605.726900721,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":605.726902892,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":605.726905316,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":634.008918027,"data":"Fold 21/30 [Seed   99, Fold 0]: Val AUC=0.7753, Gain Corr=0.5333 (28.3s)\n"}
+,{"stream_name":"stderr","time":634.081916984,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":634.081942892,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":634.081947312,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":634.081950794,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.081971035,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.081973576,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.081975831,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.081978075,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.081980262,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.081982426,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.081984686,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.08198687,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.081989047,"data":"\n"}
+,{"stream_name":"stderr","time":634.081991201,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":634.081993632,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":634.081996144,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":634.081998537,"data":"\n"}
+,{"stream_name":"stderr","time":634.082000602,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":634.082003052,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":634.082005209,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":634.082007361,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.08200961,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.082011847,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.082014001,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.082016166,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":634.082056481,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.082060525,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.082063745,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.082066997,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":634.082070203,"data":"\n"}
+,{"stream_name":"stderr","time":634.082073279,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":634.082076399,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":634.082080075,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":662.33514556,"data":"Fold 22/30 [Seed   99, Fold 1]: Val AUC=0.7930, Gain Corr=0.5585 (28.4s)\n"}
+,{"stream_name":"stderr","time":662.421658666,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":662.421688061,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":662.421693689,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":662.421698228,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421717348,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421721939,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421725764,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421729797,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421733615,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421737165,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421740529,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421743759,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421747056,"data":"\n"}
+,{"stream_name":"stderr","time":662.421750179,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":662.421753272,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":662.421762352,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":662.421766002,"data":"\n"}
+,{"stream_name":"stderr","time":662.421768104,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":662.421770543,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":662.421772717,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":662.421774947,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421777104,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421779254,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421781423,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421783704,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":662.421785862,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421788016,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421790182,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421792429,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":662.421794604,"data":"\n"}
+,{"stream_name":"stderr","time":662.421796684,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":662.421799207,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":662.421820004,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":690.700261792,"data":"Fold 23/30 [Seed   99, Fold 2]: Val AUC=0.7858, Gain Corr=0.6134 (28.3s)\n"}
+,{"stream_name":"stderr","time":690.773070055,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":690.77310102,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":690.773104784,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":690.773107374,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773136684,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773144564,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773148564,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.77315263,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773156558,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.77316001,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.773163514,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.773166901,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.773170446,"data":"\n"}
+,{"stream_name":"stderr","time":690.773173836,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":690.773177269,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":690.773183004,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":690.773190246,"data":"\n"}
+,{"stream_name":"stderr","time":690.773192508,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":690.773195076,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":690.773197405,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":690.773199721,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773202155,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773204556,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773206852,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773209156,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":690.773211543,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.773213861,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.773216205,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.773218947,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":690.773234318,"data":"\n"}
+,{"stream_name":"stderr","time":690.773238095,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":690.773242088,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":690.773246449,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":719.149776517,"data":"Fold 24/30 [Seed   99, Fold 3]: Val AUC=0.7979, Gain Corr=0.5686 (28.5s)\n"}
+,{"stream_name":"stderr","time":719.234887946,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":719.234915517,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":719.234921122,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":719.23494207,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234944709,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234946894,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234949135,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234951305,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234953539,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.234955773,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.234958044,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.234960315,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.234962612,"data":"\n"}
+,{"stream_name":"stderr","time":719.234964786,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":719.234966979,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":719.234969486,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":719.234971898,"data":"\n"}
+,{"stream_name":"stderr","time":719.234973979,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":719.234976327,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":719.234978488,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":719.234980658,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234982836,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234985004,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234987188,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.234989894,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":719.23499229,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.234994527,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.234996693,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.234998945,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":719.235001124,"data":"\n"}
+,{"stream_name":"stderr","time":719.235003231,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":719.235005493,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":719.235007863,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":747.577090875,"data":"Fold 25/30 [Seed   99, Fold 4]: Val AUC=0.7361, Gain Corr=0.4542 (28.4s)\n"}
+,{"stream_name":"stderr","time":747.660873044,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":747.660897926,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":747.660902529,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":747.660922045,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.660937606,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.660941391,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.660945274,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.660949064,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.660952804,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.660957319,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.660960729,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.660963962,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.660967242,"data":"\n"}
+,{"stream_name":"stderr","time":747.660970349,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":747.660973593,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":747.66097746,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":747.660986778,"data":"\n"}
+,{"stream_name":"stderr","time":747.661000902,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":747.661004986,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":747.661008443,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":747.661011347,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.661014286,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.661017205,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.661020284,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.66102391,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":747.661047061,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.661050781,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.661054297,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.661057707,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":747.661060859,"data":"\n"}
+,{"stream_name":"stderr","time":747.661063878,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":747.661067439,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":747.661071218,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":775.984451928,"data":"Fold 26/30 [Seed 2027, Fold 0]: Val AUC=0.7916, Gain Corr=0.5555 (28.4s)\n"}
+,{"stream_name":"stderr","time":776.069142368,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":776.069171996,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":776.069177385,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":776.069196174,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069200188,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069204092,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069210822,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069214226,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069217449,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069220697,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069223996,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069227301,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069230659,"data":"\n"}
+,{"stream_name":"stderr","time":776.069233809,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":776.069237144,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":776.069240822,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":776.069244384,"data":"\n"}
+,{"stream_name":"stderr","time":776.069247618,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":776.069253019,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":776.069256284,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":776.069266594,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069270994,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.06927468,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069279024,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069282957,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":776.069286268,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069289136,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069292059,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069295169,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":776.069298306,"data":"\n"}
+,{"stream_name":"stderr","time":776.069301361,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":776.069304361,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":776.069308087,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":804.381989615,"data":"Fold 27/30 [Seed 2027, Fold 1]: Val AUC=0.7894, Gain Corr=0.5595 (28.4s)\n"}
+,{"stream_name":"stderr","time":804.453272176,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":804.453300485,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":804.453306593,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":804.453324738,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.45332918,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453332896,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453336485,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453339868,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453343793,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.453347491,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.453351006,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.453354233,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.45335745,"data":"\n"}
+,{"stream_name":"stderr","time":804.453360537,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":804.453363775,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":804.453367382,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":804.453370977,"data":"\n"}
+,{"stream_name":"stderr","time":804.453373986,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":804.453377468,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":804.453380647,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":804.45338387,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453387058,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453390382,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453395267,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453402844,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":804.453405068,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.453407256,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.453410016,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.453426123,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":804.453430011,"data":"\n"}
+,{"stream_name":"stderr","time":804.453433828,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":804.453438053,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":804.453442341,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":832.915939713,"data":"Fold 28/30 [Seed 2027, Fold 2]: Val AUC=0.7392, Gain Corr=0.5561 (28.6s)\n"}
+,{"stream_name":"stderr","time":833.000431762,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":833.00046069,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":833.000484329,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":833.000501705,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000505463,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000509242,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.00051301,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.00051681,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000520668,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000524042,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000527299,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000530495,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000540665,"data":"\n"}
+,{"stream_name":"stderr","time":833.000543949,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":833.000548972,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":833.000555561,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":833.000558118,"data":"\n"}
+,{"stream_name":"stderr","time":833.000560242,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":833.000562642,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":833.000564839,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":833.000567097,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000569262,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000571428,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000573597,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000575835,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":833.000577995,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000580155,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000582322,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000584558,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":833.000587583,"data":"\n"}
+,{"stream_name":"stderr","time":833.000601924,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":833.000605783,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":833.000609741,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":861.276097987,"data":"Fold 29/30 [Seed 2027, Fold 3]: Val AUC=0.7656, Gain Corr=0.5141 (28.3s)\n"}
+,{"stream_name":"stderr","time":861.347638714,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":861.347666341,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":861.347686209,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":861.347690888,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347695157,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347699471,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347703485,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347707321,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347711208,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347715088,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347719095,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347723806,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347727897,"data":"\n"}
+,{"stream_name":"stderr","time":861.347731759,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":861.347736311,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":861.347741189,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":861.347745045,"data":"\n"}
+,{"stream_name":"stderr","time":861.347748131,"data":"[transformers] \u001b[1mRobertaForSequenceClassification LOAD REPORT\u001b[0m from: FacebookAI/roberta-base\n"}
+,{"stream_name":"stderr","time":861.347751679,"data":"Key                        | Status     | \n"}
+,{"stream_name":"stderr","time":861.34775479,"data":"---------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":861.347758425,"data":"lm_head.dense.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347762003,"data":"lm_head.layer_norm.bias    | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347765917,"data":"lm_head.layer_norm.weight  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347769891,"data":"lm_head.dense.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347774005,"data":"lm_head.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":861.347778843,"data":"classifier.out_proj.bias   | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347782993,"data":"classifier.dense.bias      | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347787011,"data":"classifier.dense.weight    | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347790954,"data":"classifier.out_proj.weight | MISSING    | \n"}
+,{"stream_name":"stderr","time":861.347795175,"data":"\n"}
+,{"stream_name":"stderr","time":861.347799064,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":861.347803047,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":861.34780794,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":889.441710977,"data":"Fold 30/30 [Seed 2027, Fold 4]: Val AUC=0.7871, Gain Corr=0.6003 (28.3s)\n"}
+,{"stream_name":"stdout","time":889.441752314,"data":"All 30 folds completed in 857.3s.\n"}
+,{"stream_name":"stdout","time":889.494064296,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":889.494105133,"data":"ROBERTA-BASE ORDINAL SUITE EVALUATION RESULTS\n"}
+,{"stream_name":"stdout","time":889.494109441,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":889.494113175,"data":"Dev AUC (P_pos):   0.7834 | Gain Pearson: 0.5855 | Spearman: 0.5694\n"}
+,{"stream_name":"stdout","time":889.494116427,"data":"Conf AUC (P_pos):  0.7898 | Gain Pearson: 0.5911 | Spearman: 0.5770\n"}
+,{"stream_name":"stdout","time":889.494118792,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":889.494121104,"data":"HEPTA-TRANSFORMER ENSEMBLE RESULTS\n"}
+,{"stream_name":"stdout","time":889.494123312,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":889.494125619,"data":"Hepta Dev Gain Corr:  0.6724 (Spearman: 0.6512)\n"}
+,{"stream_name":"stdout","time":889.494127924,"data":"Hepta Conf Gain Corr: 0.6778 (Spearman: 0.6556)\n"}
+,{"stream_name":"stdout","time":889.494130143,"data":"Verification summary saved to verification_summary.json\n"}
+,{"stream_name":"stderr","time":895.260748758,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":895.260785591,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":895.394139247,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":895.39417064,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":896.187269719,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":896.335983593,"data":"[NbConvertApp] Writing 907613 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":898.985699557,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":899.582722738,"data":"[NbConvertApp] Writing 1136294 bytes to __results__.html\n"}
+]

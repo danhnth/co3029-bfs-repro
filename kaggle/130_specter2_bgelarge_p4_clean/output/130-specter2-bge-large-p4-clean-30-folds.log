@@ -1,0 +1,56 @@
+[{"stream_name":"stderr","time":7.422508325,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.4225814119999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.422586786,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.422591936,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.994934846,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.994963048,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.994967702,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.9949711820000005,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":33.809550134,"data":"PyTorch: 2.11.0+cu130 | GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":34.096774319,"data":"Eval: 2038 Test: 596 Folds: 30\n"}
+,{"stream_name":"stderr","time":34.262641724,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":34.26267096,"data":"\n"}
+,{"stream_name":"stderr","time":34.262674293,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":34.289129027,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":34.289159101,"data":"TRAINING 30 FOLDS SPECTER2_P4_CLEAN (allenai/specter2_base) | 117 Recipe (4 ep, best_val_corr)\n"}
+,{"stream_name":"stdout","time":34.289165818,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":71.118729286,"data":"  Fold 01/30: BestValCorr=0.6531 (36.4s)\n"}
+,{"stream_name":"stdout","time":170.404364605,"data":"  Fold 05/30: BestValCorr=0.6506 (24.6s)\n"}
+,{"stream_name":"stdout","time":294.27871861,"data":"  Fold 10/30: BestValCorr=0.6787 (24.9s)\n"}
+,{"stream_name":"stdout","time":417.637083199,"data":"  Fold 15/30: BestValCorr=0.6447 (25.0s)\n"}
+,{"stream_name":"stdout","time":540.813672543,"data":"  Fold 20/30: BestValCorr=0.6307 (24.6s)\n"}
+,{"stream_name":"stdout","time":664.152221319,"data":"  Fold 25/30: BestValCorr=0.6665 (24.6s)\n"}
+,{"stream_name":"stdout","time":787.869829861,"data":"  Fold 30/30: BestValCorr=0.7066 (24.9s)\n"}
+,{"stream_name":"stdout","time":787.948550245,"data":"DONE specter2_p4_clean in 753.2s | Dev r=0.6703 | Conf r=0.6687\n"}
+,{"stream_name":"stdout","time":788.040508848,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":788.040531777,"data":"TRAINING 30 FOLDS BGE_LARGE_CLEAN (BAAI/bge-large-en-v1.5) | 117 Recipe (4 ep, best_val_corr)\n"}
+,{"stream_name":"stdout","time":788.040537935,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":873.50340427,"data":"  Fold 01/30: BestValCorr=0.6593 (85.1s)\n"}
+,{"stream_name":"stdout","time":1181.914281592,"data":"  Fold 05/30: BestValCorr=0.6776 (77.0s)\n"}
+,{"stream_name":"stdout","time":1568.541272928,"data":"  Fold 10/30: BestValCorr=0.6386 (77.7s)\n"}
+,{"stream_name":"stdout","time":1953.802790049,"data":"  Fold 15/30: BestValCorr=0.6300 (77.7s)\n"}
+,{"stream_name":"stdout","time":2340.164125655,"data":"  Fold 20/30: BestValCorr=0.6350 (77.3s)\n"}
+,{"stream_name":"stdout","time":2727.266195586,"data":"  Fold 25/30: BestValCorr=0.6918 (77.7s)\n"}
+,{"stream_name":"stdout","time":3111.91864553,"data":"  Fold 30/30: BestValCorr=0.6958 (76.0s)\n"}
+,{"stream_name":"stdout","time":3112.041116694,"data":"DONE bge_large_clean in 2323.6s | Dev r=0.6658 | Conf r=0.6694\n"}
+,{"stream_name":"stdout","time":3112.193306375,"data":"-rw-r--r-- 1 root root  17K Nov 27 11:23 bge_large_clean_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193344702,"data":"-rw-r--r-- 1 root root  64K Nov 27 11:23 bge_large_clean_conf_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193352774,"data":"-rw-r--r-- 1 root root  17K Nov 27 11:23 bge_large_clean_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3112.19335757,"data":"-rw-r--r-- 1 root root  64K Nov 27 11:23 bge_large_clean_dev_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193362058,"data":"-rw-r--r-- 1 root root 2.5K Nov 27 11:23 bge_large_clean_test_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193366371,"data":"-rw-r--r-- 1 root root 9.5K Nov 27 11:23 bge_large_clean_test_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193375598,"data":"-rw-r--r-- 1 root root  17K Nov 27 10:45 specter2_p4_clean_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193378771,"data":"-rw-r--r-- 1 root root  64K Nov 27 10:45 specter2_p4_clean_conf_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193381726,"data":"-rw-r--r-- 1 root root  17K Nov 27 10:45 specter2_p4_clean_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193384608,"data":"-rw-r--r-- 1 root root  64K Nov 27 10:45 specter2_p4_clean_dev_probs.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193387497,"data":"-rw-r--r-- 1 root root 2.5K Nov 27 10:45 specter2_p4_clean_test_gain.npy\r\n"}
+,{"stream_name":"stdout","time":3112.193390466,"data":"-rw-r--r-- 1 root root 9.5K Nov 27 10:45 specter2_p4_clean_test_probs.npy\r\n"}
+,{"stream_name":"stderr","time":3117.819535342,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3117.819571783,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3117.952223207,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3117.952263416,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3118.671158821,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3118.841814502,"data":"[NbConvertApp] Writing 904132 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3121.370542658,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3121.991242912,"data":"[NbConvertApp] Writing 1054578 bytes to __results__.html\n"}
+]

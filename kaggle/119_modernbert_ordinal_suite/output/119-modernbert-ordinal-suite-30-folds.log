@@ -1,0 +1,645 @@
+[{"stream_name":"stderr","time":11.900225156,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.900272598,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.900291171,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.900296257,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.629703137,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.629746025,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.629751804,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.629756361,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":65.12580302,"data":"Python version: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":65.125835861,"data":"PyTorch version: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":65.125839692,"data":"Transformers version: 5.20.2\n"}
+,{"stream_name":"stdout","time":65.125842568,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":65.125845444,"data":"GPU Device: Tesla T4\n"}
+,{"stream_name":"stdout","time":65.269944119,"data":"Unpacking data payload...\n"}
+,{"stream_name":"stdout","time":65.269979702,"data":"Unpacked in 0.021s\n"}
+,{"stream_name":"stdout","time":65.269985112,"data":"Total train papers (with ICLP): 2494, Test papers: 596, Non-ICLP Eval: 2038\n"}
+,{"stream_name":"stdout","time":65.450472608,"data":"Loading tokenizer: answerdotai/ModernBERT-base...\n"}
+,{"stream_name":"stderr","time":65.589697442,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":65.589746267,"data":"\n"}
+,{"stream_name":"stderr","time":65.589753081,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":66.833468881,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":66.833513586,"data":"TRAINING 30 FOLDS MODERNBERT (ICLP AUGMENTED) ON TESLA T4 GPU\n"}
+,{"stream_name":"stdout","time":66.833533888,"data":"================================================================================\n"}
+,{"stream_name":"stderr","time":74.11867376,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":74.118711066,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":74.118719345,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":74.118729138,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":74.118732756,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":74.118735948,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":74.118739063,"data":"\n"}
+,{"stream_name":"stderr","time":74.11874206,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":74.118745142,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":74.118748574,"data":"\n"}
+,{"stream_name":"stderr","time":74.118762056,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":74.118764938,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":74.118767494,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":74.118769905,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":74.118772369,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":74.118774757,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":74.118777258,"data":"\n"}
+,{"stream_name":"stderr","time":74.118779598,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":74.11878202,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":132.847984411,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":132.848028265,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":132.848032871,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":132.848036128,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":132.848039206,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":132.848042505,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":132.84804578,"data":"\n"}
+,{"stream_name":"stderr","time":132.848048638,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":132.848051587,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":132.848054919,"data":"\n"}
+,{"stream_name":"stderr","time":132.848057752,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":132.848061019,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":132.848063919,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":132.848066873,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":132.848069746,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":132.848072635,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":132.848075537,"data":"\n"}
+,{"stream_name":"stderr","time":132.848078418,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":132.84808131,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":189.204594917,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":189.204636234,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":189.204646703,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":189.204650177,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":189.204653292,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":189.204656269,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":189.204659296,"data":"\n"}
+,{"stream_name":"stderr","time":189.204662189,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":189.204665136,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":189.204692611,"data":"\n"}
+,{"stream_name":"stderr","time":189.204697286,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":189.20470155,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":189.204705602,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":189.204709497,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":189.204713473,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":189.204716936,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":189.204720386,"data":"\n"}
+,{"stream_name":"stderr","time":189.204723706,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":189.204727106,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":245.132365605,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":245.132404629,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":245.132410227,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":245.132415074,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":245.1324197,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":245.132430634,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":245.132435308,"data":"\n"}
+,{"stream_name":"stderr","time":245.132439685,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":245.132444102,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":245.13244902899999,"data":"\n"}
+,{"stream_name":"stderr","time":245.132453357,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":245.13245816,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":245.13246251,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":245.132466875,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":245.132471293,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":245.132475688,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":245.132480195,"data":"\n"}
+,{"stream_name":"stderr","time":245.132484371,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":245.132488674,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":301.137031915,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":301.137072316,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":301.137079097,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":301.137084779,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":301.1370901,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":301.137095421,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":301.13711182,"data":"\n"}
+,{"stream_name":"stderr","time":301.137115955,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":301.137120216,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":301.137124697,"data":"\n"}
+,{"stream_name":"stderr","time":301.137128487,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":301.137133282,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":301.137138105,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":301.137142322,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":301.13714624,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":301.137150571,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":301.137155164,"data":"\n"}
+,{"stream_name":"stderr","time":301.137159771,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":301.1371638,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":357.213950587,"data":"Fold  5/30 (Seed   42 Fold 4) | Val Corr: 0.5766 | Done in 56.1s | Total: 290.4s\n"}
+,{"stream_name":"stderr","time":357.276441158,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":357.276480011,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":357.276486222,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":357.276492175,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":357.276497491,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":357.276502703,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":357.276507993,"data":"\n"}
+,{"stream_name":"stderr","time":357.276513304,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":357.276518331,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":357.276524147,"data":"\n"}
+,{"stream_name":"stderr","time":357.276529774,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":357.27653566,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":357.276540417,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":357.276546121,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":357.276551331,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":357.276556646,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":357.276561926,"data":"\n"}
+,{"stream_name":"stderr","time":357.276566974,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":357.276571977,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":413.328244225,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":413.328308619,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":413.328314688,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":413.328332289,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":413.328336204,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":413.328339786,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":413.328343509,"data":"\n"}
+,{"stream_name":"stderr","time":413.328347209,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":413.328351084,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":413.328355159,"data":"\n"}
+,{"stream_name":"stderr","time":413.328358485,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":413.328362353,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":413.328365669,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":413.328369329,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":413.328373107,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":413.328377253,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":413.328381297,"data":"\n"}
+,{"stream_name":"stderr","time":413.328385572,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":413.328389617,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":469.360901188,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":469.360956964,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":469.360962012,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":469.360965179,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":469.360968185,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":469.360971232,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":469.360974224,"data":"\n"}
+,{"stream_name":"stderr","time":469.360977094,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":469.360980069,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":469.360983273,"data":"\n"}
+,{"stream_name":"stderr","time":469.360986146,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":469.360989359,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":469.360992352,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":469.360995234,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":469.36099811,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":469.361000958,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":469.361003869,"data":"\n"}
+,{"stream_name":"stderr","time":469.36100664,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":469.361009484,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":525.25600689,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":525.256064166,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":525.25607023,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":525.256074201,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":525.256078817,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":525.256083025,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":525.256086958,"data":"\n"}
+,{"stream_name":"stderr","time":525.256090976,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":525.256095397,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":525.256099642,"data":"\n"}
+,{"stream_name":"stderr","time":525.256102581,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":525.256106194,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":525.256109373,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":525.256112883,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":525.256116169,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":525.256119632,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":525.256123032,"data":"\n"}
+,{"stream_name":"stderr","time":525.256126297,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":525.256129765,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":581.24473449,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":581.244769912,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":581.244775872,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":581.244780164,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":581.244784294,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":581.24478934,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":581.244794091,"data":"\n"}
+,{"stream_name":"stderr","time":581.244798475,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":581.244803026,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":581.244808457,"data":"\n"}
+,{"stream_name":"stderr","time":581.245233162,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":581.245251445,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":581.24525643,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":581.245344359,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":581.24535006,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":581.245465219,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":581.245475695,"data":"\n"}
+,{"stream_name":"stderr","time":581.245480003,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":581.245484265,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":637.324532766,"data":"Fold 10/30 (Seed  123 Fold 4) | Val Corr: 0.5610 | Done in 56.2s | Total: 570.5s\n"}
+,{"stream_name":"stderr","time":637.380838439,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":637.380908615,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":637.380918152,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":637.38092429,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":637.380929546,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":637.380934776,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":637.380940421,"data":"\n"}
+,{"stream_name":"stderr","time":637.380945279,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":637.380950153,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":637.380955585,"data":"\n"}
+,{"stream_name":"stderr","time":637.380960652,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":637.38096807,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":637.380976339,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":637.380981068,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":637.381000073,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":637.381005857,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":637.381011658,"data":"\n"}
+,{"stream_name":"stderr","time":637.381017253,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":637.381022209,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":693.409487522,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":693.409530346,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":693.409536319,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":693.409541166,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":693.409545911,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":693.409550799,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":693.409560743,"data":"\n"}
+,{"stream_name":"stderr","time":693.409565533,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":693.409570347,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":693.409575587,"data":"\n"}
+,{"stream_name":"stderr","time":693.409579988,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":693.409585271,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":693.409589987,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":693.409594435,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":693.409599161,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":693.409603865,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":693.409620087,"data":"\n"}
+,{"stream_name":"stderr","time":693.409623833,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":693.409627533,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":749.394360654,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":749.394411502,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":749.394419171,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":749.394424957,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":749.394430154,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":749.394435848,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":749.394441182,"data":"\n"}
+,{"stream_name":"stderr","time":749.394446784,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":749.394451952,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":749.394457942,"data":"\n"}
+,{"stream_name":"stderr","time":749.39446336,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":749.394468758,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":749.394473967,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":749.394479784,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":749.39448502,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":749.394490866,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":749.394496184,"data":"\n"}
+,{"stream_name":"stderr","time":749.394501115,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":749.394507348,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":805.433399183,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":805.433467866,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":805.433473958,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":805.43347864,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":805.433489194,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":805.43349325,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":805.433496246,"data":"\n"}
+,{"stream_name":"stderr","time":805.433499271,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":805.433502418,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":805.433505858,"data":"\n"}
+,{"stream_name":"stderr","time":805.433508776,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":805.433511977,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":805.433514949,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":805.433517901,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":805.43352981,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":805.433532479,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":805.433534888,"data":"\n"}
+,{"stream_name":"stderr","time":805.433537156,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":805.433541732,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":861.304725676,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":861.304757331,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":861.304769317,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":861.304773379,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":861.304793167,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":861.304799229,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":861.304804303,"data":"\n"}
+,{"stream_name":"stderr","time":861.304809031,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":861.304814499,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":861.304819577,"data":"\n"}
+,{"stream_name":"stderr","time":861.30482377,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":861.304828406,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":861.304832637,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":861.304836849,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":861.304841193,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":861.304845465,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":861.304849832,"data":"\n"}
+,{"stream_name":"stderr","time":861.304854,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":861.304858295,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":917.272522641,"data":"Fold 15/30 (Seed 2026 Fold 4) | Val Corr: 0.5408 | Done in 56.0s | Total: 850.5s\n"}
+,{"stream_name":"stderr","time":917.323853106,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":917.323915349,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":917.323921635,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":917.323926181,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":917.323930698,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":917.323935116,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":917.323939594,"data":"\n"}
+,{"stream_name":"stderr","time":917.323943921,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":917.323948277,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":917.323953319,"data":"\n"}
+,{"stream_name":"stderr","time":917.323963419,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":917.323996877,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":917.324001729,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":917.324005246,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":917.324008699,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":917.324012064,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":917.324015549,"data":"\n"}
+,{"stream_name":"stderr","time":917.324018853,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":917.324022314,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":973.564045383,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":973.564081505,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":973.564087551,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":973.56409292,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":973.564098312,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":973.564103454,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":973.564107862,"data":"\n"}
+,{"stream_name":"stderr","time":973.564112189,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":973.564116543,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":973.564121297,"data":"\n"}
+,{"stream_name":"stderr","time":973.564125845,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":973.564130494,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":973.564134816,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":973.564139102,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":973.564143485,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":973.564149629,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":973.564157905,"data":"\n"}
+,{"stream_name":"stderr","time":973.564160955,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":973.564163885,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1029.476422192,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1029.476482287,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1029.476490045,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1029.476495227,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1029.476499954,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1029.476504557,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1029.476509542,"data":"\n"}
+,{"stream_name":"stderr","time":1029.476538556,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1029.476542409,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1029.476546106,"data":"\n"}
+,{"stream_name":"stderr","time":1029.476580481,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1029.476586435,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1029.476590386,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1029.476594123,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1029.47659796,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1029.476601769,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1029.476605597,"data":"\n"}
+,{"stream_name":"stderr","time":1029.47660931,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1029.476613092,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1085.433329643,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1085.433388393,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1085.433393267,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1085.433396507,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1085.433399457,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1085.433402529,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1085.433405562,"data":"\n"}
+,{"stream_name":"stderr","time":1085.433408468,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1085.433411583,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1085.433414931,"data":"\n"}
+,{"stream_name":"stderr","time":1085.433417745,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1085.433420819,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1085.433423699,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1085.433426632,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1085.433429496,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1085.433432361,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1085.433435245,"data":"\n"}
+,{"stream_name":"stderr","time":1085.43343812,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1085.433440973,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1141.358215486,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1141.358249642,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1141.358255754,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1141.358261071,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1141.358265793,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1141.358270372,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1141.358275124,"data":"\n"}
+,{"stream_name":"stderr","time":1141.358279908,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1141.3582843,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1141.358299532,"data":"\n"}
+,{"stream_name":"stderr","time":1141.358302969,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1141.358306572,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1141.358309546,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1141.358312696,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1141.35831579,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1141.358318753,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1141.358322223,"data":"\n"}
+,{"stream_name":"stderr","time":1141.35832538,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1141.358328468,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1197.253348348,"data":"Fold 20/30 (Seed    7 Fold 4) | Val Corr: 0.5575 | Done in 55.9s | Total: 1130.4s\n"}
+,{"stream_name":"stderr","time":1197.302585994,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1197.302615467,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1197.302621665,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1197.30262651,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1197.302630943,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1197.30263507,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1197.302639141,"data":"\n"}
+,{"stream_name":"stderr","time":1197.302643028,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1197.302648694,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1197.302657666,"data":"\n"}
+,{"stream_name":"stderr","time":1197.302660462,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1197.302663562,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1197.302666334,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1197.302669146,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1197.302671915,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1197.302674679,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1197.302677433,"data":"\n"}
+,{"stream_name":"stderr","time":1197.30268005,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1197.302682902,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1253.286052034,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1253.286093236,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1253.286100011,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1253.28610503,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1253.286110713,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1253.286128359,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1253.286132653,"data":"\n"}
+,{"stream_name":"stderr","time":1253.286136311,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1253.286139871,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1253.286144328,"data":"\n"}
+,{"stream_name":"stderr","time":1253.286147261,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1253.286150598,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1253.286153666,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1253.28615659,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1253.286159753,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1253.286163266,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1253.286167063,"data":"\n"}
+,{"stream_name":"stderr","time":1253.286170813,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1253.286175448,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1309.03685528,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1309.036942564,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1309.03695404,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1309.036957436,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1309.036960572,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1309.036963557,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1309.036966586,"data":"\n"}
+,{"stream_name":"stderr","time":1309.036969453,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1309.03697237,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1309.03697556,"data":"\n"}
+,{"stream_name":"stderr","time":1309.036978394,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1309.03698154,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1309.036984523,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1309.0369874,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1309.03699029,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1309.036993164,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1309.036996132,"data":"\n"}
+,{"stream_name":"stderr","time":1309.03699894,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1309.037001835,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1364.999498657,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1364.999536701,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1364.999542714,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1364.999557972,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1364.999561593,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1364.999565089,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1364.999568501,"data":"\n"}
+,{"stream_name":"stderr","time":1364.999571879,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1364.999575364,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1364.999579306,"data":"\n"}
+,{"stream_name":"stderr","time":1364.999588566,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1364.999592488,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1364.999609994,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1364.999614295,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1364.999618261,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1364.999621827,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1364.999625903,"data":"\n"}
+,{"stream_name":"stderr","time":1364.999629715,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1364.999633111,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1420.831521583,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1420.831561702,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1420.831566067,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1420.831582766,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1420.831587943,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1420.831592959,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1420.831597236,"data":"\n"}
+,{"stream_name":"stderr","time":1420.831601963,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1420.831606555,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1420.831611229,"data":"\n"}
+,{"stream_name":"stderr","time":1420.831615968,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1420.831620502,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1420.831624623,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1420.831630398,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1420.831637455,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1420.831640318,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1420.83164306,"data":"\n"}
+,{"stream_name":"stderr","time":1420.831645683,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1420.831648383,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1476.72118419,"data":"Fold 25/30 (Seed   99 Fold 4) | Val Corr: 0.5983 | Done in 55.9s | Total: 1410.0s\n"}
+,{"stream_name":"stderr","time":1476.782885873,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1476.782915214,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1476.7829215,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1476.782926778,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1476.782931697,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1476.782936018,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1476.782941318,"data":"\n"}
+,{"stream_name":"stderr","time":1476.782946368,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1476.782951147,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1476.782956458,"data":"\n"}
+,{"stream_name":"stderr","time":1476.782960836,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1476.78296627,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1476.782971231,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1476.782975999,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1476.782980586,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1476.782985307,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1476.782989633,"data":"\n"}
+,{"stream_name":"stderr","time":1476.782994366,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1476.782998905,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1532.660457664,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1532.660507008,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1532.660511855,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1532.660515306,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1532.660518715,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1532.660521906,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1532.660525288,"data":"\n"}
+,{"stream_name":"stderr","time":1532.660528528,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1532.660531803,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1532.660535427,"data":"\n"}
+,{"stream_name":"stderr","time":1532.660538531,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1532.660541953,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1532.660545129,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1532.660560847,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1532.660564035,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1532.660567353,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1532.660570295,"data":"\n"}
+,{"stream_name":"stderr","time":1532.660573092,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1532.660575977,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1588.713267333,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1588.71332574,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1588.713333277,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1588.713338572,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1588.713343896,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1588.713348972,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1588.713353398,"data":"\n"}
+,{"stream_name":"stderr","time":1588.713357878,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1588.713362182,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1588.713367075,"data":"\n"}
+,{"stream_name":"stderr","time":1588.7133733,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1588.713381262,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1588.713385439,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1588.71338962,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1588.713392542,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1588.713395481,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1588.713398427,"data":"\n"}
+,{"stream_name":"stderr","time":1588.713401219,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1588.71340416,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1644.615776068,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1644.615827213,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1644.615846584,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1644.61585191,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1644.615856736,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1644.615861545,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1644.615866083,"data":"\n"}
+,{"stream_name":"stderr","time":1644.61587063,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1644.615875288,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1644.61590396,"data":"\n"}
+,{"stream_name":"stderr","time":1644.615907993,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1644.61591243,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1644.615916502,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1644.615920646,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1644.615924913,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1644.61592921,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1644.615965863,"data":"\n"}
+,{"stream_name":"stderr","time":1644.615969692,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1644.615973144,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1700.401550787,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1700.401593795,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1700.401600627,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1700.401605154,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1700.401609553,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1700.401614224,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1700.401618645,"data":"\n"}
+,{"stream_name":"stderr","time":1700.401622907,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1700.401627201,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1700.401631905,"data":"\n"}
+,{"stream_name":"stderr","time":1700.401636096,"data":"[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: answerdotai/ModernBERT-base\n"}
+,{"stream_name":"stderr","time":1700.401640751,"data":"Key               | Status     |  | \n"}
+,{"stream_name":"stderr","time":1700.401645121,"data":"------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1700.401649393,"data":"head.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1700.401653871,"data":"head.norm.weight  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1700.401664721,"data":"decoder.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1700.401685107,"data":"\n"}
+,{"stream_name":"stderr","time":1700.401691211,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1700.401696469,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1755.865851558,"data":"Fold 30/30 (Seed 2027 Fold 4) | Val Corr: 0.6020 | Done in 55.7s | Total: 1689.2s\n"}
+,{"stream_name":"stdout","time":1755.865911954,"data":"All 30 folds finished in 1689.2s!\n"}
+,{"stream_name":"stdout","time":1755.944506339,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":1755.944558441,"data":"QUAD-TRANSFORMER REPRESENTATION AUDIT (30-FOLD NESTED CV)\n"}
+,{"stream_name":"stdout","time":1755.944564906,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":1755.944570753,"data":"MiniLM Dev AUC:     0.7997 | Gain Corr: 0.6451\n"}
+,{"stream_name":"stdout","time":1755.944577053,"data":"Specter2 Dev AUC:   0.8178 | Gain Corr: 0.6697\n"}
+,{"stream_name":"stdout","time":1755.944583099,"data":"SciBERT Dev AUC:    0.8119 | Gain Corr: 0.6489\n"}
+,{"stream_name":"stdout","time":1755.944588181,"data":"ModernBERT Dev AUC: 0.7743 | Gain Corr: 0.5898\n"}
+,{"stream_name":"stdout","time":1755.944593155,"data":"\n"}
+,{"stream_name":"stdout","time":1755.944598721,"data":"Quad-Transformer Dev AUC:  0.8224 | Gain Corr: 0.6762\n"}
+,{"stream_name":"stdout","time":1755.944605268,"data":"Quad-Transformer Conf AUC: 0.8240 | Gain Corr: 0.6805\n"}
+,{"stream_name":"stdout","time":1755.944610918,"data":"\n"}
+,{"stream_name":"stdout","time":1755.944615644,"data":"Done!\n"}
+,{"stream_name":"stdout","time":1756.070684722,"data":"total 780K\r\n"}
+,{"stream_name":"stdout","time":1756.070715921,"data":"-rw-r--r-- 1 root root  262 Nov 20 13:52 exp119_summary.json\r\n"}
+,{"stream_name":"stdout","time":1756.070720471,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070724285,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_conf_p2.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070740074,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_conf_p3.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070744881,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_conf_p4.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070749392,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_conf_p5.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070754044,"data":"-rw-r--r-- 1 root root  64K Nov 20 13:52 modernbert_conf_probs.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070758478,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070762409,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_dev_p2.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070766248,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_dev_p3.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070770025,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_dev_p4.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070773814,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 modernbert_dev_p5.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070777949,"data":"-rw-r--r-- 1 root root  64K Nov 20 13:52 modernbert_dev_probs.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070781801,"data":"-rw-r--r-- 1 root root 2.5K Nov 20 13:52 modernbert_test_gain.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070785542,"data":"-rw-r--r-- 1 root root 2.5K Nov 20 13:52 modernbert_test_p2.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070789364,"data":"-rw-r--r-- 1 root root 2.5K Nov 20 13:52 modernbert_test_p3.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070793118,"data":"-rw-r--r-- 1 root root 2.5K Nov 20 13:52 modernbert_test_p4.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070796934,"data":"-rw-r--r-- 1 root root 2.5K Nov 20 13:52 modernbert_test_p5.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070800623,"data":"-rw-r--r-- 1 root root 9.5K Nov 20 13:52 modernbert_test_probs.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070808739,"data":"-rw-r--r-- 1 root root 366K Nov 20 13:52 __notebook__.ipynb\r\n"}
+,{"stream_name":"stdout","time":1756.070812064,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 quad_conf_gain.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070814736,"data":"-rw-r--r-- 1 root root  17K Nov 20 13:52 quad_dev_gain.npy\r\n"}
+,{"stream_name":"stdout","time":1756.070817295,"data":"-rw-r--r-- 1 root root 4.8K Nov 20 13:52 quad_test_gain.npy\r\n"}
+,{"stream_name":"stderr","time":1762.46470522,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1762.464744853,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1762.6877893,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1762.687817187,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1763.694299648,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1763.831765698,"data":"[NbConvertApp] Writing 782210 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1766.491306669,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1767.174348582,"data":"[NbConvertApp] Writing 1024900 bytes to __results__.html\n"}
+]

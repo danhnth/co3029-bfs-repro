@@ -1,0 +1,9 @@
+{
+  "baseline_exp98_dev": 0.6151190665646917,
+  "baseline_exp98_conf": 0.616663129251829,
+  "best_w_tri": 0.4,
+  "best_delta_dev": 0.0004765050033583851,
+  "best_delta_conf": 0.0002446872175519976,
+  "locks_passed": true,
+  "zero_ties": true
+}

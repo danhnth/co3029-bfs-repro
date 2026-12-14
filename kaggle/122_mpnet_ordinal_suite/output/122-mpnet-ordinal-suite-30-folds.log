@@ -1,0 +1,72 @@
+[{"stream_name":"stderr","time":10.751138252,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.751186277,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.751192187000001,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.751197832999999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.526115169,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.526151627,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.526157392,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.52616173,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":56.825396194,"data":"Python version: 3.13.16\n"}
+,{"stream_name":"stdout","time":56.825430608,"data":"PyTorch version: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":56.825434881,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":56.825438174,"data":"GPU Device: Tesla T4\n"}
+,{"stream_name":"stdout","time":56.997282303,"data":"Unpacking data payload...\n"}
+,{"stream_name":"stdout","time":56.998330913,"data":"Unpacked in 0.025s\n"}
+,{"stream_name":"stdout","time":56.998351743,"data":"Total train papers (with ICLP): 2494, Test papers: 596, Non-ICLP Eval: 2038\n"}
+,{"stream_name":"stdout","time":57.174092876,"data":"Loading tokenizer: sentence-transformers/all-mpnet-base-v2...\n"}
+,{"stream_name":"stderr","time":57.803011116,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":57.803073202,"data":"\n"}
+,{"stream_name":"stderr","time":57.803079741,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":59.412073861,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":59.412112401,"data":"TRAINING 30 FOLDS MPNET (PURE ORDINAL BCE) ON TESLA T4 GPU\n"}
+,{"stream_name":"stdout","time":59.412122498,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":138.67598066,"data":"Fold 01/30 [Seed   42, Fold 0]: Val AUC=0.7803, Gain Corr=0.6170 (79.3s)\n"}
+,{"stream_name":"stdout","time":215.272772969,"data":"Fold 02/30 [Seed   42, Fold 1]: Val AUC=0.7855, Gain Corr=0.6086 (76.6s)\n"}
+,{"stream_name":"stdout","time":291.288557182,"data":"Fold 03/30 [Seed   42, Fold 2]: Val AUC=0.8042, Gain Corr=0.6643 (76.0s)\n"}
+,{"stream_name":"stdout","time":367.203155286,"data":"Fold 04/30 [Seed   42, Fold 3]: Val AUC=0.7613, Gain Corr=0.5694 (75.9s)\n"}
+,{"stream_name":"stdout","time":443.529249654,"data":"Fold 05/30 [Seed   42, Fold 4]: Val AUC=0.6889, Gain Corr=0.5851 (76.1s)\n"}
+,{"stream_name":"stdout","time":519.285905587,"data":"Fold 06/30 [Seed  123, Fold 0]: Val AUC=0.7814, Gain Corr=0.5818 (75.9s)\n"}
+,{"stream_name":"stdout","time":595.421975626,"data":"Fold 07/30 [Seed  123, Fold 1]: Val AUC=0.7737, Gain Corr=0.6044 (76.1s)\n"}
+,{"stream_name":"stdout","time":671.562408414,"data":"Fold 08/30 [Seed  123, Fold 2]: Val AUC=0.7218, Gain Corr=0.6243 (76.1s)\n"}
+,{"stream_name":"stdout","time":747.330844054,"data":"Fold 09/30 [Seed  123, Fold 3]: Val AUC=0.7072, Gain Corr=0.5873 (75.7s)\n"}
+,{"stream_name":"stdout","time":823.182455012,"data":"Fold 10/30 [Seed  123, Fold 4]: Val AUC=0.7648, Gain Corr=0.5528 (75.8s)\n"}
+,{"stream_name":"stdout","time":899.137718706,"data":"Fold 11/30 [Seed 2026, Fold 0]: Val AUC=0.7689, Gain Corr=0.6003 (75.9s)\n"}
+,{"stream_name":"stdout","time":975.237245942,"data":"Fold 12/30 [Seed 2026, Fold 1]: Val AUC=0.7763, Gain Corr=0.6275 (76.1s)\n"}
+,{"stream_name":"stdout","time":1051.064863573,"data":"Fold 13/30 [Seed 2026, Fold 2]: Val AUC=0.7873, Gain Corr=0.6520 (75.8s)\n"}
+,{"stream_name":"stdout","time":1127.12223954,"data":"Fold 14/30 [Seed 2026, Fold 3]: Val AUC=0.7300, Gain Corr=0.5851 (76.1s)\n"}
+,{"stream_name":"stdout","time":1202.955080318,"data":"Fold 15/30 [Seed 2026, Fold 4]: Val AUC=0.7274, Gain Corr=0.6046 (75.8s)\n"}
+,{"stream_name":"stdout","time":1279.216161539,"data":"Fold 16/30 [Seed    7, Fold 0]: Val AUC=0.7018, Gain Corr=0.6671 (76.3s)\n"}
+,{"stream_name":"stdout","time":1355.374050746,"data":"Fold 17/30 [Seed    7, Fold 1]: Val AUC=0.7481, Gain Corr=0.5900 (76.1s)\n"}
+,{"stream_name":"stdout","time":1431.468398256,"data":"Fold 18/30 [Seed    7, Fold 2]: Val AUC=0.7545, Gain Corr=0.5411 (76.1s)\n"}
+,{"stream_name":"stdout","time":1507.125899298,"data":"Fold 19/30 [Seed    7, Fold 3]: Val AUC=0.7614, Gain Corr=0.6277 (75.7s)\n"}
+,{"stream_name":"stdout","time":1583.028996537,"data":"Fold 20/30 [Seed    7, Fold 4]: Val AUC=0.7947, Gain Corr=0.6089 (75.9s)\n"}
+,{"stream_name":"stdout","time":1659.107922244,"data":"Fold 21/30 [Seed   99, Fold 0]: Val AUC=0.7839, Gain Corr=0.6273 (76.1s)\n"}
+,{"stream_name":"stdout","time":1734.936332048,"data":"Fold 22/30 [Seed   99, Fold 1]: Val AUC=0.7973, Gain Corr=0.5828 (75.8s)\n"}
+,{"stream_name":"stdout","time":1810.611783417,"data":"Fold 23/30 [Seed   99, Fold 2]: Val AUC=0.7079, Gain Corr=0.6042 (75.7s)\n"}
+,{"stream_name":"stdout","time":1886.575819108,"data":"Fold 24/30 [Seed   99, Fold 3]: Val AUC=0.7913, Gain Corr=0.6077 (76.0s)\n"}
+,{"stream_name":"stdout","time":1962.691381563,"data":"Fold 25/30 [Seed   99, Fold 4]: Val AUC=0.7326, Gain Corr=0.6373 (76.1s)\n"}
+,{"stream_name":"stdout","time":2038.261753868,"data":"Fold 26/30 [Seed 2027, Fold 0]: Val AUC=0.7487, Gain Corr=0.6141 (75.6s)\n"}
+,{"stream_name":"stdout","time":2114.213296151,"data":"Fold 27/30 [Seed 2027, Fold 1]: Val AUC=0.7641, Gain Corr=0.6327 (75.9s)\n"}
+,{"stream_name":"stdout","time":2190.020052538,"data":"Fold 28/30 [Seed 2027, Fold 2]: Val AUC=0.6062, Gain Corr=0.5483 (75.8s)\n"}
+,{"stream_name":"stdout","time":2266.143899176,"data":"Fold 29/30 [Seed 2027, Fold 3]: Val AUC=0.7928, Gain Corr=0.6197 (76.1s)\n"}
+,{"stream_name":"stdout","time":2341.930958275,"data":"Fold 30/30 [Seed 2027, Fold 4]: Val AUC=0.7755, Gain Corr=0.6573 (76.0s)\n"}
+,{"stream_name":"stdout","time":2341.930984395,"data":"All 30 folds completed in 2282.7s.\n"}
+,{"stream_name":"stdout","time":2341.988478642,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":2341.988502081,"data":"MPNET ORDINAL SUITE EVALUATION RESULTS\n"}
+,{"stream_name":"stdout","time":2341.988507022,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":2341.988511577,"data":"Dev AUC (P_pos):   0.7601 | Gain Pearson: 0.6139 | Spearman: 0.5827\n"}
+,{"stream_name":"stdout","time":2341.988516317,"data":"Conf AUC (P_pos):  0.7567 | Gain Pearson: 0.6198 | Spearman: 0.5778\n"}
+,{"stream_name":"stdout","time":2341.988575291,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":2341.988582754,"data":"PENTA-TRANSFORMER ENSEMBLE RESULTS\n"}
+,{"stream_name":"stdout","time":2341.988598067,"data":"================================================================================\n"}
+,{"stream_name":"stdout","time":2341.988602011,"data":"Penta Dev Gain Corr:  0.6758 (Spearman: 0.6546)\n"}
+,{"stream_name":"stdout","time":2341.988605369,"data":"Penta Conf Gain Corr: 0.6808 (Spearman: 0.6577)\n"}
+,{"stream_name":"stderr","time":2347.516877936,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2347.516904481,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2347.734591496,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2347.734615695,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2348.691938923,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2348.823112748,"data":"[NbConvertApp] Writing 822810 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2351.456332568,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2352.148628841,"data":"[NbConvertApp] Writing 1062792 bytes to __results__.html\n"}
+]

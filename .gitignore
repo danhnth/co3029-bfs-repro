@@ -10,8 +10,8 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
-# Generated outputs
-output/
+# Generated outputs (root directory only)
+/output/
 
 # LaTeX build artifacts
 docs/bao-cao/*.aux
