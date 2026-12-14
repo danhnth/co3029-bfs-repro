@@ -74,22 +74,24 @@ Cùng tập bài nên $R$ không đổi so với bản chính.
   \item[\ifReportDraft Commit cục bộ.\else Commit mã nguồn.\fi] \ReportRevision
 \end{description}
 
-Tải hai tệp gốc \texttt{train.csv} và \texttt{Test.csv} từ mục Data của
-cuộc thi~\cite{kaggle}. Giữ nguyên từng tệp trong thư mục \texttt{data/}.
+Dữ liệu gốc \texttt{train.csv} và \texttt{Test.csv} từ mục Data của cuộc
+thi~\cite{kaggle} nằm trong \texttt{downloads/assignment-data-mining-261/}.
 Không lưu lại bằng phần mềm bảng tính vì có thể làm đổi mã băm. Trong môi
-trường Python 3.12 mới, chạy từ thư mục gốc của kho:
+trường Python 3.12 mới, chạy từ thư mục gốc của kho (trên Windows có thể dùng
+\texttt{.\textbackslash run\_repro.ps1}, trên macOS/Linux dùng
+\texttt{./run\_repro.sh}):
 
 \begin{verbatim}
 python -m pip install -r requirements.txt
-python validate.py --data data
-python reproduce.py --data data
-python tests.py --data data
+python -B reproduce.py
+python -B rank10/tests.py
 \end{verbatim}
 
-Lệnh kiểm định in thống kê dữ liệu, các chỉ số, lỗi theo hội nghị và kết quả
-lấy mẫu ở mục~\ref{sec:danh-gia}. Lệnh tái lập ghi ba tệp vào \texttt{output/}
-rồi so với bản gốc. Lệnh cuối chạy lại trong thư mục tạm không có các CSV
-tham chiếu rồi kiểm tra từng byte.
+Lệnh \texttt{reproduce.py} tạo mới cả ba tệp trong phiên chạy, chuẩn hóa dấu
+xuống dòng theo bản lưu CRLF (không đổi giá trị số), kiểm tra đúng SHA-256 rồi
+mới chép sang \texttt{output/}. Lệnh \texttt{rank10/tests.py} tạo thư mục tạm
+không có tệp tham chiếu, chạy lại nhánh \texttt{rank10}, kiểm tra cả ba mã băm
+và xác nhận mã từ chối đầu vào bị hỏng.
 
 \textbf{Kết quả kiểm tra.} Trên môi trường ở mục~\ref{sec:moi-truong},
 ba tệp khớp toàn bộ mã băm trong bảng~\ref{tab:ket-qua-sha}. Mỗi tệp
@@ -103,13 +105,14 @@ khớp 596 mã, đúng 375 vị trí được xếp và sai số ưu tiên lớn
 logistic, hồi quy Ridge, ghép các điểm thành phần, đổi bài, xếp hạng
 và ghi tệp. Các bước này chạy ngoại tuyến sau khi cài thư viện.
 
-\textbf{Dùng lại.} Thư mục \texttt{artifacts/} chứa đầu ra mô hình văn bản,
-đặc trưng thư mục, véc-tơ BGE, danh sách nền, điểm của 35 bài đầu và dự đoán
-truy hồi. Nhánh SPECTER2 đã huấn luyện trên 2\,494 dòng Train trong bốn lượt,
-hạt giống 19400. Hệ số mẫu là 0,35 với ICLP, 0,5 với KR từ năm 2024 và 1 cho
-các bài khác. Gói tái lập không huấn luyện lại toàn bộ mô hình văn bản từ dữ
-liệu thô. Thay đổi phiên bản bộ mã hóa hoặc thời điểm tải siêu dữ liệu có thể
-thay đổi kết quả.
+\textbf{Dùng lại.} Các thư mục \texttt{cache\_emb/}, \texttt{cache\_metadata/},
+\texttt{kaggle/*/output/}, \texttt{scratch/cache\_v1/} và \texttt{rank10/} chứa
+đầu ra mô hình văn bản, đặc trưng thư mục, véc-tơ BGE, điểm nền và tín hiệu
+truy hồi đã lưu sẵn. Nhánh SPECTER2 đã huấn luyện trên 2\,494 dòng Train trong
+bốn lượt, hạt giống 19400. Hệ số mẫu là 0,35 với ICLP, 0,5 với KR từ năm 2024
+và 1 cho các bài khác. Gói tái lập không huấn luyện lại toàn bộ mô hình văn
+bản từ dữ liệu thô. Thay đổi phiên bản bộ mã hóa hoặc thời điểm tải siêu dữ
+liệu có thể thay đổi kết quả.
 
 \IfFileExists{\ReportLeaderboardFile}{\ReportEvidenceImage{\ReportLeaderboardFile}{Bảng xếp hạng Public}{fig:minh-chung-public}{}}{}
 \IfFileExists{\ReportProfileFile}{\ReportEvidenceImage{\ReportProfileFile}{Hồ sơ nhóm trên Kaggle}{fig:minh-chung-ho-so}{}}{}
