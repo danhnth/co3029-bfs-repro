@@ -23,19 +23,19 @@ Public không phải thứ hạng hay điểm Private.
     Cấu hình & Thời điểm nộp (UTC+7) & Public\\
     \midrule
     1. Bản chính \ReportIDMain & 29/11/2026 09:56:08 & \textbf{0,67700}\\
-    \multicolumn{3}{@{}l}{\texttt{main\_22swap\_octa\_n8yn\_k375.csv}}\\
+    \multicolumn{3}{@{}l}{\texttt{exp136\_22swap\_unpinned\_tail\_octa\_n8yn\_k375.csv}}\\
     \multicolumn{3}{@{}l}{\footnotesize\texttt{28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7}}\\
     \midrule
     2. BGE \texttt{\#59281099} & 03/12/2026 09:13:29 & 0,67699\\
-    \multicolumn{3}{@{}l}{\texttt{bge\_frozen\_selector\_k375.csv}}\\
+    \multicolumn{3}{@{}l}{\texttt{exp146\_v3\_bge\_frozen\_selector\_k375.csv}}\\
     \multicolumn{3}{@{}l}{\footnotesize\texttt{116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f}}\\
     \midrule
     3. Xếp lại với SPECTER2 & 14/12/2026 08:36:44 & 0,67687\\
-    \multicolumn{3}{@{}l}{\texttt{specter2\_retrieve\_rank10.csv}}\\
+    \multicolumn{3}{@{}l}{\texttt{exp138\_specter2\_retrieve\_rank10.csv}}\\
     \multicolumn{3}{@{}l}{\footnotesize\texttt{fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7}}\\
     \bottomrule
   \end{tabular*}
-  \caption{Ba tệp CSV được chọn và mã SHA-256 của từng tệp trong \texttt{submissions/}}
+  \caption{Tên tệp đã nộp trên Kaggle và mã SHA-256 theo định dạng CRLF}
   \label{tab:ket-qua-sha}
 \end{table}
 
@@ -74,12 +74,10 @@ Cùng tập bài nên $R$ không đổi so với bản chính.
   \item[\ifReportDraft Commit cục bộ.\else Commit mã nguồn.\fi] \ReportRevision
 \end{description}
 
-Dữ liệu gốc \texttt{train.csv} và \texttt{Test.csv} từ mục Data của cuộc
-thi~\cite{kaggle} nằm trong \texttt{downloads/assignment-data-mining-261/}.
-Không lưu lại bằng phần mềm bảng tính vì có thể làm đổi mã băm. Trong môi
-trường Python 3.12 mới, chạy từ thư mục gốc của kho (trên Windows có thể dùng
-\texttt{.\textbackslash run\_repro.ps1}, trên macOS/Linux dùng
-\texttt{./run\_repro.sh}):
+Thư mục \texttt{downloads/assignment-data-mining-261/} chứa hai tệp gốc
+\texttt{train.csv} và \texttt{Test.csv} của cuộc thi~\cite{kaggle}.
+Giữ nguyên hai tệp này. Tại thư mục gốc của kho, kích hoạt môi trường
+Python 3.12 và chạy lần lượt:
 
 \begin{verbatim}
 python -m pip install -r requirements.txt
@@ -87,16 +85,26 @@ python -B reproduce.py
 python -B rank10/tests.py
 \end{verbatim}
 
-Lệnh \texttt{reproduce.py} tạo mới cả ba tệp trong phiên chạy, chuẩn hóa dấu
-xuống dòng theo bản lưu CRLF (không đổi giá trị số), kiểm tra đúng SHA-256 rồi
-mới chép sang \texttt{output/}. Lệnh \texttt{rank10/tests.py} tạo thư mục tạm
-không có tệp tham chiếu, chạy lại nhánh \texttt{rank10}, kiểm tra cả ba mã băm
-và xác nhận mã từ chối đầu vào bị hỏng.
+Lệnh thứ hai tạo lại ba tệp, chuẩn hóa ký tự xuống dòng về CRLF mà không
+đổi giá trị số, kiểm tra SHA-256 rồi mới chép vào \texttt{output/}.
+Tên tệp trong thư mục này theo thứ tự các bản ở bảng~\ref{tab:ket-qua-sha}:
 
-\textbf{Kết quả kiểm tra.} Trên môi trường ở mục~\ref{sec:moi-truong},
-ba tệp khớp toàn bộ mã băm trong bảng~\ref{tab:ket-qua-sha}. Mỗi tệp
-khớp 596 mã, đúng 375 vị trí được xếp và sai số ưu tiên lớn nhất bằng 0.
-Điều này xác nhận tệp xuất; không dùng CSV để suy ra đáp án ẩn.
+\begin{enumerate}[itemsep=0pt,topsep=1pt]
+  \item \texttt{main\_22swap\_octa\_n8yn\_k375.csv}
+  \item \texttt{bge\_frozen\_selector\_k375.csv}
+  \item \texttt{specter2\_retrieve\_rank10.csv}
+\end{enumerate}
+
+Lệnh cuối dựng bản 3 trong thư mục tạm chỉ có hai tệp đầu vào và
+các tín hiệu cần thiết, rồi đối chiếu cả ba mã băm. Phép thử còn thay
+một bản sao của tệp thứ nhất bằng dữ liệu lỗi để kiểm tra chương trình
+có từ chối đầu vào sai hay không.
+
+\textbf{Kết quả kiểm tra.} Trước khi dọn bộ nhớ đệm, nhóm chạy \texttt{bash run\_repro.sh}
+trên bản sao sạch của commit \texttt{dc40423} (Linux, Python 3.12.16, một luồng
+cho BLAS, OpenMP và MKL). Lần chạy đó mất 39,4 giây, kể cả tạo môi trường và
+cài thư viện. Cả ba mã băm khớp bảng~\ref{tab:ket-qua-sha}. Kiểm thử
+\texttt{rank10} riêng cũng đạt và không tính vào thời gian trên.
 
 \subsection{Phạm vi tái lập}
 \label{sec:pham-vi-tai-lap}
@@ -105,10 +113,11 @@ khớp 596 mã, đúng 375 vị trí được xếp và sai số ưu tiên lớn
 logistic, hồi quy Ridge, ghép các điểm thành phần, đổi bài, xếp hạng
 và ghi tệp. Các bước này chạy ngoại tuyến sau khi cài thư viện.
 
-\textbf{Dùng lại.} Các thư mục \texttt{cache\_emb/}, \texttt{cache\_metadata/},
-\texttt{kaggle/*/output/}, \texttt{scratch/cache\_v1/} và \texttt{rank10/} chứa
-đầu ra mô hình văn bản, đặc trưng thư mục, véc-tơ BGE, điểm nền và tín hiệu
-truy hồi đã lưu sẵn. Nhánh SPECTER2 đã huấn luyện trên 2\,494 dòng Train trong
+\textbf{Dùng lại.} Các thư mục \texttt{cache\_emb/} và \texttt{cache\_metadata/}
+chứa đặc trưng. Những tín hiệu đã lưu nằm trong \texttt{kaggle/*/output/},
+\texttt{scratch/cache\_v1/} và \texttt{rank10/}.
+Bản chính đọc danh sách nền và điểm của 35 vị trí đầu từ hai tệp có sẵn
+trong \texttt{submissions/}. Nhánh SPECTER2 đã huấn luyện trên 2\,494 dòng Train trong
 bốn lượt, hạt giống 19400. Hệ số mẫu là 0,35 với ICLP, 0,5 với KR từ năm 2024
 và 1 cho các bài khác. Gói tái lập không huấn luyện lại toàn bộ mô hình văn
 bản từ dữ liệu thô. Thay đổi phiên bản bộ mã hóa hoặc thời điểm tải siêu dữ

@@ -47,8 +47,8 @@ và không loại bài chỉ vì thiếu thông tin bổ sung.
 \label{sec:diem-xep}
 
 \textbf{Octa} tổng hợp các dự đoán từ mô hình văn bản, hồi quy và tốc độ
-trích dẫn. Hàm \texttt{octa} trong \texttt{reproduce.py} tính lại điểm từ các
-thành phần đã lưu và kiểm tra với cột tham chiếu. \textbf{N8} là dự đoán
+trích dẫn. Trong mã dựng bản chính, hàm \texttt{load\_all} tính điểm
+\texttt{octa\_gain} từ các tín hiệu đã lưu. \textbf{N8} là dự đoán
 NeuralNDCG học từ tám cách biểu diễn tiêu đề. Nhóm chuẩn hóa hai tín hiệu
 trên cùng tập bài cần xếp lại để tránh tín hiệu có thang đo lớn chi phối
 kết quả.
@@ -111,11 +111,11 @@ dòng dữ liệu theo đúng thứ tự mã của Test.
 \subsection{Môi trường tính toán và thư viện}
 \label{sec:moi-truong}
 
-Môi trường kiểm tra là Linux x86-64, CPython 3.12.16, CPU với một luồng
-BLAS. Các phiên bản gồm NumPy 2.3.5, SciPy 1.17.0, scikit-learn 1.8.0,
-threadpoolctl 3.6.0 và joblib 1.5.3. Việc huấn luyện lại tầng cuối và
-xuất ba tệp mất khoảng 10 giây. Chấm nội bộ mất khoảng 5 giây và kiểm thử
-tái lập độc lập mất khoảng 13 giây, không tính tải dữ liệu hoặc cài thư viện.
+Quy trình tái lập dùng Python 3.12 trên CPU. Tệp \texttt{requirements.txt}
+ấn định NumPy 2.5.2, pandas 3.0.5, SciPy 1.18.0 và scikit-learn 1.9.0.
+Các mô hình văn bản đã có đầu ra lưu sẵn nên không cần GPU để dựng ba
+tệp nộp. Các lệnh ở mục~\ref{sec:tai-lap} chỉ tái lập các tệp trên Test
+và kiểm tra mã băm, không chạy lại đánh giá OOF ở mục~\ref{sec:danh-gia}.
 
 \subsection{Giao thức thẩm định chéo}
 \label{sec:giao-thuc-tham-dinh}

@@ -14,7 +14,7 @@
 \newcommand{\ReportDate}{12/2026}
 % Đổi thành \ReportDraftfalse khi đã xác nhận kho chứa đúng phiên bản và quyền đọc của giảng viên.
 \newif\ifReportDraft
-\ReportDrafttrue
+\ReportDraftfalse
 \newcommand{\ReportRepository}{\url{https://github.com/danhnth/co3029-bfs-repro}}
 \newcommand{\ReportRevision}{\texttt{9d23d8200858fb3a514057620086e2f5195f460d}}
 \newcommand{\ReportIDMain}{\texttt{\#59081361}}
@@ -27,10 +27,10 @@
 \newcommand{\StudentB}{2352158}
 \newcommand{\StudentC}{2352467}
 
-\newcommand{\ReportCoverMemberRows}{%
-  \StudentA & \MemberA \\ \hline
-  \StudentB & \MemberB \\ \hline
-  \StudentC & \MemberC \\ \hline
+\newcommand{\ReportCoverMemberList}{%
+  \hspace*{1.25em}\MemberA{} - \StudentA\\[4pt]
+  \hspace*{1.25em}\MemberB{} - \StudentB\\[4pt]
+  \hspace*{1.25em}\MemberC{} - \StudentC%
 }
 
 % Mức đóng góp đề xuất tính riêng cho phần việc của từng thành viên.

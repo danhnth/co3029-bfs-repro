@@ -137,20 +137,21 @@
   \noindent\rule{0.72\textwidth}{0.5pt}\par
 
   \vspace{10mm}
+  \newsavebox{\CoverDetails}
+  \sbox{\CoverDetails}{%
   \begin{tabular}{@{}ll@{}}
     Giảng viên hướng dẫn: & \textbf{\ReportInstructor} \\[4pt]
     Nhóm thực hiện:       & \textbf{\ReportTeam} \\[4pt]
     Kho mã nguồn:         & {\small\ReportRepository}
-  \end{tabular}\par
+  \end{tabular}}%
+  \usebox{\CoverDetails}\par
 
   \vspace{8mm}
-  {\renewcommand{\arraystretch}{1.45}%
-  \small
-  \begin{tabularx}{0.62\textwidth}{|>{\centering\arraybackslash}p{0.16\textwidth}|>{\centering\arraybackslash}X|}
-    \hline
-    \textbf{MSSV} & \textbf{Họ và tên} \\ \hline
-    \ReportCoverMemberRows
-  \end{tabularx}}\par
+  \begin{minipage}{\wd\CoverDetails}
+    \raggedright
+    \textbf{Sinh viên thực hiện:}\\[6pt]
+    \ReportCoverMemberList
+  \end{minipage}\par
 
   \vfill
   {\normalsize TP. HỒ CHÍ MINH, \ReportDate\par}

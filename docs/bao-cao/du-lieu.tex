@@ -121,10 +121,11 @@ từ đầu sẽ khó tăng độ phủ. Mục~\ref{sec:danh-gia} kiểm tra c�
 \subsection{Làm sạch dữ liệu và bóc lớp bọc RTF}
 \label{sec:lam-sach}
 
-Hàm \texttt{read\_raw} kiểm tra mã băm của cả hai tệp trước khi đọc.
-Với \texttt{Test.csv}, hàm xác định hàng tiêu đề, bỏ phần bọc RTF và ký tự ngắt
-dòng, rồi dùng bộ đọc CSV có hỗ trợ dấu nháy. Hệ thống đối chiếu mã và hội
-nghị với đặc trưng đã lưu, không cần chỉnh dữ liệu bằng tay.
+Hàm \texttt{load\_clean\_test} tìm hàng tiêu đề bắt đầu bằng
+\texttt{id,title} trong \texttt{Test.csv}, loại các ký tự kết thúc dòng
+của lớp bọc RTF, rồi chuyển phần còn lại cho bộ đọc CSV của pandas.
+Mã bài dùng để ghép các điểm có sẵn theo đúng thứ tự của tập kiểm thử.
+Tên hội nghị được chuẩn hóa về chữ thường trước khi so sánh.
 
 Để tìm tiêu đề lặp, nhóm giải mã HTML, chuẩn hóa Unicode NFKC, chuyển về
 chữ thường và chỉ giữ chữ cùng chữ số. Trên Train có sáu nhóm tiêu đề
