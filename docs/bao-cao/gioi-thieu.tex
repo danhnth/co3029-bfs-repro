@@ -1,0 +1,115 @@
+% =====================================================================
+% gioi-thieu.tex — Mục 1 (Giới thiệu), Mục 2 (Tổng quan), Mục 3 (Dữ liệu)
+% =====================================================================
+
+\section{Giới thiệu}
+\label{sec:gioi-thieu}
+
+\subsection{Mô tả bài toán}
+\label{sec:mo-ta-bai-toan}
+
+Một nhà nghiên cứu đã đánh giá 2\,494 bài theo mức quan tâm cá nhân.
+Khi có thêm 596 bài, người đọc muốn nhanh chóng tìm được các bài hợp sở
+thích mà không bỏ sót nhiều bài đáng đọc~\cite{kaggle}. Nhãn~1 nghĩa là
+“không muốn đọc”, còn các nhãn 2--5 biểu thị mức quan tâm tăng dần.
+Một công trình có giá trị học thuật cao vẫn có thể mang nhãn~1 nếu nằm
+ngoài mối quan tâm của người đọc.
+
+Mỗi bài kiểm thử phải có đúng một giá trị \texttt{priority} hữu hạn, không âm.
+Giá trị 0 loại bài khỏi danh sách. Điểm dương càng cao thì bài được đọc càng sớm.
+Thang điểm này không phải là dự đoán nhãn từ 1 đến 5.
+
+\subsection{Động lực và mục tiêu}
+\label{sec:dong-luc-muc-tieu}
+
+Một danh sách đọc hữu ích vừa phải đưa các bài có mức ưu tiên cao lên đầu, vừa
+không bỏ sót quá nhiều bài đáng đọc. Cuộc thi dùng trung bình điều hòa $S =
+2QR/(Q+R)$ giữa độ liên quan có trọng số vị trí ($Q$) và độ phủ bài đáng đọc
+($R$)~\cite{kaggle}. Nếu chọn quá ít bài để giữ $Q$ cao, độ phủ $R$ giảm
+mạnh; ngược lại, chọn quá rộng sẽ kéo theo các bài nhãn~1 làm loãng $Q$.
+
+Nhóm tách hai quyết định: \emph{chọn bài} bằng một bộ phân loại và
+\emph{xếp thứ tự} theo mức quan tâm dự kiến. Báo cáo trình bày một phương pháp
+chung, trong đó bản chính \ReportIDMain{} đề xuất 375 bài và đạt
+\textbf{0,67700} Public. Nhóm đo riêng ảnh hưởng của thứ tự bằng cách so sánh
+hai cách xếp trên cùng một danh sách có nhãn.
+
+\section{Tổng quan phương pháp liên quan}
+\label{sec:tong-quan}
+
+\subsection{Các hướng tiếp cận trong phân loại và xếp hạng bài báo}
+\label{sec:huong-tiep-can}
+
+TF-IDF biểu diễn các thuật ngữ như \emph{answer set} hay \emph{model checking},
+nhưng khó nhận ra các cách diễn đạt tương đương. Các mô hình dựa trên
+Transformer như BERT~\cite{bert} và SciBERT~\cite{scibert} bổ sung ngữ cảnh.
+Nhóm kết hợp các dự đoán văn bản với đặc trưng thư mục thay vì quyết định
+dựa trên một từ khóa hoặc tên hội nghị.
+
+\subsection{Hạn chế khi áp dụng cho một người đọc}
+\label{sec:han-che-ap-dung}
+
+Phân loại nhị phân xem hai nhãn 2 và 5 đều là “đáng đọc”. Tuy nhiên, lợi
+ích của bài nhãn~5 lớn gấp bốn lần bài nhãn~2 theo cách chấm của cuộc thi.
+Một danh sách chỉ xếp theo xác suất đáng đọc có thể đưa bài ít quan trọng lên
+trước. Ngược lại, chỉ giữ những bài có lợi ích cao nhất sẽ bỏ sót nhiều bài
+người đọc vẫn muốn xem. Đó là lý do nhóm không dùng một điểm cho cả hai bước.
+
+\clearpage
+\section{Mô tả bộ dữ liệu}
+\label{sec:mo-ta-du-lieu}
+
+\subsection{Thuộc tính và lược đồ dữ liệu}
+\label{sec:thuoc-tinh-du-lieu}
+
+Bộ dữ liệu gồm 3\,090 bài báo thuộc năm hội nghị về logic và khoa học máy tính
+(\texttt{kr}, \texttt{cav}, \texttt{lics}, \texttt{iclp}, \texttt{lpnmr}), xuất
+bản từ năm 2016 đến 2026~\cite{kaggle}. Các trường dữ liệu gồm:
+\begin{itemize}
+  \item \texttt{id}: Mã định danh duy nhất của bài báo.
+  \item \texttt{title}: Tiêu đề bài báo (văn bản phi cấu trúc).
+  \item \texttt{authors}: Danh sách tác giả (có giá trị trống).
+  \item \texttt{venue}: Hội nghị công bố.
+  \item \texttt{year}: Năm xuất bản.
+  \item \texttt{doi}: Mã định danh đối tượng số (DOI) hoặc liên kết tham chiếu ngoài.
+  \item \texttt{Label}: Biến mục tiêu (chỉ có trong tập huấn luyện).
+\end{itemize}
+
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Chỉ tiêu & Huấn luyện & Kiểm thử \\
+    \midrule
+    Số bản ghi & 2\,494 & 596 \\
+    Số hội nghị & 5 & 4 \\
+    Khoảng năm xuất bản & 2016--2026 & 2016--2025 \\
+    Số bản ghi thiếu tác giả & 192 (7{,}7\,\%) & 41 (6{,}9\,\%) \\
+    Nhóm tiêu đề lặp sau chuẩn hóa & 6 & 0 \\
+    Giá trị tham chiếu chung giữa hai tập & \multicolumn{2}{c}{3} \\
+    \bottomrule
+  \end{tabular}
+  \caption{Quy mô và mức độ đầy đủ của dữ liệu gốc}
+  \label{tab:eda-du-lieu-goc}
+\end{table}
+
+\subsection{Biến mục tiêu và giá trị đầu ra}
+\label{sec:bien-muc-tieu}
+
+Trong tập huấn luyện, \texttt{Label} nhận giá trị nguyên từ 1 đến 5 theo mức
+ưu tiên đọc cá nhân: nhãn~1 là \emph{không đề xuất đọc}, còn các nhãn 2--5 chỉ
+mức ưu tiên tăng dần. Khi đánh giá thứ tự, mỗi nhãn $y_r$ được quy đổi thành độ
+hữu ích $g_r = (y_r - 1)/4 \in \{0, 0{,}25, 0{,}50, 0{,}75, 1\}$. Ở đầu ra dự
+đoán, mô hình xuất điểm \texttt{priority} hữu hạn, không âm (0 để loại, $>0$ để
+xếp thứ tự đọc giảm dần).
+
+\subsection{Tỷ lệ phân chia dữ liệu}
+\label{sec:ty-le-phan-chia}
+
+Nhóm dùng 2\,494 dòng trong \texttt{train.csv} để học và kiểm định. Theo
+mô tả của cuộc thi~\cite{kaggle}, 596 bài trong \texttt{Test.csv} chia đều
+cho Public và Private. Phần đầu cung cấp phản hồi, phần sau xác định thứ
+hạng cuối cùng. Tệp Test không có cờ phân biệt hai phần này; các mã không
+trùng với tập huấn luyện.

@@ -1,0 +1,6 @@
+mode=NON_DECISIVE_SMOKE seeds=(42,) threshold=0.42 gate=+0.003 train_abstracts=1878/2494 test_abstracts=327/596
+seed=42 fold=0 fit train=1995 validation=499
+seed=42 fold=0 done elapsed_seconds=67.7
+seed=42 +rule {"A": {"q": 0.49328524351456604, "r": 0.792, "score": 0.607930286035543, "selected": 260}, "AB": {"q": 0.49169670308431274, "r": 0.792, "score": 0.6067224257990457, "selected": 260}, "B": {"q": 0.49449681986757804, "r": 0.792, "score": 0.6088495133247734, "selected": 260}, "REF": {"q": 0.49558970232568994, "r": 0.792, "score": 0.6096772031229923, "selected": 260}}
+POOLED +rule {"A": {"q": 0.49328524351456604, "r": 0.792, "score": 0.607930286035543, "selected": 260}, "AB": {"q": 0.49169670308431274, "r": 0.792, "score": 0.6067224257990457, "selected": 260}, "B": {"q": 0.49449681986757804, "r": 0.792, "score": 0.6088495133247734, "selected": 260}, "REF": {"q": 0.49558970232568994, "r": 0.792, "score": 0.6096772031229923, "selected": 260}}
+PRIMARY AB delta=-0.00295478 gate=+0.003 verdict=NON_DECISIVE_SMOKE

@@ -1,0 +1,47 @@
+{
+  "conf": {
+    "q": 0.49493803106807704,
+    "r": 0.8115015974440895,
+    "score": 0.6148665335649477,
+    "selected": 1301
+  },
+  "config": {
+    "alpha_cat": 8.0,
+    "blend_alpha": 0.18,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "min_child_samples": 25,
+    "num_boost_round": 35,
+    "num_leaves": 8,
+    "reg_alpha": 0.2,
+    "reg_lambda": 2.0,
+    "tau": 0.0,
+    "w_cat": 0.5,
+    "w_ref": 0.35,
+    "w_tfidf": 0.15
+  },
+  "delta_vs_exp75": {
+    "conf_delta": 0.0002635335649476822,
+    "conf_q_delta": 0.0003420310680770644,
+    "dev_delta": 0.00021328403321629885,
+    "dev_q_delta": 0.0002774744287045716
+  },
+  "dev": {
+    "q": 0.49536747442870455,
+    "r": 0.8059105431309904,
+    "score": 0.6135842840332163,
+    "selected": 1298
+  },
+  "gain_prediction": {
+    "cat_corr": 0.6416871248688213,
+    "cat_mse": 0.07197745965067252
+  },
+  "quota_simulation": {
+    "vs_exp75": {
+      "median_delta": 0.00025834889776671366,
+      "p05_delta": -0.00033596916097441417,
+      "p95_delta": 0.0012184949388775955,
+      "winrate": 0.779
+    }
+  }
+}

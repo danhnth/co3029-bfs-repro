@@ -1,0 +1,161 @@
+\clearpage
+% =====================================================================
+% mo-hinh.tex — Mục 6 (Đặc trưng), Mục 7 (Kiến trúc), Mục 8 (Thực nghiệm)
+% =====================================================================
+
+\section{Kỹ thuật trích xuất đặc trưng}
+\label{sec:trich-xuat-dac-trung}
+
+\subsection{Đặc trưng văn bản và nhúng ngữ nghĩa}
+\label{sec:dac-trung-van-ban}
+
+Bộ phân loại nhận 20 đặc trưng cho mỗi mã bài. Tám đặc trưng đầu là
+xác suất một bài đáng đọc do các mô hình thứ bậc ước lượng. Chúng gồm một
+Transformer thứ bậc, hai cấu hình SPECTER2~\cite{specter2}, BGE-large~\cite{bge},
+SciBERT~\cite{scibert}, ModernBERT, MPNet và RoBERTa. Thay vì nối mọi véc-tơ
+nhiều chiều, tầng cuối chỉ nhận một xác suất từ mỗi cấu hình. Cách biểu diễn này
+giữ số tham số nhỏ so với 2\,038 bản ghi dùng ở tầng cuối.
+
+Với nhãn $y\in\{1,\ldots,5\}$, có thể học bốn xác suất
+$q_j=P(y>j\mid x)$, $j=1,\ldots,4$. Trong đó $q_1$ phục vụ quyết định chọn
+bài, còn mức lợi ích kỳ vọng liên hệ với cả bốn xác suất:
+\begin{equation}
+  E[g(y)\mid x]=\tfrac14 E[y-1\mid x]
+     =\tfrac14\sum_{j=1}^{4}P(y>j\mid x).
+  \label{eq:ordinal}
+\end{equation}
+Đẳng thức này cho thấy vì sao hai bài có cùng $q_1$ vẫn có thể cần hai vị
+trí khác nhau. Nhóm dùng cách đọc bốn ngưỡng này trong cấu hình bổ sung
+ngữ cảnh ở mục~\ref{sec:cau-hinh-phu}.
+
+\subsection{Đặc trưng siêu dữ liệu}
+\label{sec:dac-trung-sieu-du-lieu}
+
+Chín tín hiệu phụ gồm các điểm văn bản và tác giả, tốc độ trích dẫn,
+thông tin tham khảo và cờ đặc điểm bản ghi. Ba cột cuối là chỉ báo CAV,
+LICS và KR; LPNMR làm nhóm tham chiếu. Các cột này cho phép bộ phân loại
+điều chỉnh xác suất theo hội nghị, nhưng quyết định cuối vẫn phụ thuộc
+từng bài.
+
+Ngoài dữ liệu gốc, nhóm ghép thông tin thư mục từ OpenAlex, Semantic
+Scholar và Crossref~\cite{metadata}. Bản lưu có tóm tắt cho 1\,878 trong
+2\,494 bài Train nhưng chỉ có 327 trong 596 bài Test. Việc thiếu tóm tắt
+không đồng nghĩa với nhãn 1. Nhóm giữ tiêu đề làm nguồn văn bản chính
+và không loại bài chỉ vì thiếu thông tin bổ sung.
+
+\subsection{Biểu diễn phục vụ xếp hạng}
+\label{sec:diem-xep}
+
+\textbf{Octa} tổng hợp các dự đoán từ mô hình văn bản, hồi quy và tốc độ
+trích dẫn. Hàm \texttt{octa} trong \texttt{reproduce.py} tính lại điểm từ các
+thành phần đã lưu và kiểm tra với cột tham chiếu. \textbf{N8} là dự đoán
+NeuralNDCG học từ tám cách biểu diễn tiêu đề. Nhóm chuẩn hóa hai tín hiệu
+trên cùng tập bài cần xếp lại để tránh tín hiệu có thang đo lớn chi phối
+kết quả.
+
+\clearpage
+\section{Kiến trúc mô hình}
+\label{sec:kien-truc-mo-hinh}
+
+\subsection{Phân loại bài đáng đọc}
+\label{sec:phan-loai}
+
+Với $b_i=\mathbf{1}[y_i>1]$, hồi quy logistic ước lượng
+\begin{equation}
+  p_i=P(b_i=1\mid x_i)=\frac{1}{1+\exp[-(\beta_0+\beta^\top x_i)]}.
+  \label{eq:logistic}
+\end{equation}
+Mỗi lượt học dùng thống kê trung bình và độ lệch chuẩn từ phần huấn luyện
+để chuẩn hóa đầu vào. Nhóm lấy trung bình xác suất Test của 30 lượt học.
+Các xác suất dùng để so sánh ứng viên trong từng hội nghị, không dùng
+ngưỡng 0,5 để tự quyết định độ dài danh sách.
+
+\subsection{Đổi bài trong cùng hội nghị}
+\label{sec:doi-bai}
+
+Danh sách khởi tạo gồm 369 bài và sáu bài bên ngoài có trung bình xác suất
+cao nhất từ bốn mô hình văn bản sau lọc. Nhóm bảo vệ 35 bài đầu, tám mã đã
+định trước và sáu mã bổ sung. Các nhóm có giao nhau nên tổng cộng 42 bài
+không thể bị loại. Việc giữ thành viên không có nghĩa là cố định thứ tự:
+chỉ 35 bài đầu giữ nguyên điểm.
+
+Trong LICS, nhóm bỏ 12 bài có $p_i$ thấp nhất trong số được phép thay và
+thêm 12 ứng viên đủ điều kiện có $p_i$ cao nhất ngoài danh sách. CAV áp dụng
+cùng quy tắc với 10 cặp. Số cặp đổi được ấn định trước khi xuất tệp, không
+phụ thuộc biên chênh lệch xác suất. Mỗi hội nghị giữ nguyên số chỗ.
+
+\textbf{Ví dụ từ lần xuất Test.} Tại LICS, bài 2854 có $p=0{,}7472$ được
+đưa vào danh sách, còn bài 2470 có $p=0{,}4711$ nằm trong nhóm bị đưa ra.
+Ở bước xếp hạng, bài 2854 nhận ưu tiên khoảng $0{,}3127$ và đứng thứ 243.
+Đây là đầu ra mô hình, không phải nhận định về nhãn thật của hai bài.
+
+\subsection{Sắp thứ tự và xuất ưu tiên}
+\label{sec:nguong-hau-xu-ly}
+
+Trên 340 bài còn lại, đặt $z(v)=(v-\bar v)/(\sigma_v+10^{-12})$. Với $h$
+là điểm nhỏ nhất trong 35 vị trí đầu, nhóm tính
+\begin{align}
+  u_i &= 0{,}85\,z(\mathrm{Octa}_i)+0{,}15\,z(\mathrm{N8}_i),\\
+  \mathrm{priority}_i &= 0{,}01+
+     \frac{u_i-\min u}{\max u-\min u+10^{-12}}\,(h-0{,}01-10^{-5}).
+  \label{eq:priority}
+\end{align}
+Phép biến đổi đồng biến giữ thứ tự theo $u$ và đặt toàn bộ 340 bài dưới
+vị trí thứ 35. Hệ thống gán 0 cho 221 bài ngoài danh sách, rồi xuất đủ 596
+dòng dữ liệu theo đúng thứ tự mã của Test.
+
+\clearpage
+\section{Thiết lập thực nghiệm}
+\label{sec:thiet-lap-thuc-nghiem}
+
+\subsection{Môi trường tính toán và thư viện}
+\label{sec:moi-truong}
+
+Môi trường kiểm tra là Linux x86-64, CPython 3.12.16, CPU với một luồng
+BLAS. Các phiên bản gồm NumPy 2.3.5, SciPy 1.17.0, scikit-learn 1.8.0,
+threadpoolctl 3.6.0 và joblib 1.5.3. Việc huấn luyện lại tầng cuối và
+xuất ba tệp mất khoảng 10 giây. Chấm nội bộ mất khoảng 5 giây và kiểm thử
+tái lập độc lập mất khoảng 13 giây, không tính tải dữ liệu hoặc cài thư viện.
+
+\subsection{Giao thức thẩm định chéo}
+\label{sec:giao-thuc-tham-dinh}
+
+Mỗi lần chia 2\,038 bài thành năm phần, nhóm luân phiên dùng bốn phần để
+huấn luyện bộ phân loại và dự đoán phần còn lại. Mỗi bài nhận một dự đoán
+ngoài phần huấn luyện (OOF) trong mỗi lần chia. Nhóm gộp các dự đoán riêng
+theo hai khối, mỗi khối lấy trung bình ba lần chia:
+\begin{itemize}
+  \item Khối A (\texttt{dev}) dùng các hạt giống 42, 123 và 2026.
+  \item Khối B (\texttt{conf}) dùng các hạt giống 7, 99 và 2027.
+\end{itemize}
+
+Trên mỗi khối, nhóm chấm một lần trên toàn bộ 2\,038 bài thay vì lấy trung
+bình điểm của năm phần. Mốc nền dùng danh sách OOF đã lưu trước khi đổi bài.
+Nhóm giữ 35 vị trí đầu, thay 40 cặp LICS và 34 cặp CAV một lần trên toàn khối,
+xấp xỉ tỷ lệ thay bài trên Test. Không áp dụng các khóa riêng theo mã Test.
+
+Hai cách xếp phần sau dùng đúng cùng tập bài sau khi thay: cách đối chứng
+sắp theo xác suất logistic, còn phương pháp đề xuất sắp theo lợi ích $u$.
+Điều này giúp đo riêng ảnh hưởng thứ tự. Hai khối dùng lại cùng nhãn;
+các dự đoán cấp một đã gộp sẵn, không huấn luyện lại trong từng vòng lồng
+nhau. Vì vậy phép đo này chỉ kiểm tra cơ chế trên Train, không phải một
+ước lượng độc lập về điểm Private.
+
+\subsection{Cấu hình siêu tham số}
+\label{sec:cau-hinh-tham-so}
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabularx}{\linewidth}{@{}p{.34\linewidth}X@{}}
+    \toprule
+    Thành phần & Thiết lập \\
+    \midrule
+    Hồi quy logistic chính & Phạt $L_2$, $C=0{,}15$, L-BFGS, tối đa 1\,000 vòng \\
+    Hồi quy logistic BGE & Cùng bộ giải, $C=0{,}02$, 2\,048 chiều \\
+    Hồi quy Ridge & $\alpha=8$, TF-IDF từ đơn và cặp từ, tối thiểu ba văn bản, tối đa 4\,000 đặc trưng \\
+    Độ nhạy theo mẫu & Hạt giống 2026, 1\,000 mẫu ghép cặp, 298 bài mỗi mẫu \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Thiết lập huấn luyện và đánh giá. BGE và Ridge áp dụng cho các cấu hình bổ sung tại mục~\ref{sec:cau-hinh-phu}.}
+\end{table}

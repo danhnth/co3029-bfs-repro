@@ -1,0 +1,112 @@
+\clearpage
+% =====================================================================
+% phuong-phap.tex — Mục 4 (Phương pháp đề xuất)
+% =====================================================================
+
+\section{Phương pháp đề xuất}
+\label{sec:phuong-phap}
+
+\subsection{Tổng quan quy trình xử lý}
+\label{sec:tong-quan-quy-trinh}
+
+Với bản chính \ReportIDMain{} (Hình~\ref{fig:overall-pipeline}), nhóm
+ghép đặc trưng theo mã, chọn bài bằng hồi quy logistic rồi giữ 35 vị trí đầu
+và xếp 340 bài còn lại theo lợi ích.
+
+\begin{figure}[htbp]
+  \centering
+  \resizebox{\textwidth}{!}{%
+  \begin{tikzpicture}[
+    node distance=4.5mm and 6mm,
+    stage/.style={draw=StageBorder, rounded corners=3pt, fill=StageFill, inner sep=5pt},
+    stitle/.style={font=\scriptsize\bfseries, align=center},
+    box/.style={draw=black!55, rounded corners=2pt, align=center, font=\scriptsize,
+                minimum height=8.5mm, text width=27mm, inner sep=3pt},
+    arr/.style={-{Latex[length=1.8mm]}, thick, draw=black!70}
+  ]
+    % Stage 0: Raw Data
+    \node[box, fill=BoxOrange] (raw_train) {Tập huấn luyện\\(2\,494 bài có nhãn)};
+    \node[box, fill=BoxOrange, below=6mm of raw_train] (raw_test) {Tập kiểm thử\\(596 bài ẩn nhãn)};
+    \node[stitle, above=2mm of raw_train] (raw_lbl) {Dữ liệu gốc};
+
+    % Stage 1: Preprocessing
+    \node[box, fill=BoxPink, right=10mm of raw_train] (rtf) {Đọc CSV\\và bỏ lớp RTF};
+    \node[box, fill=BoxPink, below=3.5mm of rtf] (meta_clean) {Đối chiếu mã bài\\và hội nghị};
+    \node[box, fill=BoxPink, below=3.5mm of meta_clean] (fm_det) {Đánh dấu loại bài\\bằng tiêu đề};
+    \node[stitle, above=2mm of rtf] (s1_lbl) {1. Tiền xử lý};
+
+    % Stage 2: Feature representation
+    \node[box, fill=BoxGreen, right=10mm of rtf] (tfidf) {8 xác suất từ\\mô hình văn bản};
+    \node[box, fill=BoxGreen, below=3.5mm of tfidf] (emb) {9 tín hiệu phụ\\3 cờ hội nghị};
+    \node[box, fill=BoxGreen, below=3.5mm of emb] (scale) {Chuẩn hóa trên\\phần huấn luyện};
+    \node[stitle, above=2mm of tfidf] (s2_lbl) {2. Đặc trưng};
+
+    % Stage 3: Classification and selection
+    \node[box, fill=BoxGreen, right=10mm of tfidf] (oof_tr) {Hồi quy logistic\\$P(y > 1)$};
+    \node[box, fill=BoxGreen, below=3.5mm of oof_tr] (swaps) {Đổi 22 cặp bài\\12 LICS, 10 CAV};
+    \node[box, fill=BoxGreen, below=3.5mm of swaps] (sub340) {Giữ 375 bài,\\bảo vệ 35 vị trí đầu};
+    \node[stitle, above=2mm of oof_tr] (s3_lbl) {3. Chọn bài};
+
+    % Stage 4: Selection & Output
+    \node[box, fill=BoxBlue, right=10mm of oof_tr] (sel_mask) {Xếp lại 340 bài\\bằng Octa và N8};
+    \node[box, fill=BoxBlue, below=3.5mm of sel_mask] (fm_veto) {221 bài còn lại\\nhận điểm bằng 0};
+    \node[box, fill=BoxRed, below=3.5mm of fm_veto] (out_csv) {Xuất \texttt{id,priority}\\(596 dòng dữ liệu)};
+    \node[stitle, above=2mm of sel_mask] (s4_lbl) {4. Xếp và xuất tệp};
+
+    \begin{scope}[on background layer]
+      \node[stage, fit=(raw_lbl)(raw_train)(raw_test)] (st0) {};
+      \node[stage, fit=(s1_lbl)(rtf)(meta_clean)(fm_det)] (st1) {};
+      \node[stage, fit=(s2_lbl)(tfidf)(emb)(scale)] (st2) {};
+      \node[stage, fit=(s3_lbl)(oof_tr)(swaps)(sub340)] (st3) {};
+      \node[stage, fit=(s4_lbl)(sel_mask)(fm_veto)(out_csv)] (st4) {};
+    \end{scope}
+
+    % Inter-stage arrows
+    \draw[arr] (raw_train.east) -- (rtf.west);
+    \draw[arr] (raw_test.east) -- (meta_clean.west);
+    \draw[arr] (rtf.east) -- (tfidf.west);
+    \draw[arr] (meta_clean.east) -- (emb.west);
+    \draw[arr] (fm_det.east) -- (scale.west);
+    \draw[arr] (scale.east) -- (oof_tr.west);
+    \draw[arr] (oof_tr) -- (swaps);
+    \draw[arr] (swaps) -- (sub340);
+    \draw[arr] (sub340.east) -- (sel_mask.west);
+    \draw[arr] (sel_mask) -- (fm_veto);
+    \draw[arr] (fm_veto) -- (out_csv);
+  \end{tikzpicture}}
+  \caption{Tổng quan quy trình xử lý bốn giai đoạn từ dữ liệu và đặc trưng đã lưu đến tệp nộp}
+  \label{fig:overall-pipeline}
+\end{figure}
+
+\subsection{Phát biểu bài toán hai tầng và độ đo chính thức}
+\label{sec:phat-bieu-hinh-thuc}
+
+Trên tập đánh giá $\mathcal{S}$, bộ chấm loại bài có điểm bằng 0, sắp
+giảm dần theo ưu tiên và phá hòa theo mã dạng chuỗi tăng dần. Gọi $y_r$
+là nhãn của bài ở vị trí $r$ tính từ 1. Lợi ích và trọng số vị trí là:
+\begin{equation}
+  g_r = \frac{y_r - 1}{4}, \qquad
+  w_r = \frac{1}{\log_2(r+1)}.
+  \label{eq:gain-weight}
+\end{equation}
+Với $m$ bài được chọn tạo thành danh sách $\mathcal{L}$, độ liên quan và độ phủ là:
+\begin{equation}
+  Q = \frac{\sum_{r=1}^{m} w_r\, g_r}{\sum_{r=1}^{m} w_r},
+  \qquad
+  R = \frac{\bigl|\{\, i \in \mathcal{L} : y_i > 1 \,\}\bigr|}
+           {\bigl|\{\, i \in \mathcal{S} : y_i > 1 \,\}\bigr|}.
+  \label{eq:q-r}
+\end{equation}
+Điểm cuối cùng là trung bình điều hòa của $Q$ và $R$:
+\begin{equation}
+  S = \frac{2QR}{Q+R},
+  \label{eq:score}
+\end{equation}
+với $S=0$ nếu một thành phần bằng 0. Danh sách rỗng cho $Q=0$; tập không có bài
+đáng đọc cho $R=0$. Bài nhãn 1 vẫn đóng góp trọng số vào mẫu số của $Q$.
+
+\textbf{Ví dụ.} Với ba bài có nhãn 5, 2 và 1, chọn hai bài đầu theo thứ tự
+$(5,2)$ cho $Q=0{,}710$ và $S=0{,}830$. Đảo thành $(2,5)$ làm $Q$ giảm còn
+$0{,}540$ và $S$ còn $0{,}701$ dù $R=1$ trong cả hai trường hợp. Nếu thêm
+bài nhãn 1 vào cuối danh sách $(5,2)$, $R$ vẫn bằng 1 nhưng $Q$ giảm còn
+$0{,}543$. Vì vậy, đổi thứ tự và đổi thành viên phải được đo riêng.

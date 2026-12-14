@@ -1,0 +1,41 @@
+{
+  "environment": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "scipy": "1.18.0",
+    "sklearn": "1.9.0",
+    "threadpoolctl": "3.6.0",
+    "threads": 2
+  },
+  "format": "resumable_v1",
+  "identity": {
+    "cache_emb/all_MiniLM_L6_v2_train.npy": "d60d1f516e703de56e4bc0fd63027399463bfe4d8a0e84bae36f11cef4e42ee9",
+    "cache_emb/scibert_scivocab_uncased_train.npy": "5a0d7e9c460aea8fb9580bbeb8794b171d900dd37060950bdecf851f71e5f2b3",
+    "downloads/assignment-data-mining-261/train.csv": "d591c126e1a7554895a72749f04ea95be199526d1b05ebe42803783d8be4822a",
+    "experiments/18_lever_ab/reference.py": "6cdf4780b70a3744bbee7e0f1678c23b16bb40af7a387633416b58e198c32e80",
+    "experiments/44_domain_reweighting/PROTOCOL.md": "b36a92f33f7294d0fc64bc51b1cbdf0af72a4bc7e49feb14815c7e3afd15e132",
+    "experiments/44_domain_reweighting/c44_checkpoint.py": "356dce493563bf148d728bbffd9203e60dcbe475a3895c834f680083bda2738e",
+    "experiments/44_domain_reweighting/c44_contract.py": "c17adc6314dca6be756e202e053ec7c6d03eadc679a2fd4fd813bea3f3098919",
+    "experiments/44_domain_reweighting/c44_crosscheck.py": "e03eb056b1c798628d34ca351c28fb3fd3781c710d241a20180f2d2e83ff6be8",
+    "experiments/44_domain_reweighting/c44_evaluate.py": "ab6d647688adda1ae3d8a74eead8c062a17566cc74c0559bae4b81de6cc00159",
+    "experiments/44_domain_reweighting/c44_execute.py": "d48a689f1f4a0a37643da819bd9adfcf3a5c9a956e43a9d60fa6f75ae8e5b8d9",
+    "experiments/44_domain_reweighting/c44_inputs.py": "b3c9bb18cf6f3a3840731b8ca0934252b5d7e7d42203e3a7d8994c7a055d1f51",
+    "experiments/44_domain_reweighting/c44_model.py": "332d0aeef846569f7afa3d3c83016a4dafd2cb243f426ea61fdf850a13e8cb14",
+    "experiments/44_domain_reweighting/c44_resume.py": "3f9a8b109b5979f68ecedf2ebbb3e3fd87f7ade5e3f9dc4f3100f070ae53779e",
+    "experiments/44_domain_reweighting/c44_splits.py": "b062cdacb2c926330f6acc2c8d6fb76c381af1830c7a196866ddf5ed48d6818e",
+    "experiments/44_domain_reweighting/c44_store.py": "083fb3635f72c6aa3f14a875075be06e3f7c6c43acc242c11c3d66855ce43e6b",
+    "experiments/44_domain_reweighting/c44_weights.py": "01d8b81636fabca51895539d8352426b735de6d94e6a1c62208937b816f81af7",
+    "experiments/44_domain_reweighting/run_44.py": "639e9389452498025d5f01a440d05cf9d5089f902f3c5430b6f7345863cc0a3a",
+    "experiments/44_domain_reweighting/test_c44.py": "d3b58af2fe05b90c4b526d53cc6ca379342707eed1777231a91e35ba51f6dfe8",
+    "experiments/44_domain_reweighting/test_c44_checkpoint.py": "b929d19ab12b301c5597baee6c6d53c4b0002ca0dfa97d24dedc43ec8f1dce12",
+    "experiments/44_domain_reweighting/test_c44_evidence.py": "4725645f141c39610182b23f452f63090390a6778597cec4be997d84513b9780",
+    "experiments/44_domain_reweighting/test_c44_execution.py": "cb12d0093080404c5254ae5233de1eb2262752836344b270f972861d3b5312a0",
+    "experiments/44_domain_reweighting/test_c44_resume.py": "080ad3f60cefec6a3a51567e939b3227b5d135a64419300419c4fc9e021af6e0",
+    "experiments/44_domain_reweighting/verify_44.py": "a265b291efadfc3e316907576d6589e22dadd93a6d8574b4645e912b71722a13"
+  },
+  "plan_sha256": "7f899301c97bdb94cb1f7fc695819bdd862da545489e52168f291e0e4dd025da",
+  "run_id": "e80539fd57ce482a8b0e3e259efe283b",
+  "started_utc": "2026-10-28T14:46:21.941828+00:00"
+}

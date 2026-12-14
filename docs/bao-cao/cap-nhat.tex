@@ -1,0 +1,117 @@
+\clearpage
+% =====================================================================
+% cap-nhat.tex — Mục 11 (Minh chứng bảng xếp hạng, Kiểm tra & Cập nhật)
+% =====================================================================
+
+\section{Minh chứng bảng xếp hạng và tái lập}
+\label{sec:minh-chung}
+
+\subsection{Kết quả bảng xếp hạng Kaggle và điều kiện tái lập}
+\label{sec:danh-muc-minh-chung}
+
+Ba tệp trong bảng~\ref{tab:ket-qua-sha} là các cấu hình đã chọn của
+\ReportTeam. Mỗi tệp có 596 mã duy nhất, 375 ưu tiên dương phân biệt và 221
+số 0. Tên tệp, thời điểm nộp và mã SHA-256 xác định đúng bản lưu. Mã nộp của bản 1 và 2 theo nhật ký nhóm. Điểm
+Public không phải thứ hạng hay điểm Private.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \renewcommand{\arraystretch}{1.18}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+    \toprule
+    Cấu hình & Thời điểm nộp (UTC+7) & Public\\
+    \midrule
+    1. Bản chính \ReportIDMain & 29/11/2026 09:56:08 & \textbf{0,67700}\\
+    \multicolumn{3}{@{}l}{\texttt{exp136\_22swap\_unpinned\_tail\_octa\_n8yn\_k375.csv}}\\
+    \multicolumn{3}{@{}l}{\footnotesize\texttt{28a3774e831866288e0ff30fc0b4d75904a47021818b8b568067ed6ae6547cf7}}\\
+    \midrule
+    2. BGE \texttt{\#59281099} & 03/12/2026 09:13:29 & 0,67699\\
+    \multicolumn{3}{@{}l}{\texttt{exp146\_v3\_bge\_frozen\_selector\_k375.csv}}\\
+    \multicolumn{3}{@{}l}{\footnotesize\texttt{116c70f648f39010b31b71b8ae8790edbc1421e62df4cc75010fa3794e04f59f}}\\
+    \midrule
+    3. Xếp lại với SPECTER2 & 14/12/2026 08:36:44 & 0,67687\\
+    \multicolumn{3}{@{}l}{\texttt{exp138\_specter2\_retrieve\_rank10.csv}}\\
+    \multicolumn{3}{@{}l}{\footnotesize\texttt{fae7aafc3c0d3f4cec68794dfbf93e993932c8a83f21060dff72bfa344b947e7}}\\
+    \bottomrule
+  \end{tabular*}
+  \caption{Ba tệp CSV được chọn và mã SHA-256 của từng tệp trong \texttt{submissions/}}
+  \label{tab:ket-qua-sha}
+\end{table}
+
+\subsection{Hai cấu hình bổ sung của cùng phương pháp}
+\label{sec:cau-hinh-phu}
+
+\textbf{Bản 2.} Nhóm ghép hai véc-tơ tiêu đề và tóm tắt từ BGE-large và
+BGE-M3~\cite{bge} thành 2\,048 chiều. Một bộ logistic thứ hai cho
+$p_{\rm BGE}$. Khi đổi bài, nhóm thay $p$ bằng $z(p)+0{,}10z(p_{\rm BGE})$.
+Bản này giữ 35 vị trí đầu của bản chính và thay sáu trong 375 bài.
+
+\textbf{Điểm xếp dùng trong bản 2 và 3.} Trên 340 bài, ngoài Octa và N8,
+nhóm dùng lợi ích từ BGE-M3 ($b$), từ khóa ($k$) và trích dẫn ($c$):
+\[
+ u'=0{,}62z(\mathrm{Octa})+0{,}12z(b)+0{,}16z(\mathrm{N8})+0{,}05z(k)+0{,}05z(c).
+\]
+Ridge dự đoán $g(y)$ từ TF-IDF của từ khóa, chủ đề và tên ấn phẩm. Với bài
+có từ khóa, nhóm trừ trung bình dự đoán OOF của nhóm này ở khối A; nếu thiếu
+thì đặt tín hiệu đó bằng 0. Số trích dẫn dùng $\log(1+x)$ chuẩn hóa theo hội
+nghị bằng thống kê Train.
+
+\textbf{Bản 3.} Giữ cùng 375 mã như bản chính, xếp phần sau theo $u'$ rồi
+xét cả 375 vị trí. SPECTER2 đọc thêm tối đa bốn bài Train có nhãn, độ
+tương đồng cosin BGE-M3 ít nhất 0,4, sau khi loại trùng tiêu đề hoặc
+DOI~\cite{context}. Nhóm dùng trung bình bốn xác suất ở
+\eqref{eq:ordinal} để tính hạng mới, sắp tăng theo
+$0{,}90r_{\rm nền}+0{,}10r_{\rm mới}$ rồi phân lại dãy ưu tiên cũ.
+Cùng tập bài nên $R$ không đổi so với bản chính.
+
+\clearpage
+\subsection{Hướng dẫn tái lập và kiểm tra tệp}
+\label{sec:tai-lap}
+
+\begin{description}
+  \item[Kho mã nguồn.] \ReportRepository
+  \item[\ifReportDraft Commit cục bộ.\else Commit mã nguồn.\fi] \ReportRevision
+\end{description}
+
+Tải hai tệp gốc \texttt{train.csv} và \texttt{Test.csv} từ mục Data của
+cuộc thi~\cite{kaggle}. Giữ nguyên từng tệp trong thư mục \texttt{data/}.
+Không lưu lại bằng phần mềm bảng tính vì có thể làm đổi mã băm. Trong môi
+trường Python 3.12 mới, chạy từ thư mục gốc của kho:
+
+\begin{verbatim}
+python -m pip install -r requirements.txt
+python validate.py --data data
+python reproduce.py --data data
+python tests.py --data data
+\end{verbatim}
+
+Lệnh kiểm định in thống kê dữ liệu, các chỉ số, lỗi theo hội nghị và kết quả
+lấy mẫu ở mục~\ref{sec:danh-gia}. Lệnh tái lập ghi ba tệp vào \texttt{output/}
+rồi so với bản gốc. Lệnh cuối chạy lại trong thư mục tạm không có các CSV
+tham chiếu rồi kiểm tra từng byte.
+
+\textbf{Kết quả kiểm tra.} Trên môi trường ở mục~\ref{sec:moi-truong},
+ba tệp khớp toàn bộ mã băm trong bảng~\ref{tab:ket-qua-sha}. Mỗi tệp
+khớp 596 mã, đúng 375 vị trí được xếp và sai số ưu tiên lớn nhất bằng 0.
+Điều này xác nhận tệp xuất; không dùng CSV để suy ra đáp án ẩn.
+
+\subsection{Phạm vi tái lập}
+\label{sec:pham-vi-tai-lap}
+
+\textbf{Tính lại.} Chương trình chuẩn hóa, huấn luyện các bộ phân loại
+logistic, hồi quy Ridge, ghép các điểm thành phần, đổi bài, xếp hạng
+và ghi tệp. Các bước này chạy ngoại tuyến sau khi cài thư viện.
+
+\textbf{Dùng lại.} Thư mục \texttt{artifacts/} chứa đầu ra mô hình văn bản,
+đặc trưng thư mục, véc-tơ BGE, danh sách nền, điểm của 35 bài đầu và dự đoán
+truy hồi. Nhánh SPECTER2 đã huấn luyện trên 2\,494 dòng Train trong bốn lượt,
+hạt giống 19400. Hệ số mẫu là 0,35 với ICLP, 0,5 với KR từ năm 2024 và 1 cho
+các bài khác. Gói tái lập không huấn luyện lại toàn bộ mô hình văn bản từ dữ
+liệu thô. Thay đổi phiên bản bộ mã hóa hoặc thời điểm tải siêu dữ liệu có thể
+thay đổi kết quả.
+
+\IfFileExists{\ReportLeaderboardFile}{\ReportEvidenceImage{\ReportLeaderboardFile}{Bảng xếp hạng Public}{fig:minh-chung-public}{}}{}
+\IfFileExists{\ReportProfileFile}{\ReportEvidenceImage{\ReportProfileFile}{Hồ sơ nhóm trên Kaggle}{fig:minh-chung-ho-so}{}}{}
+\IfFileExists{\ReportPrivateFile}{\ReportEvidenceImage{\ReportPrivateFile}{Kết quả Private}{fig:minh-chung-private}{}}{}
+\clearpage

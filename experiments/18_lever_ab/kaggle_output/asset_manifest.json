@@ -1,0 +1,54 @@
+{
+  "data.py": {
+    "bytes": 4182,
+    "sha256": "ab72ca4e1add7144a06cfadad93eef667581c266ec6785f162a42fe6daacd250"
+  },
+  "reference.py": {
+    "bytes": 5122,
+    "sha256": "6cdf4780b70a3744bbee7e0f1678c23b16bb40af7a387633416b58e198c32e80"
+  },
+  "heads.py": {
+    "bytes": 3368,
+    "sha256": "23fe8a12881de549fc34c2de8594426e1707030de994dd59253bcc0af224c7d4"
+  },
+  "scoring.py": {
+    "bytes": 2901,
+    "sha256": "44175192d7e1d0b15ce2087fa3d2fed4a4e68c5dd85d41f97f763c0e04b4fdcd"
+  },
+  "evaluate_lever_ab.py": {
+    "bytes": 9438,
+    "sha256": "877e80aa610a7060b599d051ed1a7b0601936484eaf370c557fc26d43d8f8035"
+  },
+  "check_pipeline.py": {
+    "bytes": 4498,
+    "sha256": "0d4d8fb3d06f9f32f104be4bc997e7f025703cd66dc1f5eac43bd58baf0d724d"
+  },
+  "verify_results.py": {
+    "bytes": 8926,
+    "sha256": "d690793b8fb75d7e382efddad4ac9f7b53250b6dd4f05690a5dc2fe12e9d4f52"
+  },
+  "NOTES.md": {
+    "bytes": 5687,
+    "sha256": "ea2fbba5bcdf55259b133be03edd4de29a16eea449e507aeb72d4bd1c4e05369"
+  },
+  "scibert_scivocab_uncased_train.npy": {
+    "bytes": 7661696,
+    "sha256": "5a0d7e9c460aea8fb9580bbeb8794b171d900dd37060950bdecf851f71e5f2b3"
+  },
+  "scibert_scivocab_uncased_test.npy": {
+    "bytes": 1831040,
+    "sha256": "af9ffedea49fe57fab5ea9b9fa882caae9392ec31d88675b801e5de8922ebd31"
+  },
+  "all_MiniLM_L6_v2_train.npy": {
+    "bytes": 3830912,
+    "sha256": "d60d1f516e703de56e4bc0fd63027399463bfe4d8a0e84bae36f11cef4e42ee9"
+  },
+  "all_MiniLM_L6_v2_test.npy": {
+    "bytes": 915584,
+    "sha256": "08763d120152e831c84d28826d378227463af93ebdbb521a7cb86155afd13bb6"
+  },
+  "abstracts_raw.jsonl": {
+    "bytes": 6517833,
+    "sha256": "17d424bb3dd6ebd718bce47cb621e82e3cb05f035c9c59b5052d774177d49d6e"
+  }
+}

@@ -1,0 +1,6 @@
+# Cross-platform core dependencies for reproducing Exp 136 & Exp 146 (Windows & macOS)
+# Tested on Python 3.12.10
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0

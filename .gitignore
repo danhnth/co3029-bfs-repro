@@ -1,0 +1,23 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated outputs
+output/
+
+# LaTeX build artifacts
+docs/bao-cao/*.aux
+docs/bao-cao/*.log
+docs/bao-cao/*.out
+docs/bao-cao/*.toc
+docs/bao-cao/*.fls
+docs/bao-cao/*.fdb_latexmk
+docs/bao-cao/*.synctex.gz

@@ -1,0 +1,27 @@
+{
+  "guards": {
+    "G10_protected_locks": true,
+    "G11_zero_ties_test": true,
+    "G1_delta80_dev": true,
+    "G2_delta80_conf": true,
+    "G3_delta98_dev": true,
+    "G4_delta98_conf": true,
+    "G5_winrate80_dev": true,
+    "G6_winrate80_conf": true,
+    "G7_winrate98_dev": true,
+    "G8_winrate98_conf": true,
+    "G9_recall_preserved": true
+  },
+  "metrics": {
+    "conf_delta_vs_98": 8.958232775324593e-05,
+    "conf_score": 0.6163786808241476,
+    "conf_winrate_vs_98": 0.646,
+    "dev_delta_vs_98": 0.00011180033411906098,
+    "dev_score": 0.6152308668988108,
+    "dev_winrate_vs_98": 0.679
+  },
+  "passed_guards": 11,
+  "status": "PASS",
+  "top35_overlap": "35/35",
+  "total_guards": 11
+}

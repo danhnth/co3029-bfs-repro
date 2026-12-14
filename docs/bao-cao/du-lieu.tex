@@ -1,0 +1,143 @@
+\clearpage
+% =====================================================================
+% du-lieu.tex — Mục 5 (Tiền xử lý và khám phá dữ liệu)
+% =====================================================================
+
+\section{Tiền xử lý và khám phá dữ liệu}
+\label{sec:tien-xu-ly-du-lieu}
+
+\subsection{Khám phá dữ liệu (EDA)}
+\label{sec:eda}
+
+\subsubsection{Phân bố nhãn}
+\label{sec:eda-nhan}
+
+Trong 2\,494 bản ghi Train, nhãn~1 là lớp lớn nhất với 903 bài (36,2\,\%).
+Nhãn~5 chỉ có 272 bài (10,9\,\%). Gộp nhãn 2--5 cho 1\,591 bài đáng đọc
+(63,8\,\%), nhưng làm mất phân biệt giữa mức ưu tiên thấp và cao. Vì vậy,
+nhóm chỉ gộp nhãn khi chọn bài, không gộp khi học mức quan tâm.
+
+\begingroup
+\renewcommand{\ReportPlot}[3]{%
+  \begin{figure}[!ht]
+    \centering
+    \includegraphics[width=.89\linewidth,keepaspectratio]{#1}%
+    \caption{#2}\label{#3}%
+  \end{figure}%
+}
+\ReportPlot{hinh/nhan.pdf}{Số lượng và tỷ lệ bản ghi theo nhãn trên Train}{fig:eda-nhan}
+
+\subsubsection{Phân tích theo hội nghị}
+\label{sec:eda-hoi-nghi}
+
+Tỷ lệ đáng đọc lần lượt là 52,3\,\% ở LICS, 54,3\,\% ở CAV, 73,2\,\% ở KR,
+74,3\,\% ở ICLP và 81,9\,\% ở LPNMR. Ở LICS, chỉ 15 trong 604 bài mang
+nhãn~5. Nếu chọn chỉ theo tỷ lệ của hội nghị, hệ thống dễ bỏ qua những
+bài phù hợp hiếm gặp. Nhóm dùng hội nghị như một đặc trưng, không thay
+thế tín hiệu từ nội dung.
+
+\ReportPlot{hinh/hoi-nghi-nhan.pdf}{Phân bố nhãn theo hội nghị: số lượng (trái) và tỷ lệ (phải)}{fig:eda-hoi-nghi-nhan}
+
+\FloatBarrier
+\endgroup
+\clearpage
+\subsubsection{Phân tích theo thời gian (năm xuất bản)}
+\label{sec:eda-nam}
+
+Train có nhiều bài nhất ở năm 2024 (313/2\,494), còn Test tập trung nhiều
+nhất ở năm 2018 (93/596). Năm 2026 chỉ xuất hiện một lần trên Train.
+Số trích dẫn tích lũy thường phụ thuộc thời gian bài đã xuất bản, nên nhóm
+xem đó là tín hiệu phụ, không phải thước đo sở thích độc lập.
+
+\ReportPlot{hinh/phan-bo-nam.pdf}{Tỷ lệ bản ghi theo năm xuất bản, tính riêng cho từng tập}{fig:eda-phan-bo-nam}
+
+\subsubsection{Phân tích độ dài tiêu đề}
+\label{sec:eda-do-dai}
+
+Tách tiêu đề theo khoảng trắng cho trung vị 8 từ ở cả năm mức nhãn. Nửa
+giữa phân bố là 6--10 từ ở nhãn 1--4 và 7--10 từ ở nhãn 5. Độ dài riêng
+lẻ khó phân biệt mức quan tâm. Vì thế, nhóm sử dụng biểu diễn ngữ nghĩa
+để so sánh các bài có tiêu đề khác từ nhưng gần chủ đề.
+
+\ReportPlot{hinh/do-dai-tieu-de.pdf}{Độ dài tiêu đề theo nhãn huấn luyện (trung vị là vạch cam, hộp chứa nửa giữa dữ liệu)}{fig:eda-do-dai-tieu-de}
+
+\FloatBarrier
+\clearpage
+\subsubsection{Phân tích thông tin tác giả}
+\label{sec:eda-tac-gia}
+
+Có 192 dòng trên Train và 41 dòng trên Test thiếu tác giả. Tỷ lệ thiếu cao
+nhất ở nhãn 1 (91/903), nhưng vẫn có 101 bài ở các nhãn 2--5 không có tên tác
+giả. Loại tất cả các bài thiếu tác giả sẽ bỏ sót cả những bài đáng đọc.
+Nhóm giữ các dòng này và dùng những tín hiệu còn lại.
+
+\ReportPlot{hinh/thieu-tac-gia.pdf}{Tỷ lệ bản ghi thiếu tác giả theo từng nhãn huấn luyện (số trong ngoặc là số dòng thiếu trên tổng số dòng của nhãn)}{fig:eda-thieu-tac-gia}
+
+\subsubsection{So sánh phân bố tập huấn luyện và tập kiểm thử}
+\label{sec:eda-train-test}
+
+ICLP chiếm 18,3\,\% Train nhưng không xuất hiện trong Test. Tỷ trọng CAV và
+LICS cộng lại tăng từ 50,6\,\% lên 68,5\,\%. Do đó, nhóm huấn luyện bộ phân
+loại tầng cuối và đánh giá trên bốn hội nghị có mặt ở Test, gồm 2\,038 dòng
+Train, trong đó 1\,252 bài đáng đọc.
+
+\ReportPlot{hinh/phan-bo-hoi-nghi.pdf}{Phân bố hội nghị giữa tập huấn luyện và tập kiểm thử (số trên cột là số bản ghi)}{fig:eda-phan-bo-hoi-nghi}
+
+
+\FloatBarrier
+\clearpage
+\subsubsection{Kết luận EDA và khuyến nghị mô hình hóa}
+\label{sec:ket-luan-eda}
+
+Bảng~\ref{tab:du-lieu} đối chiếu tỷ lệ đáng đọc trên Train và số lượng
+đề xuất của bản chính trên Test. Cột cuối phản ánh quyết định mô hình, không
+phải tỷ lệ đáng đọc thực tế của Test.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    Hội nghị & Train & Nhãn 2--5 & Tỷ lệ trên Train & Test & Đề xuất \\
+    \midrule
+    CAV & 657 & 357 & 54,3\,\% & 221 & 128 \\
+    LICS & 604 & 316 & 52,3\,\% & 187 & 94 \\
+    KR & 661 & 484 & 73,2\,\% & 151 & 119 \\
+    LPNMR & 116 & 95 & 81,9\,\% & 37 & 34 \\
+    ICLP & 456 & 339 & 74,3\,\% & 0 & 0 \\
+    \midrule
+    Tổng & 2\,494 & 1\,591 & 63,8\,\% & 596 & 375 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Thành phần dữ liệu và số bài được chọn trong bản \ReportIDMain}
+  \label{tab:du-lieu}
+\end{table}
+
+Sự khác biệt giữa CAV, LICS và hai hội nghị còn lại đặt ra một giả thuyết:
+nếu giới hạn số chỗ từng hội nghị, bộ phân loại có thể tìm thêm các bài đáng
+đọc mà không phải tăng độ dài danh sách. Đổi lại, một hội nghị có quá ít chỗ
+từ đầu sẽ khó tăng độ phủ. Mục~\ref{sec:danh-gia} kiểm tra cả hai khía cạnh.
+
+\subsection{Làm sạch dữ liệu và bóc lớp bọc RTF}
+\label{sec:lam-sach}
+
+Hàm \texttt{read\_raw} kiểm tra mã băm của cả hai tệp trước khi đọc.
+Với \texttt{Test.csv}, hàm xác định hàng tiêu đề, bỏ phần bọc RTF và ký tự ngắt
+dòng, rồi dùng bộ đọc CSV có hỗ trợ dấu nháy. Hệ thống đối chiếu mã và hội
+nghị với đặc trưng đã lưu, không cần chỉnh dữ liệu bằng tay.
+
+Để tìm tiêu đề lặp, nhóm giải mã HTML, chuẩn hóa Unicode NFKC, chuyển về
+chữ thường và chỉ giữ chữ cùng chữ số. Trên Train có sáu nhóm tiêu đề
+lặp, liên quan 16 dòng. Hai bản ghi 110 và 122 có cùng tiêu đề nhưng nhận
+nhãn 3 và 5. Vì thế, hệ thống vẫn dùng mã bài làm khóa. Trường \texttt{doi}
+có cả đường dẫn URL; một liên kết dùng chung chưa đủ chứng minh hai bản ghi
+là cùng công trình.
+
+\subsection{Nhận diện thể loại khi đưa bài mới vào danh sách}
+\label{sec:the-loai}
+
+Cả 63 tiêu đề Train khớp các cụm chỉ kỷ yếu, lời mở đầu, mục lục hoặc trang
+đầu đều mang nhãn 1. Quan sát này không bảo đảm mọi tuyển tập đều không
+đáng đọc. Khi đổi bài, bộ lọc hiện có chỉ chặn ứng viên mới theo các mẫu
+tiêu đề định trước, chẳng hạn bài giới thiệu, cuộc thi và bài mời tại CAV.
+Không dùng trạng thái khuyết tác giả làm điều kiện loại.

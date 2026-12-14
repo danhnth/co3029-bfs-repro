@@ -1,0 +1,26 @@
+{
+  "metrics.json": {
+    "bytes": 4999,
+    "sha256": "8d8d998cff9373556c1a45b70cc05a7fd7fcba2a4fe3396577d1dab1705be275"
+  },
+  "notebook.log": {
+    "bytes": 29434,
+    "sha256": "2bc7ba2b69b00638fc284229b929b9a808348007baae26fa104ebb89a5bff6c1"
+  },
+  "oof_predictions.npz": {
+    "bytes": 946150,
+    "sha256": "49e35f5614bda38cc2edb672b559fec32c3f58a769160f8446560a7e25086421"
+  },
+  "run.log": {
+    "bytes": 3237,
+    "sha256": "5fc353cc1e8d8d40752db2888930b06c0fe39cea4daec50d309ffa5b1b71745b"
+  },
+  "runtime_sources.zip": {
+    "bytes": 16072,
+    "sha256": "0b0bcdef28218031c36a89ccc5e691be20f73c477dad3603605f4391c3c3ad1f"
+  },
+  "verification.json": {
+    "bytes": 3747,
+    "sha256": "2d87d6bd9ca68583284a6d9b5975c7d2b4c6b047247c5d812d36444469ebf8d7"
+  }
+}

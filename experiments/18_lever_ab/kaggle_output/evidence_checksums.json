@@ -1,0 +1,34 @@
+{
+  "asset_manifest.json": {
+    "bytes": 1776,
+    "sha256": "660c077a1730cc680675cc8562a0af90aa2944a938164a9e188bc815e3aea2a5"
+  },
+  "metrics.json": {
+    "bytes": 5004,
+    "sha256": "ed293c1f55565a506295fc10cc877dd1dfa9b9a734a19b3ea233a0a6348a16df"
+  },
+  "notebook.log": {
+    "bytes": 38095,
+    "sha256": "2307c223949a44298b1d3d7ae65610e90bbcba21e3bd7f3dfe85b2c5472f4ecb"
+  },
+  "oof_predictions.npz": {
+    "bytes": 946150,
+    "sha256": "49e35f5614bda38cc2edb672b559fec32c3f58a769160f8446560a7e25086421"
+  },
+  "PREDECLARATION.md": {
+    "bytes": 5687,
+    "sha256": "ea2fbba5bcdf55259b133be03edd4de29a16eea449e507aeb72d4bd1c4e05369"
+  },
+  "run.log": {
+    "bytes": 3237,
+    "sha256": "0b2a722d46c911c29120978b7d18b31f574288007f674fb3754cd3888905a87a"
+  },
+  "runtime_sources.zip": {
+    "bytes": 16635,
+    "sha256": "4750136f6de53c323cb80dbfd3c07323f30993e996093732ff7b916675944633"
+  },
+  "verification.json": {
+    "bytes": 3573,
+    "sha256": "e9a7d83dfccf3d89664ebe79e23d77921f917b25596c80917dfb5ae23a284fa1"
+  }
+}

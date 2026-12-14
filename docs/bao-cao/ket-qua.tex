@@ -1,0 +1,170 @@
+\clearpage
+% =====================================================================
+% ket-qua.tex — Mục 9 (Đánh giá và phân tích) & Mục 10 (Kết luận)
+% =====================================================================
+
+\section{Đánh giá và phân tích kết quả}
+\label{sec:danh-gia-phan-tich}
+
+\label{sec:danh-gia}
+
+\subsection{So sánh với mốc nền trên cùng phân hoạch}
+\label{sec:doi-chung}
+
+Bảng~\ref{tab:ket-qua-oof} trình bày kết quả chạy \texttt{validate.py} trên
+2\,038 bản ghi có nhãn. Dòng đầu mỗi khối là danh sách khởi tạo. Hai dòng
+tiếp theo dùng cùng danh sách sau khi đổi bài và chỉ khác thứ tự phần sau.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Khối & Quy tắc & Chọn & Đúng & $Q$ & $R$ & $S$ \\
+    \midrule
+    A & Mốc nền & 1\,298 & 1\,009 & 0,497371 & 0,805911 & 0,615119 \\
+    A & Xếp theo xác suất & 1\,298 & 1\,030 & 0,502328 & 0,822684 & 0,623778 \\
+    A & Xếp theo lợi ích & 1\,298 & 1\,030 & 0,503658 & 0,822684 & \textbf{0,624803} \\
+    \midrule
+    B & Mốc nền & 1\,301 & 1\,016 & 0,496784 & 0,811502 & 0,616289 \\
+    B & Xếp theo xác suất & 1\,301 & 1\,035 & 0,501715 & 0,826677 & 0,624448 \\
+    B & Xếp theo lợi ích & 1\,301 & 1\,035 & 0,503206 & 0,826677 & \textbf{0,625602} \\
+    \bottomrule
+  \end{tabular}
+  \caption{Kết quả OOF trên Train. Cột “Đúng” đếm bài được chọn có nhãn từ 2 đến 5.}
+  \label{tab:ket-qua-oof}
+\end{table}
+
+\textbf{Chọn bài.} So với mốc nền, danh sách mới có thêm ròng 21 bài đáng
+đọc ở A và 19 bài ở B mà không tăng độ dài. Mức tăng $R$ đến từ thay đổi
+thành viên. Không thể quy toàn bộ chênh lệch $S$ so với mốc nền cho riêng
+bộ phân loại vì thứ tự cũng thay đổi.
+
+\textbf{Xếp bài.} So hai dòng cuối trong mỗi khối, $R$ không đổi. Dùng lợi
+ích thay cho xác suất nhị phân làm $Q$ tăng 0,001330 và 0,001491. Điểm $S$
+tăng tương ứng 0,001025 và 0,001154. Hiệu ứng nhỏ nhưng cùng chiều ở cả hai
+cách tổng hợp.
+
+\subsection{Độ nhạy theo mẫu chấm}
+\label{sec:do-nhay}
+
+Để đánh giá độ nhạy ở quy mô 298 bài, nhóm lấy 1\,000 mẫu ghép cặp.
+Mỗi mẫu lấy không hoàn lại 110 CAV, 94 LICS, 75 KR và 19 LPNMR, xấp xỉ
+cơ cấu Test. Hai cách xếp dùng cùng mẫu và cùng quyết định chọn; thứ tự
+bắt đầu lại từ 1 trong mỗi mẫu.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    Khối & Số mẫu tăng điểm & Trung vị $\Delta S$ & Phân vị 5\,\% của $\Delta S$ \\
+    \midrule
+    A & 888/1\,000 & $+0{,}001470$ & $-0{,}000492$ \\
+    B & 872/1\,000 & $+0{,}001546$ & $-0{,}000684$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Chênh lệch khi xếp theo lợi ích thay vì xác suất, trên cùng các bài đã chọn}
+  \label{tab:do-nhay}
+\end{table}
+
+Phân vị thấp âm cho thấy một số mẫu vẫn bất lợi. Các mẫu chồng lấn và
+dùng lại dự đoán cũ, nên tỷ lệ tăng điểm không phải xác suất thắng trên Private.
+
+\clearpage
+\subsection{Phân tích sai số}
+\label{sec:kiem-toan-oof}
+
+\subsubsection{Độ phủ theo hội nghị}
+Ở khối A có 268 bài nhãn~1 được chọn và 222 bài đáng đọc bị bỏ sót.
+Ở B các số tương ứng là 266 và 217. Mỗi khối bỏ sót 15 bài nhãn 4--5.
+Bảng~\ref{tab:loi-hoi-nghi} giữ quyết định chọn của bản xếp theo lợi ích,
+sau đó tính lại thứ tự trong từng hội nghị.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabular}{@{}lrrrrrr@{}}
+    \toprule
+    Hội nghị & Đáng đọc & Sót A & Sót B & $R$ ở A & $R$ ở B & $Q$ ở B \\
+    \midrule
+    CAV & 357 & 89 & 86 & 0,751 & 0,759 & 0,494 \\
+    LICS & 316 & 105 & 103 & 0,668 & 0,674 & 0,443 \\
+    KR & 484 & 27 & 27 & 0,944 & 0,944 & 0,541 \\
+    LPNMR & 95 & 1 & 1 & 0,989 & 0,989 & 0,643 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Độ phủ và độ liên quan theo hội nghị. Các giá trị $Q$ không cộng trực tiếp thành $Q$ toàn bộ.}
+  \label{tab:loi-hoi-nghi}
+\end{table}
+
+LICS chiếm 25,2\,\% số bài đáng đọc nhưng chiếm 47,5\,\% số bài bị bỏ sót
+ở B. Thay bài trong cùng hội nghị không cho LICS thêm chỗ. Cách ấn định
+số chỗ có thể duy trì chênh lệch độ phủ khi nhu cầu đọc thay đổi. Không
+thể kết luận sự khác biệt chỉ đến từ hội nghị hay sở thích người đọc.
+
+\subsubsection{Hai trường hợp có thể tra theo mã Train}
+
+\textbf{Chọn nhầm ở đầu danh sách.} Bài 1763 (CAV, 2021), \emph{PAYNT:
+A Tool for Inductive Synthesis of Probabilistic Programs}, mang nhãn 1
+nhưng đứng thứ 43 ở A và 52 ở B. Đây là bài nhãn 1 đầu tiên trong mỗi
+danh sách. Một tiêu đề đúng lĩnh vực vẫn có thể không đúng nhu cầu cá nhân.
+Vị trí cao làm sai số này ảnh hưởng đến $Q$ nhiều hơn ở cuối danh sách.
+
+\textbf{Bỏ sót một tuyển tập.} Bản ghi 1045 (KR, 2019), \emph{Artificial
+Intelligence in Medicine}, mang nhãn 5 nhưng không có mặt từ danh sách nền
+ở cả hai khối. Bước thay bài chỉ xét CAV và LICS, nên không thể đưa bài KR
+này trở lại. Kết quả này cũng giải thích vì sao không thể mặc định mọi
+tuyển tập đều không đáng đọc.
+
+\subsubsection{Nguy cơ rò rỉ giữa các phần dữ liệu}
+Trên 2\,038 dòng, một tiêu đề chuẩn hóa xuất hiện ở nhiều phần trong cả
+sáu lần chia. Trong sáu giá trị \texttt{doi} lặp, có bốn đến sáu giá trị nằm ở
+nhiều phần, tùy lần chia. Liên kết chung không chứng minh trùng bài, nhưng
+cần kiểm tra các bản ghi liên quan trước khi coi kết quả là độc lập.
+
+\clearpage
+\section{Kết luận và hướng phát triển}
+\label{sec:ket-luan}
+
+\subsection{Kết luận}
+\label{sec:ket-luan-chinh}
+
+Bài toán của người đọc có hai nhu cầu: tìm đủ bài đáng đọc và đưa những
+bài quan trọng nhất lên trước. Đối chứng trên Train cho thấy trao đổi bài
+theo xác suất tìm thêm 19--21 bài đáng đọc ở cùng độ dài danh sách.
+Sau khi cố định tập bài, dùng lợi ích nhiều mức thay cho xác suất nhị phân
+giúp thứ tự phù hợp hơn một chút: $S$ tăng khoảng 0,0010--0,0012, còn
+độ phủ giữ nguyên.
+
+Hệ thống đề xuất 375 trong 596 bài ở bản chính. Kết quả Public 0,67700
+là phản hồi cho một phần của tập kiểm thử. Chỉ đơn vị giữ nhãn ẩn mới có
+thể tính điểm chính thức cho tệp đã nộp.
+
+\subsection{Giới hạn}
+\label{sec:gioi-han}
+
+\begin{itemize}
+  \item \textbf{Phân bố dữ liệu.} Khác biệt về hội nghị, năm và độ đầy đủ
+    của siêu dữ liệu có thể thay đổi chất lượng dự đoán. Số trích dẫn phụ
+    thuộc vào thời điểm thu thập, không thể mặc nhiên dùng để mô phỏng
+    thông tin sẵn có ở thời điểm xuất bản.
+  \item \textbf{Vai trò của Test.} Nhóm dùng thông tin không nhãn của Test
+    để chọn miền hội nghị, lọc thể loại, chuẩn hóa điểm và xếp thứ tự trong
+    tập ứng viên. Số chỗ và ràng buộc giữ một số mã chỉ phù hợp với lần xuất
+    này. Quy trình OOF không mô phỏng nguyên trạng các mã được bảo vệ.
+  \item \textbf{Độ độc lập của bằng chứng.} Hai khối dùng chung dữ liệu và
+    tín hiệu đã lưu. Việc xem điểm Public nhiều lần trong quá trình phát triển
+    có thể làm lựa chọn thiên về phần công khai. Không thể suy ra hiệu quả
+    trên Private bằng cách cộng chênh lệch OOF vào điểm Public.
+\end{itemize}
+
+\subsection{Hướng phát triển}
+\label{sec:huong-phat-trien}
+
+Ưu tiên tiếp theo là kiểm tra liệu cho phép điều chỉnh số chỗ theo độ bất
+định có giảm bỏ sót ở LICS mà không làm giảm đáng kể $Q$ hay không. Cần
+gom các bản ghi cùng công trình trước khi chia, huấn luyện lại các tầng trong
+từng vòng kiểm định và giữ riêng một giai đoạn xuất bản để đánh giá.
+Khi áp dụng cho người đọc khác, có thể giữ cấu trúc chọn và xếp nhưng cần
+học lại từ lịch sử đánh giá của họ.

@@ -1,0 +1,36 @@
+mode=FULL seeds=(42, 123, 2026) threshold=0.42 gate=+0.003 train_abstracts=1878/2494 test_abstracts=327/596
+seed=42 fold=0 fit train=1995 validation=499
+seed=42 fold=0 done elapsed_seconds=22.0
+seed=42 fold=1 fit train=1995 validation=499
+seed=42 fold=1 done elapsed_seconds=43.6
+seed=42 fold=2 fit train=1995 validation=499
+seed=42 fold=2 done elapsed_seconds=65.5
+seed=42 fold=3 fit train=1995 validation=499
+seed=42 fold=3 done elapsed_seconds=87.2
+seed=42 fold=4 fit train=1996 validation=498
+seed=42 fold=4 done elapsed_seconds=108.7
+seed=42 +rule {"A": {"q": 0.4760316742243015, "r": 0.7963258785942492, "score": 0.5958644885246622, "selected": 1321}, "AB": {"q": 0.47570677965915187, "r": 0.7963258785942492, "score": 0.5956098954023097, "selected": 1321}, "B": {"q": 0.4770895437004118, "r": 0.7963258785942492, "score": 0.596692553590652, "selected": 1321}, "REF": {"q": 0.4773057996452676, "r": 0.7963258785942492, "score": 0.5968616622130989, "selected": 1321}}
+seed=123 fold=0 fit train=1995 validation=499
+seed=123 fold=0 done elapsed_seconds=130.2
+seed=123 fold=1 fit train=1995 validation=499
+seed=123 fold=1 done elapsed_seconds=151.5
+seed=123 fold=2 fit train=1995 validation=499
+seed=123 fold=2 done elapsed_seconds=172.8
+seed=123 fold=3 fit train=1995 validation=499
+seed=123 fold=3 done elapsed_seconds=194.3
+seed=123 fold=4 fit train=1996 validation=498
+seed=123 fold=4 done elapsed_seconds=215.6
+seed=123 +rule {"A": {"q": 0.4780090422304994, "r": 0.7875399361022364, "score": 0.5949215984835995, "selected": 1305}, "AB": {"q": 0.4775475005461904, "r": 0.7875399361022364, "score": 0.5945640074685935, "selected": 1305}, "B": {"q": 0.47888735641695346, "r": 0.7875399361022364, "score": 0.5956013745132734, "selected": 1305}, "REF": {"q": 0.47910617634644415, "r": 0.7875399361022364, "score": 0.5957705846925777, "selected": 1305}}
+seed=2026 fold=0 fit train=1995 validation=499
+seed=2026 fold=0 done elapsed_seconds=237.0
+seed=2026 fold=1 fit train=1995 validation=499
+seed=2026 fold=1 done elapsed_seconds=258.6
+seed=2026 fold=2 fit train=1995 validation=499
+seed=2026 fold=2 done elapsed_seconds=280.2
+seed=2026 fold=3 fit train=1995 validation=499
+seed=2026 fold=3 done elapsed_seconds=302.1
+seed=2026 fold=4 fit train=1996 validation=498
+seed=2026 fold=4 done elapsed_seconds=324.0
+seed=2026 +rule {"A": {"q": 0.47397105035104586, "r": 0.7811501597444089, "score": 0.5899710063345787, "selected": 1309}, "AB": {"q": 0.4734738583112028, "r": 0.7811501597444089, "score": 0.5895856842080696, "selected": 1309}, "B": {"q": 0.4753380178054643, "r": 0.7811501597444089, "score": 0.5910288296788863, "selected": 1309}, "REF": {"q": 0.4749110572784363, "r": 0.7811501597444089, "score": 0.5906986749208567, "selected": 1309}}
+POOLED +rule {"A": {"q": 0.47749041198031084, "r": 0.7811501597444089, "score": 0.5926897956002348, "selected": 1299}, "AB": {"q": 0.4770863305312974, "r": 0.7811501597444089, "score": 0.5923784061050965, "selected": 1299}, "B": {"q": 0.4786071395342945, "r": 0.7811501597444089, "score": 0.593549318930069, "selected": 1299}, "REF": {"q": 0.47885305414348744, "r": 0.7811501597444089, "score": 0.5937383898951918, "selected": 1299}}
+PRIMARY AB delta=-0.00135998 gate=+0.003 verdict=REJECT

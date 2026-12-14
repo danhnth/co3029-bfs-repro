@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "cache_emb/all_MiniLM_L6_v2_train.npy": "d60d1f516e703de56e4bc0fd63027399463bfe4d8a0e84bae36f11cef4e42ee9",
+    "cache_emb/scibert_scivocab_uncased_train.npy": "5a0d7e9c460aea8fb9580bbeb8794b171d900dd37060950bdecf851f71e5f2b3",
+    "downloads/assignment-data-mining-261/train.csv": "d591c126e1a7554895a72749f04ea95be199526d1b05ebe42803783d8be4822a",
+    "experiments/18_lever_ab/reference.py": "6cdf4780b70a3744bbee7e0f1678c23b16bb40af7a387633416b58e198c32e80",
+    "experiments/44_domain_reweighting/PROTOCOL.md": "b36a92f33f7294d0fc64bc51b1cbdf0af72a4bc7e49feb14815c7e3afd15e132",
+    "experiments/44_domain_reweighting/c44_contract.py": "15b86269811631b92b7363bf3b1659c7bacdbb16a0f3ad3fdbf17165736640f1",
+    "experiments/44_domain_reweighting/c44_evaluate.py": "ab6d647688adda1ae3d8a74eead8c062a17566cc74c0559bae4b81de6cc00159",
+    "experiments/44_domain_reweighting/c44_inputs.py": "dd0043c330bc71f26366a736d1a2d6af6d5714d1e1ed2cf5f285c8364dba8485",
+    "experiments/44_domain_reweighting/c44_model.py": "e3c81b0e04fa9858a1dc17a2866fae729708ed6be9024671afe5ad71cbeff71b",
+    "experiments/44_domain_reweighting/c44_splits.py": "b062cdacb2c926330f6acc2c8d6fb76c381af1830c7a196866ddf5ed48d6818e",
+    "experiments/44_domain_reweighting/c44_weights.py": "cce733c64b8c7fa0c75eb1a47f8e41d222a065f51deed8bf7d009b341a3834cc",
+    "experiments/44_domain_reweighting/run_44.py": "6269c5a68284098def8bf3c4573f7f916e97fa060a5d15a0d1ca9f83fccadee2",
+    "experiments/44_domain_reweighting/test_c44.py": "4833597d0a5e7dae3687b15df8e6562db4c1727468ea80700e35ba489ff4a3a4",
+    "experiments/44_domain_reweighting/test_c44_evidence.py": "4725645f141c39610182b23f452f63090390a6778597cec4be997d84513b9780",
+    "experiments/44_domain_reweighting/verify_44.py": "97b192cc6ca2056ddb6586b4c1fec40e1fdc1381899a467d18f3f690ddcc275e"
+  },
+  "numpy": "2.5.2",
+  "python": "3.12.10",
+  "rows": 2494,
+  "scipy": "1.18.0",
+  "sklearn": "1.9.0",
+  "started_utc": "2026-10-28T14:09:51.474466+00:00",
+  "threads": 2
+}

@@ -1,0 +1,62 @@
+% Chỉ thay các trường chưa xác nhận bằng thông tin từ nhóm hoặc LMS.
+\newcommand{\ReportParentUniversity}{ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH}
+\newcommand{\ReportUniversity}{TRƯỜNG ĐẠI HỌC BÁCH KHOA}
+\newcommand{\ReportFaculty}{KHOA KHOA HỌC VÀ KỸ THUẬT MÁY TÍNH}
+\newcommand{\ReportHeaderUni}{TRƯỜNG ĐẠI HỌC BÁCH KHOA -- ĐHQG-HCM}
+\newcommand{\ReportHeaderFaculty}{KHOA KHOA HỌC VÀ KỸ THUẬT MÁY TÍNH}
+
+\newcommand{\ReportCourse}{KHAI PHÁ DỮ LIỆU (CO3029)}
+\newcommand{\ReportDocType}{Báo cáo Bài tập lớn}
+\newcommand{\ReportTitle}{Đề xuất thứ tự đọc bài báo khoa học theo sở thích cá nhân}
+\newcommand{\ReportTeam}{B.F.S - Brute Force Squad}
+
+\newcommand{\ReportInstructor}{Vũ Ngọc Tú}
+\newcommand{\ReportDate}{12/2026}
+% Đổi thành \ReportDraftfalse khi đã xác nhận kho chứa đúng phiên bản và quyền đọc của giảng viên.
+\newif\ifReportDraft
+\ReportDrafttrue
+\newcommand{\ReportRepository}{\url{https://github.com/danhnth/co3029-bfs-repro}}
+\newcommand{\ReportRevision}{\texttt{008a01ce6520d36ea5499a61bd472c317f13081c}}
+\newcommand{\ReportIDMain}{\texttt{\#59081361}}
+
+% Tên và mã số dùng chung cho trang bìa và bảng phân công.
+\newcommand{\MemberA}{NGUYỄN NHẤT DUY}
+\newcommand{\MemberB}{NGUYỄN THÀNH DANH}
+\newcommand{\MemberC}{HỒ BÁ KHANG}
+\newcommand{\StudentA}{2352189}
+\newcommand{\StudentB}{2352158}
+\newcommand{\StudentC}{2352467}
+
+\newcommand{\ReportCoverMemberRows}{%
+  \StudentA & \MemberA \\ \hline
+  \StudentB & \MemberB \\ \hline
+  \StudentC & \MemberC \\ \hline
+}
+
+% Mức đóng góp đề xuất tính riêng cho phần việc của từng thành viên.
+\newcommand{\ReportTaskMemberRows}{%
+  \MemberA & \StudentA &
+  \textbf{Dữ liệu và đặc trưng}\newline
+  1. Chuẩn hóa tệp Test từ định dạng RTF.\newline
+  2. Đối chiếu siêu dữ liệu theo mã bài.\newline
+  3. Phân tích phân bố nhãn và dữ liệu thiếu.
+  & 100\% \\ \hline
+  \MemberB & \StudentB &
+  \textbf{Chọn và xếp hạng bài báo}\newline
+  1. Huấn luyện bộ chọn hồi quy logistic.\newline
+  2. Cài đặt quy tắc đổi bài trong từng hội nghị.\newline
+  3. Kết hợp điểm xếp hạng và xuất tệp CSV.
+  & 100\% \\ \hline
+  \MemberC & \StudentC &
+  \textbf{Đánh giá và tái lập}\newline
+  1. So sánh với mô hình nền theo $Q$, $R$ và $S$.\newline
+  2. Phân tích các bài chọn nhầm và bỏ sót.\newline
+  3. Chạy lại quy trình và đối chiếu mã băm.
+  & 100\% \\ \hline
+}
+
+% Ảnh logo và minh chứng, đường dẫn tương đối từ main.tex.
+\newcommand{\ReportLogoFile}{hinh/logo-hcmut.png}
+\newcommand{\ReportLeaderboardFile}{hinh/kaggle-leaderboard.png}
+\newcommand{\ReportProfileFile}{hinh/kaggle-profile.png}
+\newcommand{\ReportPrivateFile}{hinh/kaggle-private.png}

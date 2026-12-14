@@ -1,0 +1,243 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T5]{fontenc}
+  \usepackage[vietnamese]{babel}
+\else
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}
+    {\setmainfont{Times New Roman}}
+    {\setmainfont{Latin Modern Roman}}
+  \setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\fi
+
+\usepackage[
+  a4paper,
+  left=25mm,
+  right=25mm,
+  top=28mm,
+  bottom=25mm,
+  headheight=30pt,
+  headsep=12pt,
+  footskip=20pt
+]{geometry}
+
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{array,booktabs,tabularx}
+\usepackage{xurl}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{placeins}
+\usepackage[unicode,hidelinks]{hyperref}
+
+\input{thong-tin.tex}
+
+\definecolor{HcmutBlue}{rgb}{0.04,0.18,0.62}
+\definecolor{StageFill}{HTML}{F7F9FC}
+\definecolor{StageBorder}{HTML}{6E8299}
+\definecolor{BoxOrange}{HTML}{FBEAD6}
+\definecolor{BoxPink}{HTML}{FADBD8}
+\definecolor{BoxGreen}{HTML}{D5F5E3}
+\definecolor{BoxBlue}{HTML}{D6EAF8}
+\definecolor{BoxRed}{HTML}{F5B7B1}
+
+\hypersetup{
+  pdftitle={\ReportTitle},
+  pdfauthor={\ReportTeam},
+  pdfsubject={\ReportCourse}
+}
+
+\AtBeginDocument{%
+  \renewcommand{\contentsname}{Mục lục}%
+  \renewcommand{\figurename}{Hình}%
+  \renewcommand{\tablename}{Bảng}%
+  \renewcommand{\refname}{Tài liệu tham khảo}%
+}
+
+\captionsetup{font=small,labelfont=bf,textfont=it}
+\linespread{1.16}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{10pt plus 2pt minus 1pt}
+\setlist{itemsep=4pt,parsep=2pt,topsep=4pt,partopsep=2pt}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+
+\fancypagestyle{reportpage}{%
+  \fancyhf{}%
+  \fancyhead[L]{%
+    \linespread{1.0}\selectfont
+    \IfFileExists{\ReportLogoFile}{%
+      \raisebox{-0.32\height}{\includegraphics[height=7.5mm]{\ReportLogoFile}}%
+      \hspace{2.5mm}%
+    }{}%
+    \begin{tabular}{@{}l@{}}
+      {\footnotesize\color{HcmutBlue}\ReportHeaderUni}\\
+      {\footnotesize\color{HcmutBlue}\ReportHeaderFaculty}
+    \end{tabular}%
+  }%
+  \fancyfoot[R]{\footnotesize Trang \thepage/\pageref{LastPage}}%
+  \renewcommand{\headrulewidth}{0.4pt}%
+  \renewcommand{\footrulewidth}{0.4pt}%
+}
+\fancypagestyle{plain}[reportpage]{}
+\pagestyle{reportpage}
+
+\newcommand{\ReportPlot}[3]{%
+  \begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth,height=.42\textheight,keepaspectratio]{#1}%
+    \caption{#2}\label{#3}%
+  \end{figure}%
+}
+\newcommand{\ReportEvidenceImage}[4]{%
+  \IfFileExists{#1}{\ReportPlot{#1}{#2}{#3}}{\par\noindent\emph{#4}\par}%
+}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+
+% =====================================================================
+% TRANG BÌA (theo mẫu báo cáo chuẩn HCMUT)
+% =====================================================================
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  {\large\color{HcmutBlue}\ReportParentUniversity\par}
+  \vspace{2pt}
+  {\large\color{HcmutBlue}\ReportUniversity\par}
+  \vspace{2pt}
+  {\large\color{HcmutBlue}\ReportFaculty\par}
+
+  \vspace{10mm}
+  \IfFileExists{\ReportLogoFile}{%
+    \includegraphics[width=36mm,keepaspectratio]{\ReportLogoFile}\par
+  }{{\small\itshape Chưa có tệp logo HCMUT.\par}}
+
+  \vspace{10mm}
+  {\large\bfseries\color{HcmutBlue}\ReportCourse\par}
+  \vspace{4pt}
+  \noindent\rule{0.72\textwidth}{0.5pt}\par
+  \vspace{6pt}
+  {\LARGE\bfseries\itshape\color{HcmutBlue}``\ReportDocType''\par}
+  \vspace{6pt}
+  {\normalsize\bfseries\color{HcmutBlue}\ReportTitle\par}
+  \vspace{4pt}
+  \noindent\rule{0.72\textwidth}{0.5pt}\par
+
+  \vspace{10mm}
+  \begin{tabular}{@{}ll@{}}
+    Giảng viên hướng dẫn: & \textbf{\ReportInstructor} \\[4pt]
+    Nhóm thực hiện:       & \textbf{\ReportTeam} \\[4pt]
+    Kho mã nguồn:         & {\small\ReportRepository}
+  \end{tabular}\par
+
+  \vspace{8mm}
+  {\renewcommand{\arraystretch}{1.45}%
+  \small
+  \begin{tabularx}{0.62\textwidth}{|>{\centering\arraybackslash}p{0.16\textwidth}|>{\centering\arraybackslash}X|}
+    \hline
+    \textbf{MSSV} & \textbf{Họ và tên} \\ \hline
+    \ReportCoverMemberRows
+  \end{tabularx}}\par
+
+  \vfill
+  {\normalsize TP. HỒ CHÍ MINH, \ReportDate\par}
+\end{titlepage}
+
+% =====================================================================
+% TRANG 2: THÀNH VIÊN VÀ PHÂN CÔNG
+% =====================================================================
+\clearpage
+\pagenumbering{arabic}
+\hypersetup{pageanchor=true}
+
+\section*{Thành viên và phân công}
+\begin{table}[htbp]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabularx}{\textwidth}{|l|c|>{\raggedright\arraybackslash}X|c|}
+    \hline
+    \textbf{Họ và tên} & \textbf{MSSV} & \textbf{Nhiệm vụ} & \textbf{Đóng góp} \\ \hline
+    \ReportTaskMemberRows
+  \end{tabularx}
+  \caption{Phân công đề xuất}
+  \label{tab:phan-cong}
+\end{table}
+
+\ifReportDraft
+  \noindent\textbf{Kho mã nguồn.} Mã phiên bản ở mục~\ref{sec:tai-lap}
+  đã được kiểm tra trên bản sao cục bộ. Nhóm chưa xác nhận địa chỉ kho
+  và quyền truy cập của giảng viên.
+\fi
+\clearpage
+
+% =====================================================================
+% MỤC LỤC
+% =====================================================================
+\begingroup
+\linespread{1.05}\selectfont
+\setlength{\parskip}{2pt}
+\tableofcontents
+\endgroup
+\clearpage
+
+% =====================================================================
+% NỘI DUNG CHÍNH (cấu trúc 12 mục theo mẫu báo cáo)
+% =====================================================================
+\input{gioi-thieu.tex}
+\input{phuong-phap.tex}
+\input{du-lieu.tex}
+\input{mo-hinh.tex}
+\input{ket-qua.tex}
+\input{cap-nhat.tex}
+
+% =====================================================================
+% MỤC 12: TÀI LIỆU THAM KHẢO
+% =====================================================================
+\FloatBarrier
+\section{Tài liệu tham khảo}
+\label{sec:tai-lieu-tham-khao}
+\begingroup
+\renewcommand{\section}[2]{}%
+\begin{thebibliography}{9}
+\bibitem{kaggle} Kaggle, \emph{Assignment Data Mining 261}: mục Evaluation
+  và thể lệ học phần CO3029.
+  \url{https://www.kaggle.com/competitions/assignment-data-mining-261}
+\bibitem{scibert} I. Beltagy, K. Lo và A. Cohan, ``SciBERT: A Pretrained
+  Language Model for Scientific Text,'' EMNLP-IJCNLP, 2019.
+  \url{https://aclanthology.org/D19-1371/}
+\bibitem{bert} J. Devlin, M.-W. Chang, K. Lee và K. Toutanova,
+  ``BERT: Pre-training of Deep Bidirectional Transformers for Language
+  Understanding,'' NAACL-HLT, 2019. \url{https://aclanthology.org/N19-1423/}
+\bibitem{metadata} OpenAlex, Semantic Scholar và Crossref. Các trường thư mục,
+  tóm tắt, từ khóa và trích dẫn dùng trong dữ liệu bổ sung của nhóm.
+  \url{https://docs.openalex.org/};
+  \url{https://www.semanticscholar.org/product/api};
+  \url{https://www.crossref.org/documentation/retrieve-metadata/rest-api/}.
+\bibitem{specter2} Allen Institute for AI, \emph{SPECTER2}, thẻ mô hình.
+  \url{https://huggingface.co/allenai/specter2_base}
+\bibitem{bge} Beijing Academy of Artificial Intelligence, \emph{BGE-large}
+  và \emph{BGE-M3}, thẻ mô hình.
+  \url{https://huggingface.co/BAAI/bge-large-en-v1.5};
+  \url{https://huggingface.co/BAAI/bge-m3}
+\bibitem{context} lamphnam. Ghi chép công khai EXP-019, ý tưởng dùng bài tương tự
+  làm ngữ cảnh khi xếp hạng. Nhóm triển khai trên dữ liệu huấn luyện và dự đoán của mình.
+  \url{https://github.com/lamphnam/dm_assignment_spec/blob/main/experiments/EXPERIMENTS.md}
+\end{thebibliography}
+\endgroup
+
+\end{document}
