@@ -137,21 +137,14 @@
   \noindent\rule{0.72\textwidth}{0.5pt}\par
 
   \vspace{10mm}
-  \newsavebox{\CoverDetails}
-  \sbox{\CoverDetails}{%
   \begin{tabular}{@{}ll@{}}
     Giảng viên hướng dẫn: & \textbf{\ReportInstructor} \\[4pt]
     Nhóm thực hiện:       & \textbf{\ReportTeam} \\[4pt]
-    Kho mã nguồn:         & {\small\ReportRepository}
-  \end{tabular}}%
-  \usebox{\CoverDetails}\par
-
-  \vspace{8mm}
-  \begin{minipage}{\wd\CoverDetails}
-    \raggedright
-    \textbf{Sinh viên thực hiện:}\\[6pt]
-    \ReportCoverMemberList
-  \end{minipage}\par
+    Kho mã nguồn:         & {\small\ReportRepository} \\[10pt]
+    Sinh viên thực hiện:  & \begin{tabular}[t]{@{}l@{}}
+                              \ReportCoverMemberList
+                            \end{tabular}
+  \end{tabular}\par
 
   \vfill
   {\normalsize TP. HỒ CHÍ MINH, \ReportDate\par}
