@@ -135,7 +135,7 @@ def main() -> int:
     non_iclp_idx = np.flatnonzero(data.rows.venues != "iclp")
     global_to_eval = {g: e for e, g in enumerate(non_iclp_idx)}
 
-    df_tr = pd.read_csv(ROOT / "downloads/assignment-data-mining-261/Train.csv")
+    df_tr = pd.read_csv(ROOT / "downloads/assignment-data-mining-261/train.csv")
     veto_full = compute_genre_veto_mask(df_tr)
     veto_eval = veto_full[eval_idx]
     nonpaper_full = df_tr["title"].fillna("").astype(str).apply(lambda s: bool(NONPAPER.search(s))).values
