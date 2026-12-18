@@ -82,6 +82,7 @@ Python 3.12 và chạy lần lượt:
 \begin{verbatim}
 python -m pip install -r requirements.txt
 python -B reproduce.py
+python -B validate.py
 python -B rank10/tests.py
 \end{verbatim}
 
@@ -94,6 +95,11 @@ Tên tệp trong thư mục này theo thứ tự các bản ở bảng~\ref{tab:
   \item \texttt{bge\_frozen\_selector\_k375.csv}
   \item \texttt{specter2\_retrieve\_rank10.csv}
 \end{enumerate}
+
+Lệnh \texttt{validate.py} tái huấn luyện tầng logistic theo từng phần
+chia trên 2\,038 bài Train ngoài ICLP, dùng các dự đoán cấp một đã lưu.
+Kết quả khớp 6/6 dòng trong bảng~\ref{tab:ket-qua-oof}. Đây là kiểm tra
+tầng cuối, không phải đánh giá lồng hay huấn luyện lại bộ mã hóa.
 
 Lệnh cuối dựng bản 3 trong thư mục tạm chỉ có hai tệp đầu vào và
 các tín hiệu cần thiết, rồi đối chiếu cả ba mã băm. Phép thử còn thay

@@ -113,9 +113,11 @@ dòng dữ liệu theo đúng thứ tự mã của Test.
 
 Quy trình tái lập dùng Python 3.12 trên CPU. Tệp \texttt{requirements.txt}
 ấn định NumPy 2.5.2, pandas 3.0.5, SciPy 1.18.0 và scikit-learn 1.9.0.
-Các mô hình văn bản đã có đầu ra lưu sẵn nên không cần GPU để dựng ba
-tệp nộp. Các lệnh ở mục~\ref{sec:tai-lap} chỉ tái lập các tệp trên Test
-và kiểm tra mã băm, không chạy lại đánh giá OOF ở mục~\ref{sec:danh-gia}.
+Các đầu ra của mô hình văn bản đã được lưu sẵn, nên không cần GPU.
+Lệnh \texttt{reproduce.py} dựng lại các tệp Test và kiểm tra mã băm.
+Lệnh \texttt{validate.py} kiểm tra riêng bảng OOF ở mục~\ref{sec:danh-gia}
+bằng cách huấn luyện lại tầng logistic từ tín hiệu cấp một đã lưu.
+Hai lệnh không huấn luyện lại các bộ mã hóa văn bản.
 
 \subsection{Giao thức thẩm định chéo}
 \label{sec:giao-thuc-tham-dinh}
